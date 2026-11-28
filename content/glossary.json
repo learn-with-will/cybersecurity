@@ -1,0 +1,45 @@
+[
+  {
+    "term": "cybersecurity",
+    "definition": "The practice of protecting computers, networks, and data from unauthorized access, tampering, or disruption.",
+    "definedIn": "cia-triad"
+  },
+  {
+    "term": "confidentiality",
+    "definition": "Keeping information secret so only authorized people or systems can read it.",
+    "definedIn": "cia-triad"
+  },
+  {
+    "term": "integrity",
+    "definition": "Keeping information accurate and untampered, both when stored and when sent.",
+    "definedIn": "cia-triad"
+  },
+  {
+    "term": "availability",
+    "definition": "Keeping systems and data working when authorized users need them.",
+    "definedIn": "cia-triad"
+  },
+  {
+    "term": "security theater",
+    "definition": "Visible security measures that look protective but add little real safety.",
+    "definedIn": "cia-triad"
+  },
+  {
+    "term": "SQL injection",
+    "aliases": ["SQLi"],
+    "definition": "An attack where untrusted input changes the structure of a database query instead of staying plain data.",
+    "definedIn": "sql-injection"
+  },
+  {
+    "term": "parameterized query",
+    "aliases": ["prepared statement"],
+    "definition": "A database query written with placeholders where user values are bound separately by the driver as pure data.",
+    "definedIn": "sql-injection"
+  },
+  {
+    "term": "allow-list",
+    "aliases": ["allowlist"],
+    "definition": "A fixed list of known-safe values where anything not on the list is rejected or mapped to a safe default.",
+    "definedIn": "sql-injection"
+  }
+]

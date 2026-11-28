@@ -1,71 +1,227 @@
 [
   {
-    "id": "cloud-security-01",
-    "topic": "cloud-security",
-    "lesson": "shared-responsibility-model",
+    "id": "fundamentals-01",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
     "type": "single-choice",
-    "prompt": "Under the shared responsibility model, what is always the customer's responsibility?",
+    "prompt": "Someone alters Corner Cafe's online menu so a $5 mocha charges $0.05. Which pillar of the CIA triad was broken?",
     "options": [
-      { "id": "a", "text": "Their data, identity/access management, and configuration" },
-      { "id": "b", "text": "The physical data-center hardware" },
-      { "id": "c", "text": "The hypervisor internals" },
-      { "id": "d", "text": "Nothing — the provider secures everything" }
+      { "id": "a", "text": "Confidentiality" },
+      { "id": "b", "text": "Integrity" },
+      { "id": "c", "text": "Availability" },
+      { "id": "d", "text": "Accountability" }
     ],
-    "answer": "a",
-    "explanation": "The provider secures the cloud itself, but the customer always secures what they put in it — data, IAM, and configuration."
+    "answer": "b",
+    "explanation": "Integrity means keeping data accurate and untampered. Changing a drink price corrupts data accuracy even though the menu is public."
   },
   {
-    "id": "cloud-security-02",
-    "topic": "cloud-security",
-    "lesson": "cloud-misconfiguration",
-    "type": "multiple-choice",
-    "prompt": "Which are common causes of cloud breaches? Select all that apply.",
+    "id": "fundamentals-02",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
+    "type": "single-choice",
+    "prompt": "A flood of bogus traffic takes Corner Cafe's ordering page offline during the 8:00 AM rush. Which CIA pillar is directly hit?",
     "options": [
-      { "id": "a", "text": "Publicly exposed storage buckets" },
-      { "id": "b", "text": "Over-permissive IAM roles" },
-      { "id": "c", "text": "Secrets committed to code or images" },
-      { "id": "d", "text": "Using least-privilege scoped roles" }
+      { "id": "a", "text": "Availability" },
+      { "id": "b", "text": "Confidentiality" },
+      { "id": "c", "text": "Integrity" },
+      { "id": "d", "text": "Encryption" }
+    ],
+    "answer": "a",
+    "explanation": "Availability means keeping systems and data working when authorized users need them."
+  },
+  {
+    "id": "fundamentals-03",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
+    "type": "single-choice",
+    "prompt": "Why is forcing staff to change passwords every 30 days often called security theater?",
+    "options": [
+      { "id": "a", "text": "It completely eliminates credential theft" },
+      { "id": "b", "text": "It only applies to public web pages" },
+      { "id": "c", "text": "It looks strict on paper, but people make tiny predictable changes that add little real safety" },
+      { "id": "d", "text": "It makes databases faster to query" }
+    ],
+    "answer": "c",
+    "explanation": "Security theater describes visible rules that look protective while delivering little actual risk reduction."
+  },
+  {
+    "id": "fundamentals-04",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
+    "type": "single-choice",
+    "prompt": "Why does encrypting a database not protect Availability on its own?",
+    "options": [
+      { "id": "a", "text": "Encryption only works on plain text files" },
+      { "id": "b", "text": "Encryption slows down every network cable" },
+      { "id": "c", "text": "Encryption breaks user login screens" },
+      { "id": "d", "text": "If someone deletes your only copy of the encrypted database, the data is still unavailable" }
+    ],
+    "answer": "d",
+    "explanation": "Encryption protects confidentiality, not uptime or recovery. You still need reliable backups and resilience for availability."
+  },
+  {
+    "id": "fundamentals-05",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
+    "type": "multiple-choice",
+    "prompt": "Which three forces must real-world security controls always balance? Select all that apply.",
+    "options": [
+      { "id": "a", "text": "Protection" },
+      { "id": "b", "text": "Usability" },
+      { "id": "c", "text": "Cost" },
+      { "id": "d", "text": "Zero downtime forever" }
     ],
     "answer": ["a", "b", "c"],
-    "explanation": "Public storage, over-permissive IAM, and committed secrets cause most cloud breaches; least-privilege scoped roles are the fix, not a cause."
+    "explanation": "Real security balances protection, usability, and cost. Perfect security or guaranteed zero downtime does not exist."
   },
   {
-    "id": "container-security-01",
-    "topic": "container-security",
-    "lesson": "container-isolation",
+    "id": "fundamentals-06",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
     "type": "fill-blank",
-    "prompt": "Containers share the host's ____, which makes their isolation weaker than a virtual machine's.",
-    "answer": ["kernel"],
-    "explanation": "Containers isolate via namespaces/cgroups but share the host kernel, so a kernel flaw can allow a container escape — unlike a VM with its own kernel."
+    "prompt": "The CIA triad stands for Confidentiality, ____, and Availability.",
+    "answer": ["Integrity"],
+    "explanation": "Integrity is the I in CIA—keeping information accurate and untampered."
   },
   {
-    "id": "container-security-02",
-    "topic": "container-security",
-    "lesson": "container-hardening",
-    "type": "ordering",
-    "prompt": "Order a sound container image hardening pipeline.",
-    "items": [
-      { "id": "base", "text": "Choose a minimal base image" },
-      { "id": "scan", "text": "Scan the image for known vulnerabilities" },
-      { "id": "nonroot", "text": "Run as a non-root user with dropped capabilities" },
-      { "id": "secrets", "text": "Inject secrets at runtime (never bake them in)" }
+    "id": "fundamentals-07",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
+    "type": "match-pair",
+    "prompt": "Match each CIA triad pillar with the Corner Cafe failure that breaks it.",
+    "pairs": [
+      { "left": "Confidentiality", "right": "Customer phone numbers leak in a shared spreadsheet" },
+      { "left": "Integrity", "right": "An online order total is altered from $5 to $0.05" },
+      { "left": "Availability", "right": "The ordering page crashes during the morning rush" }
     ],
-    "answer": ["base", "scan", "nonroot", "secrets"],
-    "explanation": "Start minimal, scan for vulnerabilities, run non-root with least capabilities, and inject secrets at runtime rather than embedding them in the image."
+    "explanation": "Confidentiality guards against unauthorized reading, Integrity guards against tampering, and Availability guards against disruption."
   },
   {
-    "id": "container-security-03",
-    "topic": "container-security",
-    "lesson": "container-isolation",
+    "id": "fundamentals-08",
+    "topic": "fundamentals",
+    "lesson": "cia-triad",
+    "type": "ordering",
+    "prompt": "Order the four habits of security as a continuous process.",
+    "items": [
+      { "id": "learn", "text": "Learn from each mistake and tighten the system" },
+      { "id": "protect", "text": "Protect what matters most first" },
+      { "id": "respond", "text": "Respond quickly when a problem occurs" },
+      { "id": "watch", "text": "Watch for signs that something went wrong" }
+    ],
+    "answer": ["protect", "watch", "respond", "learn"],
+    "explanation": "Continuous security runs as a loop: protect first, watch for trouble, respond quickly, and learn to improve."
+  },
+  {
+    "id": "injection-01",
+    "topic": "injection",
+    "lesson": "sql-injection",
     "type": "single-choice",
-    "prompt": "Why shouldn't untrusted code run in a plain container as a security sandbox?",
+    "prompt": "What is the root cause of SQL injection?",
     "options": [
-      { "id": "a", "text": "Containers share the host kernel, so a container escape can reach the host or other tenants" },
-      { "id": "b", "text": "Containers are too slow for untrusted code" },
-      { "id": "c", "text": "Containers cannot run code at all" },
-      { "id": "d", "text": "Untrusted code always needs the internet" }
+      { "id": "a", "text": "Using SQLite instead of PostgreSQL" },
+      { "id": "b", "text": "Mixing untrusted user input directly into a SQL command string" },
+      { "id": "c", "text": "Storing menu prices as floating-point numbers" },
+      { "id": "d", "text": "Returning JSON instead of HTML from an API" }
+    ],
+    "answer": "b",
+    "explanation": "SQL injection occurs whenever untrusted input is spliced into a SQL string so the database parser interprets data as SQL syntax."
+  },
+  {
+    "id": "injection-02",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "single-choice",
+    "prompt": "How does a parameterized query stop SQL injection?",
+    "options": [
+      { "id": "a", "text": "It sends the SQL structure and user values separately so input is bound strictly as data" },
+      { "id": "b", "text": "It deletes every single quote from the user's input" },
+      { "id": "c", "text": "It encrypts the database table on disk" },
+      { "id": "d", "text": "It blocks all SELECT statements from running" }
     ],
     "answer": "a",
-    "explanation": "Because containers share the kernel, they aren't a strong boundary for hostile code; use a VM or hardened sandbox for untrusted workloads."
+    "explanation": "The database parses the query template with placeholders first and binds user values separately, so quotes and SQL keywords stay literal text."
+  },
+  {
+    "id": "injection-03",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "single-choice",
+    "prompt": "Corner Cafe's API lets users sort drinks by name or price. Because ORDER BY column names cannot use value placeholders, what is the safe approach?",
+    "options": [
+      { "id": "a", "text": "Interpolate the user's sort string after removing semicolons" },
+      { "id": "b", "text": "Wrap the column name in single quotes" },
+      { "id": "c", "text": "Map the user input through a fixed allow-list of permitted column names" },
+      { "id": "d", "text": "Disable sorting whenever a user is logged out" }
+    ],
+    "answer": "c",
+    "explanation": "Dynamic SQL identifiers like column or table names must be mapped through a strict allow-list so raw user text never enters the SQL string."
+  },
+  {
+    "id": "injection-04",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "single-choice",
+    "prompt": "Which OWASP Top 10:2025 category covers Injection?",
+    "options": [
+      { "id": "a", "text": "A01:2025" },
+      { "id": "b", "text": "A02:2025" },
+      { "id": "c", "text": "A03:2025" },
+      { "id": "d", "text": "A05:2025" }
+    ],
+    "answer": "d",
+    "explanation": "Injection is A05:2025 in OWASP Top 10:2025 (it was A03 in the 2021 edition)."
+  },
+  {
+    "id": "injection-05",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "multiple-choice",
+    "prompt": "Which practices help defend a database endpoint against SQL injection and limit its impact? Select all that apply.",
+    "options": [
+      { "id": "a", "text": "Use parameterized queries for every user-supplied value" },
+      { "id": "b", "text": "Build queries with Python f-strings inside execute()" },
+      { "id": "c", "text": "Connect with a least-privilege database account" },
+      { "id": "d", "text": "Use an allow-list for dynamic ORDER BY columns" }
+    ],
+    "answer": ["a", "c", "d"],
+    "explanation": "Parameterized queries, allow-lists for identifiers, and least-privilege DB accounts protect against and contain SQL injection. Python f-strings are still vulnerable concatenation."
+  },
+  {
+    "id": "injection-06",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "fill-blank",
+    "prompt": "A query written with placeholders where user input is bound separately as data is called a ____ query (or prepared statement).",
+    "answer": ["parameterized", "parameterised"],
+    "explanation": "Parameterized queries keep the SQL structure separate from user-supplied values."
+  },
+  {
+    "id": "injection-07",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "match-pair",
+    "prompt": "Match each SQL practice with its security outcome.",
+    "pairs": [
+      { "left": "String concatenation with user input", "right": "Allows quotes and SQL keywords to change query logic" },
+      { "left": "Placeholder (?) with bound tuple", "right": "Treats user input strictly as literal data" },
+      { "left": "Allow-list dictionary for ORDER BY", "right": "Safely handles dynamic column names that cannot use ?" },
+      { "left": "Least-privilege database account", "right": "Limits damage if a query is ever exploited" }
+    ],
+    "explanation": "Each mechanism addresses a distinct part of preventing or containing SQL injection."
+  },
+  {
+    "id": "injection-08",
+    "topic": "injection",
+    "lesson": "sql-injection",
+    "type": "ordering",
+    "prompt": "Order what happens when a parameterized query runs with malicious input.",
+    "items": [
+      { "id": "bind", "text": "The driver transmits the user string separately into the placeholder slot" },
+      { "id": "template", "text": "The database compiles the SQL template with its placeholder first" },
+      { "id": "return", "text": "No drink matches the literal text, so the database returns an empty list" },
+      { "id": "literal", "text": "The database compares the input as ordinary characters, never as SQL syntax" }
+    ],
+    "answer": ["template", "bind", "literal", "return"],
+    "explanation": "Because the template is compiled before the value is bound, the malicious string is treated as plain text and matches nothing."
   }
 ]
