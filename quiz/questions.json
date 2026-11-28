@@ -6,10 +6,22 @@
     "type": "single-choice",
     "prompt": "Someone alters Corner Cafe's online menu so a $5 mocha charges $0.05. Which pillar of the CIA triad was broken?",
     "options": [
-      { "id": "a", "text": "Confidentiality" },
-      { "id": "b", "text": "Integrity" },
-      { "id": "c", "text": "Availability" },
-      { "id": "d", "text": "Accountability" }
+      {
+        "id": "a",
+        "text": "Confidentiality"
+      },
+      {
+        "id": "b",
+        "text": "Integrity"
+      },
+      {
+        "id": "c",
+        "text": "Availability"
+      },
+      {
+        "id": "d",
+        "text": "Accountability"
+      }
     ],
     "answer": "b",
     "explanation": "Integrity means keeping data accurate and untampered. Changing a drink price corrupts data accuracy even though the menu is public."
@@ -21,10 +33,22 @@
     "type": "single-choice",
     "prompt": "A flood of bogus traffic takes Corner Cafe's ordering page offline during the 8:00 AM rush. Which CIA pillar is directly hit?",
     "options": [
-      { "id": "a", "text": "Availability" },
-      { "id": "b", "text": "Confidentiality" },
-      { "id": "c", "text": "Integrity" },
-      { "id": "d", "text": "Encryption" }
+      {
+        "id": "a",
+        "text": "Availability"
+      },
+      {
+        "id": "b",
+        "text": "Confidentiality"
+      },
+      {
+        "id": "c",
+        "text": "Integrity"
+      },
+      {
+        "id": "d",
+        "text": "Encryption"
+      }
     ],
     "answer": "a",
     "explanation": "Availability means keeping systems and data working when authorized users need them."
@@ -36,10 +60,22 @@
     "type": "single-choice",
     "prompt": "What is a zero-day vulnerability?",
     "options": [
-      { "id": "a", "text": "A virus that deletes all files on day zero" },
-      { "id": "b", "text": "A firewall rule that blocks every port" },
-      { "id": "c", "text": "A flaw that is unknown to the vendor or has no patch available yet" },
-      { "id": "d", "text": "A password that expires after one day" }
+      {
+        "id": "a",
+        "text": "A virus that deletes all files on day zero"
+      },
+      {
+        "id": "b",
+        "text": "A firewall rule that blocks every port"
+      },
+      {
+        "id": "c",
+        "text": "A flaw that is unknown to the vendor or has no patch available yet"
+      },
+      {
+        "id": "d",
+        "text": "A password that expires after one day"
+      }
     ],
     "answer": "c",
     "explanation": "A zero-day is a vulnerability with zero days of warning before a patch exists—not a type of virus."
@@ -51,10 +87,22 @@
     "type": "single-choice",
     "prompt": "Why is a weak password on a public admin login usually a higher priority than outdated firmware on an offline USB receipt printer?",
     "options": [
-      { "id": "a", "text": "Printers never have vulnerabilities" },
-      { "id": "b", "text": "Firmware updates are illegal to apply" },
-      { "id": "c", "text": "Admin pages only affect availability" },
-      { "id": "d", "text": "Risk combines likelihood and impact, and the exposed admin login has both high likelihood and high impact" }
+      {
+        "id": "a",
+        "text": "Printers never have vulnerabilities"
+      },
+      {
+        "id": "b",
+        "text": "Firmware updates are illegal to apply"
+      },
+      {
+        "id": "c",
+        "text": "Admin pages only affect availability"
+      },
+      {
+        "id": "d",
+        "text": "Risk combines likelihood and impact, and the exposed admin login has both high likelihood and high impact"
+      }
     ],
     "answer": "d",
     "explanation": "Risk equals likelihood times impact. An internet-facing admin login protecting customer data is far riskier than an isolated USB printer."
@@ -66,12 +114,28 @@
     "type": "multiple-choice",
     "prompt": "Which three forces must real-world security controls always balance? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Protection" },
-      { "id": "b", "text": "Usability" },
-      { "id": "c", "text": "Cost" },
-      { "id": "d", "text": "Guaranteed zero risk" }
+      {
+        "id": "a",
+        "text": "Protection"
+      },
+      {
+        "id": "b",
+        "text": "Usability"
+      },
+      {
+        "id": "c",
+        "text": "Cost"
+      },
+      {
+        "id": "d",
+        "text": "Guaranteed zero risk"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Real security balances protection, usability, and cost. Zero risk does not exist."
   },
   {
@@ -80,7 +144,9 @@
     "lesson": "cia-triad",
     "type": "fill-blank",
     "prompt": "The CIA triad stands for Confidentiality, ____, and Availability.",
-    "answer": ["Integrity"],
+    "answer": [
+      "Integrity"
+    ],
     "explanation": "Integrity is the I in CIA—keeping information accurate and untampered."
   },
   {
@@ -90,10 +156,22 @@
     "type": "match-pair",
     "prompt": "Match each security term with its plain-English meaning.",
     "pairs": [
-      { "left": "Asset", "right": "Anything of value you need to protect" },
-      { "left": "Vulnerability", "right": "A weakness that can be abused" },
-      { "left": "Threat", "right": "A person, group, or event that could cause harm" },
-      { "left": "Exploit", "right": "Code or a technique that takes advantage of a weakness" }
+      {
+        "left": "Asset",
+        "right": "Anything of value you need to protect"
+      },
+      {
+        "left": "Vulnerability",
+        "right": "A weakness that can be abused"
+      },
+      {
+        "left": "Threat",
+        "right": "A person, group, or event that could cause harm"
+      },
+      {
+        "left": "Exploit",
+        "right": "Code or a technique that takes advantage of a weakness"
+      }
     ],
     "explanation": "Separating assets, vulnerabilities, threats, and exploits keeps risk decisions clear."
   },
@@ -104,12 +182,29 @@
     "type": "ordering",
     "prompt": "Order the four habits of security as a continuous process.",
     "items": [
-      { "id": "learn", "text": "Learn from each mistake and tighten the system" },
-      { "id": "protect", "text": "Protect what matters most first" },
-      { "id": "respond", "text": "Respond quickly when a problem occurs" },
-      { "id": "watch", "text": "Watch for signs that something went wrong" }
+      {
+        "id": "learn",
+        "text": "Learn from each mistake and tighten the system"
+      },
+      {
+        "id": "protect",
+        "text": "Protect what matters most first"
+      },
+      {
+        "id": "respond",
+        "text": "Respond quickly when a problem occurs"
+      },
+      {
+        "id": "watch",
+        "text": "Watch for signs that something went wrong"
+      }
     ],
-    "answer": ["protect", "watch", "respond", "learn"],
+    "answer": [
+      "protect",
+      "watch",
+      "respond",
+      "learn"
+    ],
     "explanation": "Continuous security runs as a loop: protect first, watch for trouble, respond quickly, and learn to improve."
   },
   {
@@ -119,10 +214,22 @@
     "type": "single-choice",
     "prompt": "Why are small shops like Corner Cafe still attacked online?",
     "options": [
-      { "id": "a", "text": "Automated scanners probe every public IP address looking for easy weaknesses regardless of business size" },
-      { "id": "b", "text": "Nation-state teams focus mainly on local coffee shops" },
-      { "id": "c", "text": "Small websites cannot use HTTPS" },
-      { "id": "d", "text": "Only large corporations are scanned by bots" }
+      {
+        "id": "a",
+        "text": "Automated scanners probe every public IP address looking for easy weaknesses regardless of business size"
+      },
+      {
+        "id": "b",
+        "text": "Nation-state teams focus mainly on local coffee shops"
+      },
+      {
+        "id": "c",
+        "text": "Small websites cannot use HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "Only large corporations are scanned by bots"
+      }
     ],
     "answer": "a",
     "explanation": "Automated attack scripts scan the entire internet continuously and target any exposed weakness they find."
@@ -134,10 +241,22 @@
     "type": "single-choice",
     "prompt": "How does an attack surface differ from an attack vector?",
     "options": [
-      { "id": "a", "text": "An attack surface is a software patch, while a vector is a firewall" },
-      { "id": "b", "text": "An attack surface is every exposed entry point, while an attack vector is the specific path an attacker uses" },
-      { "id": "c", "text": "They are two names for the exact same thing" },
-      { "id": "d", "text": "Attack vectors only apply to physical locks" }
+      {
+        "id": "a",
+        "text": "An attack surface is a software patch, while a vector is a firewall"
+      },
+      {
+        "id": "b",
+        "text": "An attack surface is every exposed entry point, while an attack vector is the specific path an attacker uses"
+      },
+      {
+        "id": "c",
+        "text": "They are two names for the exact same thing"
+      },
+      {
+        "id": "d",
+        "text": "Attack vectors only apply to physical locks"
+      }
     ],
     "answer": "b",
     "explanation": "Your attack surface is every exposed door and window; the attack vector is the specific route taken to get inside."
@@ -149,10 +268,22 @@
     "type": "single-choice",
     "prompt": "Which catalog assigns a unique public identifier to one specific vulnerability in a specific product?",
     "options": [
-      { "id": "a", "text": "MITRE ATT&CK" },
-      { "id": "b", "text": "CWE" },
-      { "id": "c", "text": "CVE" },
-      { "id": "d", "text": "CVSS" }
+      {
+        "id": "a",
+        "text": "MITRE ATT&CK"
+      },
+      {
+        "id": "b",
+        "text": "CWE"
+      },
+      {
+        "id": "c",
+        "text": "CVE"
+      },
+      {
+        "id": "d",
+        "text": "CVSS"
+      }
     ],
     "answer": "c",
     "explanation": "CVE (Common Vulnerabilities and Exposures) assigns one unique ID to each specific publicly known vulnerability."
@@ -164,10 +295,22 @@
     "type": "single-choice",
     "prompt": "Why should a team not rely on a CVSS score alone to decide what to patch first?",
     "options": [
-      { "id": "a", "text": "CVSS scores only range from 1 to 3" },
-      { "id": "b", "text": "CVSS is only used for physical security" },
-      { "id": "c", "text": "CVSS is a list of attacker groups" },
-      { "id": "d", "text": "CVSS measures technical severity, not whether the system is exposed or actively exploited" }
+      {
+        "id": "a",
+        "text": "CVSS scores only range from 1 to 3"
+      },
+      {
+        "id": "b",
+        "text": "CVSS is only used for physical security"
+      },
+      {
+        "id": "c",
+        "text": "CVSS is a list of attacker groups"
+      },
+      {
+        "id": "d",
+        "text": "CVSS measures technical severity, not whether the system is exposed or actively exploited"
+      }
     ],
     "answer": "d",
     "explanation": "A high CVSS score on an offline or unused component is lower real risk than an actively exploited bug on a public server."
@@ -179,12 +322,28 @@
     "type": "multiple-choice",
     "prompt": "Which actions shrink Corner Cafe's attack surface? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Deleting accounts of former staff members" },
-      { "id": "b", "text": "Turning off unused network services on the server" },
-      { "id": "c", "text": "Removing an unused public admin login page" },
-      { "id": "d", "text": "Installing extra unmaintained website plugins" }
+      {
+        "id": "a",
+        "text": "Deleting accounts of former staff members"
+      },
+      {
+        "id": "b",
+        "text": "Turning off unused network services on the server"
+      },
+      {
+        "id": "c",
+        "text": "Removing an unused public admin login page"
+      },
+      {
+        "id": "d",
+        "text": "Installing extra unmaintained website plugins"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Removing unused accounts, services, and pages reduces exposed entry points; adding unmaintained plugins expands the attack surface."
   },
   {
@@ -193,7 +352,9 @@
     "lesson": "threat-frameworks",
     "type": "fill-blank",
     "prompt": "In MITRE ATT&CK, ____ describe why an attacker takes an action (their goal), while techniques describe how they do it.",
-    "answer": ["tactics"],
+    "answer": [
+      "tactics"
+    ],
     "explanation": "Tactics represent attacker goals (like Initial Access or Persistence), and techniques describe the concrete methods."
   },
   {
@@ -203,10 +364,22 @@
     "type": "match-pair",
     "prompt": "Match each security framework or identifier with its job.",
     "pairs": [
-      { "left": "MITRE ATT&CK", "right": "Catalogs attacker tactics and techniques" },
-      { "left": "CVE", "right": "Unique ID for one specific product vulnerability" },
-      { "left": "CWE", "right": "Category of recurring weakness type" },
-      { "left": "CVSS", "right": "0.0 to 10.0 technical severity score" }
+      {
+        "left": "MITRE ATT&CK",
+        "right": "Catalogs attacker tactics and techniques"
+      },
+      {
+        "left": "CVE",
+        "right": "Unique ID for one specific product vulnerability"
+      },
+      {
+        "left": "CWE",
+        "right": "Category of recurring weakness type"
+      },
+      {
+        "left": "CVSS",
+        "right": "0.0 to 10.0 technical severity score"
+      }
     ],
     "explanation": "Each catalog plays a distinct role in describing attacker behavior, exact bugs, weakness families, and severity."
   },
@@ -217,12 +390,29 @@
     "type": "ordering",
     "prompt": "Order how an exposed weakness becomes a security incident.",
     "items": [
-      { "id": "access", "text": "A reused password matches, giving the attacker dashboard access" },
-      { "id": "surface", "text": "An automated scanner finds an exposed admin login page" },
-      { "id": "incident", "text": "The attacker exports customer emails, causing a breach" },
-      { "id": "vector", "text": "The scanner tries leaked passwords against the login form" }
+      {
+        "id": "access",
+        "text": "A reused password matches, giving the attacker dashboard access"
+      },
+      {
+        "id": "surface",
+        "text": "An automated scanner finds an exposed admin login page"
+      },
+      {
+        "id": "incident",
+        "text": "The attacker exports customer emails, causing a breach"
+      },
+      {
+        "id": "vector",
+        "text": "The scanner tries leaked passwords against the login form"
+      }
     ],
-    "answer": ["surface", "vector", "access", "incident"],
+    "answer": [
+      "surface",
+      "vector",
+      "access",
+      "incident"
+    ],
     "explanation": "Attackers locate an exposed surface, try a vector, gain access, and cause an incident—giving defenders multiple points to break the chain."
   },
   {
@@ -232,10 +422,22 @@
     "type": "single-choice",
     "prompt": "What makes defense in depth effective?",
     "options": [
-      { "id": "a", "text": "Stacking multiple independent layers of controls so no single failure causes a full breach" },
-      { "id": "b", "text": "Buying three copies of the exact same firewall model" },
-      { "id": "c", "text": "Hiding the admin login URL without requiring a password" },
-      { "id": "d", "text": "Granting every employee admin rights so they can fix problems fast" }
+      {
+        "id": "a",
+        "text": "Stacking multiple independent layers of controls so no single failure causes a full breach"
+      },
+      {
+        "id": "b",
+        "text": "Buying three copies of the exact same firewall model"
+      },
+      {
+        "id": "c",
+        "text": "Hiding the admin login URL without requiring a password"
+      },
+      {
+        "id": "d",
+        "text": "Granting every employee admin rights so they can fix problems fast"
+      }
     ],
     "answer": "a",
     "explanation": "Defense in depth relies on independent layers—such as MFA, role checks, scoped DB permissions, and alerts."
@@ -247,10 +449,22 @@
     "type": "single-choice",
     "prompt": "Corner Cafe's permission service crashes during an admin request. Under fail-safe defaults, what should the app do?",
     "options": [
-      { "id": "a", "text": "Allow the request so staff are not delayed" },
-      { "id": "b", "text": "Fail closed and deny the request until permission can be verified" },
-      { "id": "c", "text": "Grant temporary owner permissions to every logged-in user" },
-      { "id": "d", "text": "Disable logging until the service restarts" }
+      {
+        "id": "a",
+        "text": "Allow the request so staff are not delayed"
+      },
+      {
+        "id": "b",
+        "text": "Fail closed and deny the request until permission can be verified"
+      },
+      {
+        "id": "c",
+        "text": "Grant temporary owner permissions to every logged-in user"
+      },
+      {
+        "id": "d",
+        "text": "Disable logging until the service restarts"
+      }
     ],
     "answer": "b",
     "explanation": "Failing closed denies access when a security check cannot run, preventing attackers from bypassing controls by crashing them."
@@ -262,10 +476,22 @@
     "type": "single-choice",
     "prompt": "What is the core rule of zero trust architecture (NIST SP 800-207)?",
     "options": [
-      { "id": "a", "text": "Trust all traffic coming from the office Wi-Fi" },
-      { "id": "b", "text": "Buy a single appliance labeled zero trust" },
-      { "id": "c", "text": "Never trust automatically by network location; verify every access request explicitly" },
-      { "id": "d", "text": "Block all remote work and cloud services" }
+      {
+        "id": "a",
+        "text": "Trust all traffic coming from the office Wi-Fi"
+      },
+      {
+        "id": "b",
+        "text": "Buy a single appliance labeled zero trust"
+      },
+      {
+        "id": "c",
+        "text": "Never trust automatically by network location; verify every access request explicitly"
+      },
+      {
+        "id": "d",
+        "text": "Block all remote work and cloud services"
+      }
     ],
     "answer": "c",
     "explanation": "Zero trust removes implicit trust based on network location and verifies identity, device health, and permissions on every request."
@@ -277,10 +503,22 @@
     "type": "single-choice",
     "prompt": "Why does open design (Kerckhoffs's principle) reject security through obscurity?",
     "options": [
-      { "id": "a", "text": "Secret algorithms always run slower" },
-      { "id": "b", "text": "Open designs do not need any passwords or keys" },
-      { "id": "c", "text": "Obscurity is illegal under web standards" },
-      { "id": "d", "text": "Security should rely on secret keys and strong controls, not on hoping attackers never discover how the system works" }
+      {
+        "id": "a",
+        "text": "Secret algorithms always run slower"
+      },
+      {
+        "id": "b",
+        "text": "Open designs do not need any passwords or keys"
+      },
+      {
+        "id": "c",
+        "text": "Obscurity is illegal under web standards"
+      },
+      {
+        "id": "d",
+        "text": "Security should rely on secret keys and strong controls, not on hoping attackers never discover how the system works"
+      }
     ],
     "answer": "d",
     "explanation": "Public, peer-reviewed designs remain strong even when attackers know every line of the specification, as long as keys stay secret."
@@ -292,12 +530,28 @@
     "type": "multiple-choice",
     "prompt": "Which practices help Corner Cafe adopt zero trust step by step? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Separate guest Wi-Fi from the POS tablet and office laptop" },
-      { "id": "b", "text": "Require MFA for cloud apps even when signing in from the shop" },
-      { "id": "c", "text": "Give each staff member an individual least-privilege login" },
-      { "id": "d", "text": "Skip encryption between internal services because they share a cloud region" }
+      {
+        "id": "a",
+        "text": "Separate guest Wi-Fi from the POS tablet and office laptop"
+      },
+      {
+        "id": "b",
+        "text": "Require MFA for cloud apps even when signing in from the shop"
+      },
+      {
+        "id": "c",
+        "text": "Give each staff member an individual least-privilege login"
+      },
+      {
+        "id": "d",
+        "text": "Skip encryption between internal services because they share a cloud region"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Segmentation, MFA everywhere, and individual least-privilege accounts are practical zero-trust steps; internal traffic should also be encrypted."
   },
   {
@@ -306,7 +560,9 @@
     "lesson": "defense-in-depth-and-least-privilege",
     "type": "fill-blank",
     "prompt": "Granting each user or service only the minimum permissions required for its job is called ____ privilege.",
-    "answer": ["least"],
+    "answer": [
+      "least"
+    ],
     "explanation": "Least privilege shrinks the blast radius if any single account or service is compromised."
   },
   {
@@ -316,10 +572,22 @@
     "type": "match-pair",
     "prompt": "Match each design principle with its Corner Cafe example.",
     "pairs": [
-      { "left": "Least privilege", "right": "A barista can view orders but cannot export payroll" },
-      { "left": "Separation of duties", "right": "One staff member enters a supplier invoice and another approves payment" },
-      { "left": "Complete mediation", "right": "The API checks the user's role on every request, not only in the UI" },
-      { "left": "Fail-safe defaults", "right": "A new staff account starts with zero permissions until assigned a role" }
+      {
+        "left": "Least privilege",
+        "right": "A barista can view orders but cannot export payroll"
+      },
+      {
+        "left": "Separation of duties",
+        "right": "One staff member enters a supplier invoice and another approves payment"
+      },
+      {
+        "left": "Complete mediation",
+        "right": "The API checks the user's role on every request, not only in the UI"
+      },
+      {
+        "left": "Fail-safe defaults",
+        "right": "A new staff account starts with zero permissions until assigned a role"
+      }
     ],
     "explanation": "Each principle closes a different class of design weakness."
   },
@@ -330,12 +598,29 @@
     "type": "ordering",
     "prompt": "Order the steps of a zero-trust access check when the bookkeeper opens payroll.",
     "items": [
-      { "id": "verify", "text": "Policy point checks identity, MFA, device health, and role" },
-      { "id": "req", "text": "Bookkeeper requests the payroll app from their laptop" },
-      { "id": "load", "text": "Payroll app serves data and logs the session" },
-      { "id": "grant", "text": "Policy point grants short-lived, least-privilege access to payroll only" }
+      {
+        "id": "verify",
+        "text": "Policy point checks identity, MFA, device health, and role"
+      },
+      {
+        "id": "req",
+        "text": "Bookkeeper requests the payroll app from their laptop"
+      },
+      {
+        "id": "load",
+        "text": "Payroll app serves data and logs the session"
+      },
+      {
+        "id": "grant",
+        "text": "Policy point grants short-lived, least-privilege access to payroll only"
+      }
     ],
-    "answer": ["req", "verify", "grant", "load"],
+    "answer": [
+      "req",
+      "verify",
+      "grant",
+      "load"
+    ],
     "explanation": "Zero trust intercepts each request, verifies multiple signals, grants scoped access, and logs activity."
   },
   {
@@ -345,10 +630,22 @@
     "type": "single-choice",
     "prompt": "How do an IP address and a port number work together when traffic reaches a server?",
     "options": [
-      { "id": "a", "text": "The IP address identifies the machine on the network, and the port number directs traffic to the right listening program" },
-      { "id": "b", "text": "The port number routes traffic across the internet, and the IP address picks the app" },
-      { "id": "c", "text": "Both are hardware addresses burned into the Wi-Fi card" },
-      { "id": "d", "text": "Ports are only used by UDP, never by TCP" }
+      {
+        "id": "a",
+        "text": "The IP address identifies the machine on the network, and the port number directs traffic to the right listening program"
+      },
+      {
+        "id": "b",
+        "text": "The port number routes traffic across the internet, and the IP address picks the app"
+      },
+      {
+        "id": "c",
+        "text": "Both are hardware addresses burned into the Wi-Fi card"
+      },
+      {
+        "id": "d",
+        "text": "Ports are only used by UDP, never by TCP"
+      }
     ],
     "answer": "a",
     "explanation": "IP addresses route packets to the target host; ports (0–65535) deliver them to a specific service like HTTPS (443) or SSH (22)."
@@ -360,10 +657,22 @@
     "type": "single-choice",
     "prompt": "Which statement accurately compares TCP and UDP?",
     "options": [
-      { "id": "a", "text": "UDP runs a three-way handshake before sending data" },
-      { "id": "b", "text": "TCP provides reliable, ordered delivery with a handshake; UDP sends packets fast without retries" },
-      { "id": "c", "text": "TCP is automatically encrypted while UDP is plaintext" },
-      { "id": "d", "text": "Web browsers use UDP for all HTTP/1.1 pages" }
+      {
+        "id": "a",
+        "text": "UDP runs a three-way handshake before sending data"
+      },
+      {
+        "id": "b",
+        "text": "TCP provides reliable, ordered delivery with a handshake; UDP sends packets fast without retries"
+      },
+      {
+        "id": "c",
+        "text": "TCP is automatically encrypted while UDP is plaintext"
+      },
+      {
+        "id": "d",
+        "text": "Web browsers use UDP for all HTTP/1.1 pages"
+      }
     ],
     "answer": "b",
     "explanation": "TCP ensures ordered, reliable delivery via SYN/SYN-ACK/ACK; UDP skips connection setup for lower latency."
@@ -375,10 +684,22 @@
     "type": "single-choice",
     "prompt": "What does DNS do when you type cornercafe.example into your browser?",
     "options": [
-      { "id": "a", "text": "It encrypts your password before sending it" },
-      { "id": "b", "text": "It blocks phishing websites automatically" },
-      { "id": "c", "text": "It translates the domain name into the server's IP address" },
-      { "id": "d", "text": "It replaces the need for TCP ports" }
+      {
+        "id": "a",
+        "text": "It encrypts your password before sending it"
+      },
+      {
+        "id": "b",
+        "text": "It blocks phishing websites automatically"
+      },
+      {
+        "id": "c",
+        "text": "It translates the domain name into the server's IP address"
+      },
+      {
+        "id": "d",
+        "text": "It replaces the need for TCP ports"
+      }
     ],
     "answer": "c",
     "explanation": "DNS is the internet's lookup service that maps human-readable domain names to IP addresses."
@@ -390,10 +711,22 @@
     "type": "single-choice",
     "prompt": "When you visit an HTTPS website over public cafe Wi-Fi, what can the Wi-Fi operator still usually see?",
     "options": [
-      { "id": "a", "text": "Your password and credit card number" },
-      { "id": "b", "text": "Every form field you submit" },
-      { "id": "c", "text": "Nothing at all—not even that you used the network" },
-      { "id": "d", "text": "The domain name you connected to, though not the encrypted page contents or credentials" }
+      {
+        "id": "a",
+        "text": "Your password and credit card number"
+      },
+      {
+        "id": "b",
+        "text": "Every form field you submit"
+      },
+      {
+        "id": "c",
+        "text": "Nothing at all—not even that you used the network"
+      },
+      {
+        "id": "d",
+        "text": "The domain name you connected to, though not the encrypted page contents or credentials"
+      }
     ],
     "answer": "d",
     "explanation": "HTTPS encrypts the HTTP request and response, but the destination domain is often still visible via DNS or TLS connection setup."
@@ -405,12 +738,28 @@
     "type": "multiple-choice",
     "prompt": "Which network practices reduce risk on Corner Cafe's server? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Keep database ports like 5432 closed to the public internet" },
-      { "id": "b", "text": "Redirect plain HTTP (port 80) immediately to HTTPS (port 443)" },
-      { "id": "c", "text": "Use encrypted DNS (DoH or DoT) on staff devices" },
-      { "id": "d", "text": "Rely solely on moving SSH to port 2222 instead of strong authentication" }
+      {
+        "id": "a",
+        "text": "Keep database ports like 5432 closed to the public internet"
+      },
+      {
+        "id": "b",
+        "text": "Redirect plain HTTP (port 80) immediately to HTTPS (port 443)"
+      },
+      {
+        "id": "c",
+        "text": "Use encrypted DNS (DoH or DoT) on staff devices"
+      },
+      {
+        "id": "d",
+        "text": "Rely solely on moving SSH to port 2222 instead of strong authentication"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Closing private ports, redirecting HTTP to HTTPS, and encrypting DNS reduce exposure; changing a port number alone is only obscurity."
   },
   {
@@ -419,7 +768,9 @@
     "lesson": "tcp-ip-and-ports",
     "type": "fill-blank",
     "prompt": "A ____ address is a hardware address used to deliver frames on a single local Ethernet or Wi-Fi link.",
-    "answer": ["MAC"],
+    "answer": [
+      "MAC"
+    ],
     "explanation": "MAC addresses operate on the local link and change at each router hop, while IP addresses route across networks."
   },
   {
@@ -429,10 +780,22 @@
     "type": "match-pair",
     "prompt": "Match each common port number with its standard service.",
     "pairs": [
-      { "left": "Port 22", "right": "SSH remote terminal" },
-      { "left": "Port 53", "right": "DNS name lookup" },
-      { "left": "Port 80", "right": "Unencrypted HTTP web traffic" },
-      { "left": "Port 443", "right": "Encrypted HTTPS web traffic" }
+      {
+        "left": "Port 22",
+        "right": "SSH remote terminal"
+      },
+      {
+        "left": "Port 53",
+        "right": "DNS name lookup"
+      },
+      {
+        "left": "Port 80",
+        "right": "Unencrypted HTTP web traffic"
+      },
+      {
+        "left": "Port 443",
+        "right": "Encrypted HTTPS web traffic"
+      }
     ],
     "explanation": "Recognizing standard ports helps you audit which services are exposed on a host."
   },
@@ -443,12 +806,29 @@
     "type": "ordering",
     "prompt": "Order the steps of a customer loading https://cornercafe.example/menu.",
     "items": [
-      { "id": "http", "text": "Browser sends GET /menu inside the encrypted tunnel" },
-      { "id": "dns", "text": "Browser asks DNS for cornercafe.example's IP address" },
-      { "id": "resp", "text": "Server returns 200 OK with the menu HTML" },
-      { "id": "tls", "text": "Browser completes the TCP handshake and TLS setup on port 443" }
+      {
+        "id": "http",
+        "text": "Browser sends GET /menu inside the encrypted tunnel"
+      },
+      {
+        "id": "dns",
+        "text": "Browser asks DNS for cornercafe.example's IP address"
+      },
+      {
+        "id": "resp",
+        "text": "Server returns 200 OK with the menu HTML"
+      },
+      {
+        "id": "tls",
+        "text": "Browser completes the TCP handshake and TLS setup on port 443"
+      }
     ],
-    "answer": ["dns", "tls", "http", "resp"],
+    "answer": [
+      "dns",
+      "tls",
+      "http",
+      "resp"
+    ],
     "explanation": "The browser resolves the IP with DNS, establishes TCP and TLS, sends the HTTP request, and receives the response."
   },
   {
@@ -458,10 +838,22 @@
     "type": "single-choice",
     "prompt": "Why does Base64 encoding provide zero confidentiality?",
     "options": [
-      { "id": "a", "text": "It uses no secret key, so anyone can reverse it instantly" },
-      { "id": "b", "text": "It only works on numbers" },
-      { "id": "c", "text": "It is a one-way hash function" },
-      { "id": "d", "text": "It requires a hardware security key" }
+      {
+        "id": "a",
+        "text": "It uses no secret key, so anyone can reverse it instantly"
+      },
+      {
+        "id": "b",
+        "text": "It only works on numbers"
+      },
+      {
+        "id": "c",
+        "text": "It is a one-way hash function"
+      },
+      {
+        "id": "d",
+        "text": "It requires a hardware security key"
+      }
     ],
     "answer": "a",
     "explanation": "Encoding is strictly for formatting and transport—never for hiding secrets."
@@ -473,10 +865,22 @@
     "type": "single-choice",
     "prompt": "You want to send a confidential message using asymmetric encryption. Which key do you encrypt with, and which key does the recipient use to decrypt?",
     "options": [
-      { "id": "a", "text": "Encrypt with your private key; recipient decrypts with your public key" },
-      { "id": "b", "text": "Encrypt with the recipient's public key; recipient decrypts with their private key" },
-      { "id": "c", "text": "Encrypt and decrypt with the same public key" },
-      { "id": "d", "text": "Encrypt with SHA-256; decrypt with AES" }
+      {
+        "id": "a",
+        "text": "Encrypt with your private key; recipient decrypts with your public key"
+      },
+      {
+        "id": "b",
+        "text": "Encrypt with the recipient's public key; recipient decrypts with their private key"
+      },
+      {
+        "id": "c",
+        "text": "Encrypt and decrypt with the same public key"
+      },
+      {
+        "id": "d",
+        "text": "Encrypt with SHA-256; decrypt with AES"
+      }
     ],
     "answer": "b",
     "explanation": "For confidentiality, anyone can lock a message with the recipient's public key, and only the recipient's private key can unlock it."
@@ -488,10 +892,22 @@
     "type": "single-choice",
     "prompt": "Which key creates a digital signature, and which key verifies it?",
     "options": [
-      { "id": "a", "text": "Sign with the recipient's public key; verify with the sender's private key" },
-      { "id": "b", "text": "Sign with Base64; verify with MD5" },
-      { "id": "c", "text": "Sign with the sender's private key; verify with the sender's public key" },
-      { "id": "d", "text": "Sign and verify with a plain SHA-256 hash and no key" }
+      {
+        "id": "a",
+        "text": "Sign with the recipient's public key; verify with the sender's private key"
+      },
+      {
+        "id": "b",
+        "text": "Sign with Base64; verify with MD5"
+      },
+      {
+        "id": "c",
+        "text": "Sign with the sender's private key; verify with the sender's public key"
+      },
+      {
+        "id": "d",
+        "text": "Sign and verify with a plain SHA-256 hash and no key"
+      }
     ],
     "answer": "c",
     "explanation": "Only the sender holds their private key to sign, while anyone with their public key can verify authenticity and integrity."
@@ -503,10 +919,22 @@
     "type": "single-choice",
     "prompt": "Why do modern protocols like TLS 1.3 require AEAD modes such as AES-GCM or ChaCha20-Poly1305?",
     "options": [
-      { "id": "a", "text": "They remove the need for any secret keys" },
-      { "id": "b", "text": "They let you decrypt SHA-256 hashes" },
-      { "id": "c", "text": "They are built on MD5 and SHA-1" },
-      { "id": "d", "text": "They provide both confidentiality and integrity in one step, rejecting tampered ciphertext" }
+      {
+        "id": "a",
+        "text": "They remove the need for any secret keys"
+      },
+      {
+        "id": "b",
+        "text": "They let you decrypt SHA-256 hashes"
+      },
+      {
+        "id": "c",
+        "text": "They are built on MD5 and SHA-1"
+      },
+      {
+        "id": "d",
+        "text": "They provide both confidentiality and integrity in one step, rejecting tampered ciphertext"
+      }
     ],
     "answer": "d",
     "explanation": "Plain encryption hides data but does not stop tampering; AEAD encrypts and authenticates together."
@@ -518,12 +946,28 @@
     "type": "multiple-choice",
     "prompt": "Which statements about cryptographic hashes are true? Select all that apply.",
     "options": [
-      { "id": "a", "text": "A tiny change in input produces a completely different SHA-256 digest" },
-      { "id": "b", "text": "MD5 and SHA-1 are broken for collision resistance and should be avoided" },
-      { "id": "c", "text": "SHA-256 is ideal for storing user passwords because it is very fast" },
-      { "id": "d", "text": "Hashes are one-way and cannot be decrypted back into the original input" }
+      {
+        "id": "a",
+        "text": "A tiny change in input produces a completely different SHA-256 digest"
+      },
+      {
+        "id": "b",
+        "text": "MD5 and SHA-1 are broken for collision resistance and should be avoided"
+      },
+      {
+        "id": "c",
+        "text": "SHA-256 is ideal for storing user passwords because it is very fast"
+      },
+      {
+        "id": "d",
+        "text": "Hashes are one-way and cannot be decrypted back into the original input"
+      }
     ],
-    "answer": ["a", "b", "d"],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
     "explanation": "Hashes are one-way and exhibit the avalanche effect, and MD5/SHA-1 are broken. Fast hashes like SHA-256 are bad for passwords."
   },
   {
@@ -532,7 +976,9 @@
     "lesson": "signatures-and-aead",
     "type": "fill-blank",
     "prompt": "A keyed cryptographic tag created by hashing a message together with a shared secret key is called an ____.",
-    "answer": ["HMAC"],
+    "answer": [
+      "HMAC"
+    ],
     "explanation": "HMAC (Hash-based Message Authentication Code) proves both integrity and authenticity between parties sharing a secret key."
   },
   {
@@ -542,10 +988,22 @@
     "type": "match-pair",
     "prompt": "Match each transformation with its security property.",
     "pairs": [
-      { "left": "Base64 encoding", "right": "Reversible by anyone; formatting only, no secrecy" },
-      { "left": "AES-GCM (AEAD)", "right": "Fast symmetric confidentiality plus tamper detection" },
-      { "left": "SHA-256", "right": "One-way fingerprint for file integrity checks" },
-      { "left": "Ed25519 signature", "right": "Public-key proof of sender identity and untampered data" }
+      {
+        "left": "Base64 encoding",
+        "right": "Reversible by anyone; formatting only, no secrecy"
+      },
+      {
+        "left": "AES-GCM (AEAD)",
+        "right": "Fast symmetric confidentiality plus tamper detection"
+      },
+      {
+        "left": "SHA-256",
+        "right": "One-way fingerprint for file integrity checks"
+      },
+      {
+        "left": "Ed25519 signature",
+        "right": "Public-key proof of sender identity and untampered data"
+      }
     ],
     "explanation": "Choosing the right primitive starts with matching the tool to secrecy, integrity, authenticity, or formatting."
   },
@@ -556,11 +1014,24 @@
     "type": "ordering",
     "prompt": "Order how hybrid encryption protects a browser-to-server connection.",
     "items": [
-      { "id": "bulk", "text": "Fast symmetric AEAD encrypts all web requests and responses" },
-      { "id": "asym", "text": "Client and server use asymmetric cryptography across the untrusted network" },
-      { "id": "key", "text": "Both sides establish a fresh, temporary shared session key" }
+      {
+        "id": "bulk",
+        "text": "Fast symmetric AEAD encrypts all web requests and responses"
+      },
+      {
+        "id": "asym",
+        "text": "Client and server use asymmetric cryptography across the untrusted network"
+      },
+      {
+        "id": "key",
+        "text": "Both sides establish a fresh, temporary shared session key"
+      }
     ],
-    "answer": ["asym", "key", "bulk"],
+    "answer": [
+      "asym",
+      "key",
+      "bulk"
+    ],
     "explanation": "Hybrid encryption uses asymmetric math to establish a shared session key, then switches to fast symmetric encryption for bulk traffic."
   },
   {
@@ -570,10 +1041,22 @@
     "type": "single-choice",
     "prompt": "Which MFA method provides the strongest protection against a real-time lookalike phishing site?",
     "options": [
-      { "id": "a", "text": "FIDO2 / WebAuthn hardware security keys or passkeys" },
-      { "id": "b", "text": "SMS one-time codes" },
-      { "id": "c", "text": "A security question about your first pet" },
-      { "id": "d", "text": "Emailing a 6-digit login code" }
+      {
+        "id": "a",
+        "text": "FIDO2 / WebAuthn hardware security keys or passkeys"
+      },
+      {
+        "id": "b",
+        "text": "SMS one-time codes"
+      },
+      {
+        "id": "c",
+        "text": "A security question about your first pet"
+      },
+      {
+        "id": "d",
+        "text": "Emailing a 6-digit login code"
+      }
     ],
     "answer": "a",
     "explanation": "FIDO2/WebAuthn binds the cryptographic signature to the real website domain and refuses to sign for a lookalike phishing domain."
@@ -585,10 +1068,22 @@
     "type": "single-choice",
     "prompt": "According to NIST SP 800-63-4, which password policy is recommended?",
     "options": [
-      { "id": "a", "text": "Force staff to rotate passwords every 30 days" },
-      { "id": "b", "text": "Favor long unique passphrases, screen against breached lists, and avoid arbitrary complexity and periodic rotation" },
-      { "id": "c", "text": "Require at least two symbols and forbid spaces" },
-      { "id": "d", "text": "Share one strong password across the whole cafe team" }
+      {
+        "id": "a",
+        "text": "Force staff to rotate passwords every 30 days"
+      },
+      {
+        "id": "b",
+        "text": "Favor long unique passphrases, screen against breached lists, and avoid arbitrary complexity and periodic rotation"
+      },
+      {
+        "id": "c",
+        "text": "Require at least two symbols and forbid spaces"
+      },
+      {
+        "id": "d",
+        "text": "Share one strong password across the whole cafe team"
+      }
     ],
     "answer": "b",
     "explanation": "NIST SP 800-63-4 favors length, uniqueness, breached-password checks, and MFA over periodic rotation and rigid character rules."
@@ -600,10 +1095,22 @@
     "type": "single-choice",
     "prompt": "Why must every stored password get its own unique random salt?",
     "options": [
-      { "id": "a", "text": "So the server can decrypt the password if the user forgets it" },
-      { "id": "b", "text": "So passwords can be safely hashed with MD5" },
-      { "id": "c", "text": "So identical passwords produce different hashes and precomputed rainbow tables fail" },
-      { "id": "d", "text": "So the salt can replace the user's username" }
+      {
+        "id": "a",
+        "text": "So the server can decrypt the password if the user forgets it"
+      },
+      {
+        "id": "b",
+        "text": "So passwords can be safely hashed with MD5"
+      },
+      {
+        "id": "c",
+        "text": "So identical passwords produce different hashes and precomputed rainbow tables fail"
+      },
+      {
+        "id": "d",
+        "text": "So the salt can replace the user's username"
+      }
     ],
     "answer": "c",
     "explanation": "Unique per-password salts defeat precomputed tables and hide whether two users chose the same password."
@@ -615,10 +1122,22 @@
     "type": "single-choice",
     "prompt": "Which algorithm is OWASP's first-choice KDF for storing user passwords?",
     "options": [
-      { "id": "a", "text": "SHA-256" },
-      { "id": "b", "text": "Base64" },
-      { "id": "c", "text": "AES-256" },
-      { "id": "d", "text": "Argon2id" }
+      {
+        "id": "a",
+        "text": "SHA-256"
+      },
+      {
+        "id": "b",
+        "text": "Base64"
+      },
+      {
+        "id": "c",
+        "text": "AES-256"
+      },
+      {
+        "id": "d",
+        "text": "Argon2id"
+      }
     ],
     "answer": "d",
     "explanation": "Argon2id is a slow, memory-hard KDF designed to resist GPU and ASIC offline password cracking (with scrypt and bcrypt as strong alternatives)."
@@ -630,12 +1149,28 @@
     "type": "multiple-choice",
     "prompt": "Which practices are required for safe password storage? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Generate a unique random salt for every password" },
-      { "id": "b", "text": "Use a slow, memory-hard KDF such as Argon2id or scrypt" },
-      { "id": "c", "text": "Compare password hashes with a constant-time helper like hmac.compare_digest" },
-      { "id": "d", "text": "Encrypt passwords with a reversible key so support staff can email them back" }
+      {
+        "id": "a",
+        "text": "Generate a unique random salt for every password"
+      },
+      {
+        "id": "b",
+        "text": "Use a slow, memory-hard KDF such as Argon2id or scrypt"
+      },
+      {
+        "id": "c",
+        "text": "Compare password hashes with a constant-time helper like hmac.compare_digest"
+      },
+      {
+        "id": "d",
+        "text": "Encrypt passwords with a reversible key so support staff can email them back"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Unique salts, slow memory-hard KDFs, and constant-time comparisons protect stored passwords. Passwords should never be stored reversibly."
   },
   {
@@ -644,7 +1179,9 @@
     "lesson": "password-storage",
     "type": "fill-blank",
     "prompt": "Unlike a salt stored alongside the hash, a ____ is an optional secret stored separately from the password database.",
-    "answer": ["pepper"],
+    "answer": [
+      "pepper"
+    ],
     "explanation": "A salt is unique per password and stored with the hash; a pepper is an optional secret stored outside the database."
   },
   {
@@ -654,9 +1191,18 @@
     "type": "match-pair",
     "prompt": "Match each login proof with its authentication factor category.",
     "pairs": [
-      { "left": "A four-word passphrase", "right": "Knowledge (something you know)" },
-      { "left": "A FIDO2 USB security key", "right": "Possession (something you have)" },
-      { "left": "A fingerprint scan", "right": "Inherence (something you are)" }
+      {
+        "left": "A four-word passphrase",
+        "right": "Knowledge (something you know)"
+      },
+      {
+        "left": "A FIDO2 USB security key",
+        "right": "Possession (something you have)"
+      },
+      {
+        "left": "A fingerprint scan",
+        "right": "Inherence (something you are)"
+      }
     ],
     "explanation": "True MFA combines proofs from at least two different factor categories."
   },
@@ -667,12 +1213,29 @@
     "type": "ordering",
     "prompt": "Rank these authentication setups from weakest to strongest against phishing and account takeover.",
     "items": [
-      { "id": "fido", "text": "Passphrase plus FIDO2/WebAuthn passkey" },
-      { "id": "sms", "text": "Passphrase plus SMS one-time code" },
-      { "id": "pw", "text": "Password alone with no MFA" },
-      { "id": "totp", "text": "Passphrase plus authenticator app (TOTP)" }
+      {
+        "id": "fido",
+        "text": "Passphrase plus FIDO2/WebAuthn passkey"
+      },
+      {
+        "id": "sms",
+        "text": "Passphrase plus SMS one-time code"
+      },
+      {
+        "id": "pw",
+        "text": "Password alone with no MFA"
+      },
+      {
+        "id": "totp",
+        "text": "Passphrase plus authenticator app (TOTP)"
+      }
     ],
-    "answer": ["pw", "sms", "totp", "fido"],
+    "answer": [
+      "pw",
+      "sms",
+      "totp",
+      "fido"
+    ],
     "explanation": "No MFA is weakest; SMS helps but is SIM-swappable; TOTP beats SMS; FIDO2/WebAuthn is phishing-resistant."
   },
   {
@@ -682,10 +1245,22 @@
     "type": "single-choice",
     "prompt": "What does running chmod 600 config.json do on a Linux server?",
     "options": [
-      { "id": "a", "text": "Allows only the file owner to read and write the file, blocking group and other users" },
-      { "id": "b", "text": "Allows every user on the server to read and execute the file" },
-      { "id": "c", "text": "Encrypts the file with AES-256" },
-      { "id": "d", "text": "Deletes the file after 600 seconds" }
+      {
+        "id": "a",
+        "text": "Allows only the file owner to read and write the file, blocking group and other users"
+      },
+      {
+        "id": "b",
+        "text": "Allows every user on the server to read and execute the file"
+      },
+      {
+        "id": "c",
+        "text": "Encrypts the file with AES-256"
+      },
+      {
+        "id": "d",
+        "text": "Deletes the file after 600 seconds"
+      }
     ],
     "answer": "a",
     "explanation": "600 sets read+write (4+2=6) for the owner and zero permissions (0) for group and others."
@@ -697,10 +1272,22 @@
     "type": "single-choice",
     "prompt": "Maya signs in and changes /api/orders/1042 to /api/orders/1043, viewing Liam's receipt. What kind of vulnerability is this?",
     "options": [
-      { "id": "a", "text": "SQL injection" },
-      { "id": "b", "text": "Insecure Direct Object Reference (IDOR), a form of Broken Access Control" },
-      { "id": "c", "text": "DNS spoofing" },
-      { "id": "d", "text": "Password spraying" }
+      {
+        "id": "a",
+        "text": "SQL injection"
+      },
+      {
+        "id": "b",
+        "text": "Insecure Direct Object Reference (IDOR), a form of Broken Access Control"
+      },
+      {
+        "id": "c",
+        "text": "DNS spoofing"
+      },
+      {
+        "id": "d",
+        "text": "Password spraying"
+      }
     ],
     "answer": "b",
     "explanation": "IDOR occurs when an endpoint fetches a record by ID without verifying that the signed-in user owns or may view that record."
@@ -712,10 +1299,22 @@
     "type": "single-choice",
     "prompt": "Why is replacing numeric order IDs with random UUIDs not a complete fix for IDOR?",
     "options": [
-      { "id": "a", "text": "Databases cannot index UUIDs" },
-      { "id": "b", "text": "UUIDs only work in JavaScript" },
-      { "id": "c", "text": "If a UUID leaks in a log, email, or URL, the missing server-side ownership check still exposes the record" },
-      { "id": "d", "text": "UUIDs automatically bypass authentication" }
+      {
+        "id": "a",
+        "text": "Databases cannot index UUIDs"
+      },
+      {
+        "id": "b",
+        "text": "UUIDs only work in JavaScript"
+      },
+      {
+        "id": "c",
+        "text": "If a UUID leaks in a log, email, or URL, the missing server-side ownership check still exposes the record"
+      },
+      {
+        "id": "d",
+        "text": "UUIDs automatically bypass authentication"
+      }
     ],
     "answer": "c",
     "explanation": "Random IDs make guessing harder, but real security requires checking record ownership on the server on every request."
@@ -727,10 +1326,22 @@
     "type": "single-choice",
     "prompt": "Corner Cafe allows a barista to edit orders only for their assigned store during shift hours. Which access control model evaluates these rich rules?",
     "options": [
-      { "id": "a", "text": "DAC" },
-      { "id": "b", "text": "MAC" },
-      { "id": "c", "text": "Plain passwords" },
-      { "id": "d", "text": "ABAC (Attribute-Based Access Control)" }
+      {
+        "id": "a",
+        "text": "DAC"
+      },
+      {
+        "id": "b",
+        "text": "MAC"
+      },
+      {
+        "id": "c",
+        "text": "Plain passwords"
+      },
+      {
+        "id": "d",
+        "text": "ABAC (Attribute-Based Access Control)"
+      }
     ],
     "answer": "d",
     "explanation": "ABAC makes access decisions using attributes of the user, resource, action, and context (such as store and shift time)."
@@ -742,12 +1353,28 @@
     "type": "multiple-choice",
     "prompt": "Which defenses properly prevent Broken Access Control (OWASP A01:2025)? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Verify record ownership or staff role on the server for every API request" },
-      { "id": "b", "text": "Scope SQL queries with WHERE id = ? AND owner_id = ?" },
-      { "id": "c", "text": "Write automated tests confirming User A gets 403 Forbidden on User B's order" },
-      { "id": "d", "text": "Hide admin buttons in the browser UI and skip server checks" }
+      {
+        "id": "a",
+        "text": "Verify record ownership or staff role on the server for every API request"
+      },
+      {
+        "id": "b",
+        "text": "Scope SQL queries with WHERE id = ? AND owner_id = ?"
+      },
+      {
+        "id": "c",
+        "text": "Write automated tests confirming User A gets 403 Forbidden on User B's order"
+      },
+      {
+        "id": "d",
+        "text": "Hide admin buttons in the browser UI and skip server checks"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Server-side ownership checks, owner-scoped queries, and automated cross-user tests prevent broken access control; hiding UI buttons does not."
   },
   {
@@ -756,7 +1383,10 @@
     "lesson": "access-control-models",
     "type": "fill-blank",
     "prompt": "Authentication verifies who you are, while ____ decides what actions and resources you are allowed to access.",
-    "answer": ["authorization", "authorisation"],
+    "answer": [
+      "authorization",
+      "authorisation"
+    ],
     "explanation": "AuthN proves identity; AuthZ enforces permissions."
   },
   {
@@ -766,10 +1396,22 @@
     "type": "match-pair",
     "prompt": "Match each access control model with how it makes decisions.",
     "pairs": [
-      { "left": "DAC", "right": "The resource owner chooses who may access it" },
-      { "left": "MAC", "right": "A central system policy enforces labels owners cannot override" },
-      { "left": "RBAC", "right": "Permissions are assigned to roles like barista or owner" },
-      { "left": "ABAC", "right": "Policies evaluate user, resource, and context attributes" }
+      {
+        "left": "DAC",
+        "right": "The resource owner chooses who may access it"
+      },
+      {
+        "left": "MAC",
+        "right": "A central system policy enforces labels owners cannot override"
+      },
+      {
+        "left": "RBAC",
+        "right": "Permissions are assigned to roles like barista or owner"
+      },
+      {
+        "left": "ABAC",
+        "right": "Policies evaluate user, resource, and context attributes"
+      }
     ],
     "explanation": "Each access-control model fits different organizational needs."
   },
@@ -780,11 +1422,24 @@
     "type": "ordering",
     "prompt": "Order the server checks for a safe GET /api/orders/1043 request.",
     "items": [
-      { "id": "return", "text": "Return 403 Forbidden when the owner does not match, or 200 OK when it does" },
-      { "id": "authn", "text": "Verify the caller is authenticated (valid session or token)" },
-      { "id": "owner", "text": "Check whether the requested order belongs to the authenticated user" }
+      {
+        "id": "return",
+        "text": "Return 403 Forbidden when the owner does not match, or 200 OK when it does"
+      },
+      {
+        "id": "authn",
+        "text": "Verify the caller is authenticated (valid session or token)"
+      },
+      {
+        "id": "owner",
+        "text": "Check whether the requested order belongs to the authenticated user"
+      }
     ],
-    "answer": ["authn", "owner", "return"],
+    "answer": [
+      "authn",
+      "owner",
+      "return"
+    ],
     "explanation": "First authenticate the caller, then authorize access to the specific object, then return 403 or 200 accordingly."
   },
   {
@@ -794,10 +1449,22 @@
     "type": "single-choice",
     "prompt": "How does a worm differ from a traditional virus?",
     "options": [
-      { "id": "a", "text": "A worm spreads automatically across networks without needing a user to open or share an infected file" },
-      { "id": "b", "text": "A worm only affects smartphones" },
-      { "id": "c", "text": "A virus never attaches to existing files" },
-      { "id": "d", "text": "A worm cannot be stopped by patching software" }
+      {
+        "id": "a",
+        "text": "A worm spreads automatically across networks without needing a user to open or share an infected file"
+      },
+      {
+        "id": "b",
+        "text": "A worm only affects smartphones"
+      },
+      {
+        "id": "c",
+        "text": "A virus never attaches to existing files"
+      },
+      {
+        "id": "d",
+        "text": "A worm cannot be stopped by patching software"
+      }
     ],
     "answer": "a",
     "explanation": "Worms self-propagate across networks over unpatched vulnerabilities without requiring user interaction."
@@ -809,10 +1476,22 @@
     "type": "single-choice",
     "prompt": "What is the most reliable recovery defense if ransomware encrypts Corner Cafe's office laptop?",
     "options": [
-      { "id": "a", "text": "Paying the ransom immediately" },
-      { "id": "b", "text": "Restoring from tested offline or immutable backups" },
-      { "id": "c", "text": "Renaming the encrypted files" },
-      { "id": "d", "text": "Copying files from a permanently synced cloud folder that was also encrypted" }
+      {
+        "id": "a",
+        "text": "Paying the ransom immediately"
+      },
+      {
+        "id": "b",
+        "text": "Restoring from tested offline or immutable backups"
+      },
+      {
+        "id": "c",
+        "text": "Renaming the encrypted files"
+      },
+      {
+        "id": "d",
+        "text": "Copying files from a permanently synced cloud folder that was also encrypted"
+      }
     ],
     "answer": "b",
     "explanation": "Tested offline or immutable backups let you recover cleanly without paying criminals or trusting a decryption tool."
@@ -824,10 +1503,22 @@
     "type": "single-choice",
     "prompt": "Corner Cafe's manager receives an urgent email claiming their coffee supplier changed bank accounts and needs $2,400 wired before noon. What should the manager do first?",
     "options": [
-      { "id": "a", "text": "Reply to the email asking if it is genuine" },
-      { "id": "b", "text": "Call the phone number printed at the bottom of the email" },
-      { "id": "c", "text": "Call the supplier using a previously saved phone number from existing records" },
-      { "id": "d", "text": "Wire half the amount now to test the new account" }
+      {
+        "id": "a",
+        "text": "Reply to the email asking if it is genuine"
+      },
+      {
+        "id": "b",
+        "text": "Call the phone number printed at the bottom of the email"
+      },
+      {
+        "id": "c",
+        "text": "Call the supplier using a previously saved phone number from existing records"
+      },
+      {
+        "id": "d",
+        "text": "Wire half the amount now to test the new account"
+      }
     ],
     "answer": "c",
     "explanation": "Out-of-band verification using a trusted, previously saved contact number exposes business email compromise immediately."
@@ -839,10 +1530,22 @@
     "type": "single-choice",
     "prompt": "What is MFA fatigue (prompt bombing)?",
     "options": [
-      { "id": "a", "text": "Forgetting your password after 90 days" },
-      { "id": "b", "text": "A hardware security key running out of storage" },
-      { "id": "c", "text": "Deleting an authenticator app by mistake" },
-      { "id": "d", "text": "Flooding a user's phone with login approval prompts until they tap Approve to make it stop" }
+      {
+        "id": "a",
+        "text": "Forgetting your password after 90 days"
+      },
+      {
+        "id": "b",
+        "text": "A hardware security key running out of storage"
+      },
+      {
+        "id": "c",
+        "text": "Deleting an authenticator app by mistake"
+      },
+      {
+        "id": "d",
+        "text": "Flooding a user's phone with login approval prompts until they tap Approve to make it stop"
+      }
     ],
     "answer": "d",
     "explanation": "Attackers with a stolen password spam push notifications hoping a tired user approves one by accident."
@@ -854,12 +1557,28 @@
     "type": "multiple-choice",
     "prompt": "Which controls belong in Corner Cafe's Track 1 security baseline? Select all that apply.",
     "options": [
-      { "id": "a", "text": "3-2-1 backups with one offline or immutable copy" },
-      { "id": "b", "text": "Out-of-band callback plus second approval for vendor bank changes" },
-      { "id": "c", "text": "FIDO2 passkeys for owner and bookkeeper accounts" },
-      { "id": "d", "text": "Leaving PostgreSQL port 5432 open to the public internet" }
+      {
+        "id": "a",
+        "text": "3-2-1 backups with one offline or immutable copy"
+      },
+      {
+        "id": "b",
+        "text": "Out-of-band callback plus second approval for vendor bank changes"
+      },
+      {
+        "id": "c",
+        "text": "FIDO2 passkeys for owner and bookkeeper accounts"
+      },
+      {
+        "id": "d",
+        "text": "Leaving PostgreSQL port 5432 open to the public internet"
+      }
     ],
-    "answer": ["a", "b", "c"],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
     "explanation": "Offline backups, out-of-band payment verification, and phishing-resistant MFA form a strong baseline; database ports must stay private."
   },
   {
@@ -868,7 +1587,10 @@
     "lesson": "malware-types",
     "type": "fill-blank",
     "prompt": "Malicious software disguised as a legitimate, useful program to trick a user into running it is called a ____.",
-    "answer": ["trojan", "trojan horse"],
+    "answer": [
+      "trojan",
+      "trojan horse"
+    ],
     "explanation": "Trojans pose as helpful tools (like a fake invoice utility) to get the user to execute them."
   },
   {
@@ -878,10 +1600,22 @@
     "type": "match-pair",
     "prompt": "Match each malware type with its defining behavior.",
     "pairs": [
-      { "left": "Ransomware", "right": "Encrypts files to extort payment for recovery" },
-      { "left": "Rootkit", "right": "Hides deep in the OS to conceal attacker presence" },
-      { "left": "Spyware", "right": "Quietly steals saved passwords, cookies, or keystrokes" },
-      { "left": "Botnet", "right": "Controls infected machines remotely as a coordinated army" }
+      {
+        "left": "Ransomware",
+        "right": "Encrypts files to extort payment for recovery"
+      },
+      {
+        "left": "Rootkit",
+        "right": "Hides deep in the OS to conceal attacker presence"
+      },
+      {
+        "left": "Spyware",
+        "right": "Quietly steals saved passwords, cookies, or keystrokes"
+      },
+      {
+        "left": "Botnet",
+        "right": "Controls infected machines remotely as a coordinated army"
+      }
     ],
     "explanation": "Knowing how each malware category operates clarifies both prevention and recovery."
   },
@@ -892,13 +1626,233 @@
     "type": "ordering",
     "prompt": "Order how layered defenses stop a fake supplier invoice email at Corner Cafe.",
     "items": [
-      { "id": "callback", "text": "Manager calls the supplier on a previously saved number to verify" },
-      { "id": "email", "text": "Attacker sends an urgent spoofed invoice email" },
-      { "id": "stopped", "text": "Supplier confirms the email is fake and the wire is blocked" },
-      { "id": "auth", "text": "SPF, DKIM, and DMARC checks inspect the sender domain" }
+      {
+        "id": "callback",
+        "text": "Manager calls the supplier on a previously saved number to verify"
+      },
+      {
+        "id": "email",
+        "text": "Attacker sends an urgent spoofed invoice email"
+      },
+      {
+        "id": "stopped",
+        "text": "Supplier confirms the email is fake and the wire is blocked"
+      },
+      {
+        "id": "auth",
+        "text": "SPF, DKIM, and DMARC checks inspect the sender domain"
+      }
     ],
-    "answer": ["email", "auth", "callback", "stopped"],
+    "answer": [
+      "email",
+      "auth",
+      "callback",
+      "stopped"
+    ],
     "explanation": "Technical email authentication acts first, and an out-of-band callback catches any scam that still reaches the inbox."
+  },
+  {
+    "id": "web-security-01",
+    "topic": "web-security",
+    "lesson": "web-trust-boundaries",
+    "type": "single-choice",
+    "prompt": "Why should Corner Cafe's server never trust a drink price sent in a hidden HTML form field?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Browsers and tools like curl let any user edit hidden fields before sending the HTTP request"
+      },
+      {
+        "id": "b",
+        "text": "Hidden HTML fields are encrypted with MD5"
+      },
+      {
+        "id": "c",
+        "text": "HTTPS strips all hidden fields automatically"
+      },
+      {
+        "id": "d",
+        "text": "Servers cannot read POST form bodies"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Everything coming from the browser crosses an untrusted boundary; authoritative prices must come from the server database."
+  },
+  {
+    "id": "web-security-02",
+    "topic": "web-security",
+    "lesson": "same-origin-and-cors",
+    "type": "single-choice",
+    "prompt": "Which URL shares the exact same origin as https://app.cornercafe.example:443/menu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "http://app.cornercafe.example/orders"
+      },
+      {
+        "id": "b",
+        "text": "https://app.cornercafe.example/orders"
+      },
+      {
+        "id": "c",
+        "text": "https://api.cornercafe.example/menu"
+      },
+      {
+        "id": "d",
+        "text": "https://app.cornercafe.example:8443/menu"
+      }
+    ],
+    "answer": "b",
+    "explanation": "An origin requires an exact match on scheme (https), host (app.cornercafe.example), and port (443)."
+  },
+  {
+    "id": "web-security-03",
+    "topic": "web-security",
+    "lesson": "same-origin-and-cors",
+    "type": "single-choice",
+    "prompt": "Why is blindly reflecting req.headers.origin in Access-Control-Allow-Origin alongside Allow-Credentials: true dangerous?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables HTTPS encryption on the server"
+      },
+      {
+        "id": "b",
+        "text": "It blocks all GET requests from browsers"
+      },
+      {
+        "id": "c",
+        "text": "It allows any malicious website to make credentialed requests and read authenticated responses"
+      },
+      {
+        "id": "d",
+        "text": "It forces cookies to expire after one minute"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Echoing arbitrary Origin headers with credentials punches a hole through the Same-Origin Policy."
+  },
+  {
+    "id": "web-security-04",
+    "topic": "web-security",
+    "lesson": "web-trust-boundaries",
+    "type": "single-choice",
+    "prompt": "Which new category was added as A10:2025 in the OWASP Top 10:2025?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Broken Access Control"
+      },
+      {
+        "id": "b",
+        "text": "Cryptographic Failures"
+      },
+      {
+        "id": "c",
+        "text": "Injection"
+      },
+      {
+        "id": "d",
+        "text": "Mishandling of Exceptional Conditions"
+      }
+    ],
+    "answer": "d",
+    "explanation": "OWASP Top 10:2025 added A10:2025 Mishandling of Exceptional Conditions covering fail-open errors and edge-case flaws."
+  },
+  {
+    "id": "web-security-05",
+    "topic": "web-security",
+    "lesson": "same-origin-and-cors",
+    "type": "multiple-choice",
+    "prompt": "Which practices make a CORS configuration safe? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Validate the incoming Origin against an exact-match allow-list"
+      },
+      {
+        "id": "b",
+        "text": "Send Vary: Origin when echoing an allow-listed origin"
+      },
+      {
+        "id": "c",
+        "text": "Avoid trusting Origin: null"
+      },
+      {
+        "id": "d",
+        "text": "Use substring matching like origin.includes('cornercafe.example')"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Exact allow-lists, Vary: Origin, and rejecting null origins prevent CORS bypasses; substring matching is easily bypassed."
+  },
+  {
+    "id": "web-security-06",
+    "topic": "web-security",
+    "lesson": "same-origin-and-cors",
+    "type": "fill-blank",
+    "prompt": "The browser security rule that prevents scripts from one scheme, host, and port from reading another's responses is the ____-Origin Policy.",
+    "answer": [
+      "Same"
+    ],
+    "explanation": "The Same-Origin Policy (SOP) isolates web origins inside the browser."
+  },
+  {
+    "id": "web-security-07",
+    "topic": "web-security",
+    "lesson": "web-trust-boundaries",
+    "type": "match-pair",
+    "prompt": "Match each OWASP Top 10:2025 category with its rank.",
+    "pairs": [
+      {
+        "left": "Broken Access Control (including SSRF)",
+        "right": "A01:2025"
+      },
+      {
+        "left": "Security Misconfiguration",
+        "right": "A02:2025"
+      },
+      {
+        "left": "Software Supply Chain Failures",
+        "right": "A03:2025"
+      },
+      {
+        "left": "Injection",
+        "right": "A05:2025"
+      }
+    ],
+    "explanation": "OWASP Top 10:2025 keeps Broken Access Control at A01, raises Misconfiguration to A02, adds Supply Chain at A03, and places Injection at A05."
+  },
+  {
+    "id": "web-security-08",
+    "topic": "web-security",
+    "lesson": "web-trust-boundaries",
+    "type": "ordering",
+    "prompt": "Order how Corner Cafe's backend safely processes an incoming checkout request.",
+    "items": [
+      {
+        "id": "db",
+        "text": "Server looks up authoritative drink prices from the database"
+      },
+      {
+        "id": "req",
+        "text": "Customer browser sends HTTP POST /api/orders across the trust boundary"
+      },
+      {
+        "id": "val",
+        "text": "Server validates session identity, permissions, and input types"
+      }
+    ],
+    "answer": [
+      "req",
+      "val",
+      "db"
+    ],
+    "explanation": "Untrusted requests cross the boundary, are authenticated and validated, and then use authoritative server data."
   },
   {
     "id": "injection-01",
@@ -907,10 +1861,22 @@
     "type": "single-choice",
     "prompt": "What is the root cause of SQL injection?",
     "options": [
-      { "id": "a", "text": "Using SQLite instead of PostgreSQL" },
-      { "id": "b", "text": "Mixing untrusted user input directly into a SQL command string" },
-      { "id": "c", "text": "Storing menu prices as floating-point numbers" },
-      { "id": "d", "text": "Returning JSON instead of HTML from an API" }
+      {
+        "id": "a",
+        "text": "Using SQLite instead of PostgreSQL"
+      },
+      {
+        "id": "b",
+        "text": "Mixing untrusted user input directly into a SQL command string"
+      },
+      {
+        "id": "c",
+        "text": "Storing menu prices as floating-point numbers"
+      },
+      {
+        "id": "d",
+        "text": "Returning JSON instead of HTML from an API"
+      }
     ],
     "answer": "b",
     "explanation": "SQL injection occurs whenever untrusted input is spliced into a SQL string so the database parser interprets data as SQL syntax."
@@ -922,10 +1888,22 @@
     "type": "single-choice",
     "prompt": "How does a parameterized query stop SQL injection?",
     "options": [
-      { "id": "a", "text": "It sends the SQL structure and user values separately so input is bound strictly as data" },
-      { "id": "b", "text": "It deletes every single quote from the user's input" },
-      { "id": "c", "text": "It encrypts the database table on disk" },
-      { "id": "d", "text": "It blocks all SELECT statements from running" }
+      {
+        "id": "a",
+        "text": "It sends the SQL structure and user values separately so input is bound strictly as data"
+      },
+      {
+        "id": "b",
+        "text": "It deletes every single quote from the user's input"
+      },
+      {
+        "id": "c",
+        "text": "It encrypts the database table on disk"
+      },
+      {
+        "id": "d",
+        "text": "It blocks all SELECT statements from running"
+      }
     ],
     "answer": "a",
     "explanation": "The database parses the query template with placeholders first and binds user values separately, so quotes and SQL keywords stay literal text."
@@ -937,10 +1915,22 @@
     "type": "single-choice",
     "prompt": "Corner Cafe's API lets users sort drinks by name or price. Because ORDER BY column names cannot use value placeholders, what is the safe approach?",
     "options": [
-      { "id": "a", "text": "Interpolate the user's sort string after removing semicolons" },
-      { "id": "b", "text": "Wrap the column name in single quotes" },
-      { "id": "c", "text": "Map the user input through a fixed allow-list of permitted column names" },
-      { "id": "d", "text": "Disable sorting whenever a user is logged out" }
+      {
+        "id": "a",
+        "text": "Interpolate the user's sort string after removing semicolons"
+      },
+      {
+        "id": "b",
+        "text": "Wrap the column name in single quotes"
+      },
+      {
+        "id": "c",
+        "text": "Map the user input through a fixed allow-list of permitted column names"
+      },
+      {
+        "id": "d",
+        "text": "Disable sorting whenever a user is logged out"
+      }
     ],
     "answer": "c",
     "explanation": "Dynamic SQL identifiers like column or table names must be mapped through a strict allow-list so raw user text never enters the SQL string."
@@ -952,10 +1942,22 @@
     "type": "single-choice",
     "prompt": "Which OWASP Top 10:2025 category covers Injection?",
     "options": [
-      { "id": "a", "text": "A01:2025" },
-      { "id": "b", "text": "A02:2025" },
-      { "id": "c", "text": "A03:2025" },
-      { "id": "d", "text": "A05:2025" }
+      {
+        "id": "a",
+        "text": "A01:2025"
+      },
+      {
+        "id": "b",
+        "text": "A02:2025"
+      },
+      {
+        "id": "c",
+        "text": "A03:2025"
+      },
+      {
+        "id": "d",
+        "text": "A05:2025"
+      }
     ],
     "answer": "d",
     "explanation": "Injection is A05:2025 in OWASP Top 10:2025 (it was A03 in the 2021 edition)."
@@ -967,12 +1969,28 @@
     "type": "multiple-choice",
     "prompt": "Which practices help defend a database endpoint against SQL injection and limit its impact? Select all that apply.",
     "options": [
-      { "id": "a", "text": "Use parameterized queries for every user-supplied value" },
-      { "id": "b", "text": "Build queries with Python f-strings inside execute()" },
-      { "id": "c", "text": "Connect with a least-privilege database account" },
-      { "id": "d", "text": "Use an allow-list for dynamic ORDER BY columns" }
+      {
+        "id": "a",
+        "text": "Use parameterized queries for every user-supplied value"
+      },
+      {
+        "id": "b",
+        "text": "Build queries with Python f-strings inside execute()"
+      },
+      {
+        "id": "c",
+        "text": "Connect with a least-privilege database account"
+      },
+      {
+        "id": "d",
+        "text": "Use an allow-list for dynamic ORDER BY columns"
+      }
     ],
-    "answer": ["a", "c", "d"],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
     "explanation": "Parameterized queries, allow-lists for identifiers, and least-privilege DB accounts protect against and contain SQL injection. Python f-strings are still vulnerable concatenation."
   },
   {
@@ -981,7 +1999,10 @@
     "lesson": "sql-injection",
     "type": "fill-blank",
     "prompt": "A query written with placeholders where user input is bound separately as data is called a ____ query (or prepared statement).",
-    "answer": ["parameterized", "parameterised"],
+    "answer": [
+      "parameterized",
+      "parameterised"
+    ],
     "explanation": "Parameterized queries keep the SQL structure separate from user-supplied values."
   },
   {
@@ -991,10 +2012,22 @@
     "type": "match-pair",
     "prompt": "Match each SQL practice with its security outcome.",
     "pairs": [
-      { "left": "String concatenation with user input", "right": "Allows quotes and SQL keywords to change query logic" },
-      { "left": "Placeholder (?) with bound tuple", "right": "Treats user input strictly as literal data" },
-      { "left": "Allow-list dictionary for ORDER BY", "right": "Safely handles dynamic column names that cannot use ?" },
-      { "left": "Least-privilege database account", "right": "Limits damage if a query is ever exploited" }
+      {
+        "left": "String concatenation with user input",
+        "right": "Allows quotes and SQL keywords to change query logic"
+      },
+      {
+        "left": "Placeholder (?) with bound tuple",
+        "right": "Treats user input strictly as literal data"
+      },
+      {
+        "left": "Allow-list dictionary for ORDER BY",
+        "right": "Safely handles dynamic column names that cannot use ?"
+      },
+      {
+        "left": "Least-privilege database account",
+        "right": "Limits damage if a query is ever exploited"
+      }
     ],
     "explanation": "Each mechanism addresses a distinct part of preventing or containing SQL injection."
   },
@@ -1005,12 +2038,2931 @@
     "type": "ordering",
     "prompt": "Order what happens when a parameterized query runs with malicious input.",
     "items": [
-      { "id": "bind", "text": "The driver transmits the user string separately into the placeholder slot" },
-      { "id": "template", "text": "The database compiles the SQL template with its placeholder first" },
-      { "id": "return", "text": "No drink matches the literal text, so the database returns an empty list" },
-      { "id": "literal", "text": "The database compares the input as ordinary characters, never as SQL syntax" }
+      {
+        "id": "bind",
+        "text": "The driver transmits the user string separately into the placeholder slot"
+      },
+      {
+        "id": "template",
+        "text": "The database compiles the SQL template with its placeholder first"
+      },
+      {
+        "id": "return",
+        "text": "No drink matches the literal text, so the database returns an empty list"
+      },
+      {
+        "id": "literal",
+        "text": "The database compares the input as ordinary characters, never as SQL syntax"
+      }
     ],
-    "answer": ["template", "bind", "literal", "return"],
+    "answer": [
+      "template",
+      "bind",
+      "literal",
+      "return"
+    ],
     "explanation": "Because the template is compiled before the value is bound, the malicious string is treated as plain text and matches nothing."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-01",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "cross-site-scripting",
+    "type": "single-choice",
+    "prompt": "What is the primary defense against Cross-Site Scripting (XSS) when displaying user-submitted reviews?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Context-aware output encoding (such as html.escape or textContent)"
+      },
+      {
+        "id": "b",
+        "text": "Hiding the review box with CSS"
+      },
+      {
+        "id": "c",
+        "text": "Enabling CORS wildcard headers"
+      },
+      {
+        "id": "d",
+        "text": "Using Base64 on the database password"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Output encoding ensures special characters render as literal text rather than executable HTML or JavaScript."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-02",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "csrf-defense",
+    "type": "single-choice",
+    "prompt": "Why does a Cross-Site Request Forgery (CSRF) attack succeed on an unprotected endpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The attacker steals the server's private TLS key"
+      },
+      {
+        "id": "b",
+        "text": "The victim's browser automatically attaches ambient session cookies to cross-site requests"
+      },
+      {
+        "id": "c",
+        "text": "SQLite executes JavaScript inside cookies"
+      },
+      {
+        "id": "d",
+        "text": "The user manually emails their password to the attacker"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Browsers attach cookies automatically per domain, so a malicious site's form POST arrives carrying the victim's session cookie."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-03",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "ssrf-and-fail-safe-errors",
+    "type": "single-choice",
+    "prompt": "In Corner Cafe's menu-image URL importer, why is Server-Side Request Forgery (SSRF) dangerous?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It slows down CSS animations in the browser"
+      },
+      {
+        "id": "b",
+        "text": "It prevents HTTPS certificates from renewing"
+      },
+      {
+        "id": "c",
+        "text": "The server sits inside the private network and can be tricked into fetching internal or cloud metadata addresses"
+      },
+      {
+        "id": "d",
+        "text": "It deletes the user's local browser history"
+      }
+    ],
+    "answer": "c",
+    "explanation": "SSRF abuses the server's privileged network position to reach loopback, private subnet, or cloud metadata endpoints."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-04",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "ssrf-and-fail-safe-errors",
+    "type": "single-choice",
+    "prompt": "Under OWASP A10:2025, how should an API respond when an unexpected exception occurs during an authorization check?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allow the request through so customers are not blocked"
+      },
+      {
+        "id": "b",
+        "text": "Return the full Python stack trace and SQL query in the HTTP body"
+      },
+      {
+        "id": "c",
+        "text": "Disable authentication for five minutes"
+      },
+      {
+        "id": "d",
+        "text": "Fail closed (deny the request), return a generic message with a reference ID, and log details privately"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Failing closed prevents error-triggered auth bypasses, and hiding stack traces stops information leakage."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-05",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "csrf-defense",
+    "type": "multiple-choice",
+    "prompt": "Which defenses protect Corner Cafe against CSRF? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Setting SameSite=Lax or SameSite=Strict on session cookies"
+      },
+      {
+        "id": "b",
+        "text": "Requiring an unpredictable per-session anti-CSRF token on state-changing requests"
+      },
+      {
+        "id": "c",
+        "text": "Keeping GET endpoints strictly read-only"
+      },
+      {
+        "id": "d",
+        "text": "Adding Access-Control-Allow-Origin: *"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "SameSite cookies, anti-CSRF tokens, and read-only GET endpoints stop CSRF; CORS headers do not block simple form POSTs."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-06",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "cross-site-scripting",
+    "type": "fill-blank",
+    "prompt": "An HTTP response header that restricts which script sources a browser may execute—serving as defense in depth against XSS—is called a Content ____ Policy.",
+    "answer": [
+      "Security"
+    ],
+    "explanation": "Content Security Policy (CSP) limits script execution and framing as a strong defense-in-depth layer."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-07",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "cross-site-scripting",
+    "type": "match-pair",
+    "prompt": "Match each browser or server-side attack with its primary defense.",
+    "pairs": [
+      {
+        "left": "Stored or reflected XSS",
+        "right": "Context-aware output encoding and strict CSP"
+      },
+      {
+        "left": "DOM-based XSS",
+        "right": "Use textContent instead of innerHTML"
+      },
+      {
+        "left": "CSRF",
+        "right": "SameSite cookies and anti-CSRF tokens"
+      },
+      {
+        "left": "SSRF",
+        "right": "Host allow-lists, private-IP blocking, and IMDSv2"
+      }
+    ],
+    "explanation": "Each attack class has a specific primary defense matched to its root cause."
+  },
+  {
+    "id": "browser-and-ssrf-attacks-08",
+    "topic": "browser-and-ssrf-attacks",
+    "lesson": "csrf-defense",
+    "type": "ordering",
+    "prompt": "Order the steps of a CSRF attack against an unprotected web app.",
+    "items": [
+      {
+        "id": "cookie",
+        "text": "Victim's browser automatically attaches their cafe session cookie to the forged POST"
+      },
+      {
+        "id": "evil",
+        "text": "Logged-in victim visits a malicious page in another tab"
+      },
+      {
+        "id": "change",
+        "text": "Cafe server trusts the cookie alone and updates the victim's email"
+      },
+      {
+        "id": "form",
+        "text": "Malicious page auto-submits a hidden POST form to Corner Cafe"
+      }
+    ],
+    "answer": [
+      "evil",
+      "form",
+      "cookie",
+      "change"
+    ],
+    "explanation": "The victim visits the attacker's page, which submits a hidden form carrying the browser's ambient cookie."
+  },
+  {
+    "id": "tls-and-pki-01",
+    "topic": "tls-and-pki",
+    "lesson": "tls-and-https",
+    "type": "single-choice",
+    "prompt": "What does mandatory forward secrecy in TLS 1.3 guarantee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Even if a server's long-term private certificate key is stolen later, recorded past traffic cannot be decrypted"
+      },
+      {
+        "id": "b",
+        "text": "Expired certificates remain valid for one extra year"
+      },
+      {
+        "id": "c",
+        "text": "Phishing sites cannot obtain HTTPS certificates"
+      },
+      {
+        "id": "d",
+        "text": "Data stored in the server's database is automatically encrypted"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Ephemeral Diffie-Hellman key exchange creates unique per-connection keys that cannot be derived later from the certificate's private key."
+  },
+  {
+    "id": "tls-and-pki-02",
+    "topic": "tls-and-pki",
+    "lesson": "tls-and-https",
+    "type": "single-choice",
+    "prompt": "Which statement about HTTPS is accurate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A valid HTTPS padlock proves the website is honest and bug-free"
+      },
+      {
+        "id": "b",
+        "text": "HTTPS protects confidentiality and integrity in transit and proves server domain identity, but does not vet site honesty"
+      },
+      {
+        "id": "c",
+        "text": "SSL 3.0 and TLS 1.0 are recommended for modern web servers"
+      },
+      {
+        "id": "d",
+        "text": "HTTPS encrypts passwords inside your database automatically"
+      }
+    ],
+    "answer": "b",
+    "explanation": "HTTPS secures the connection to that domain; phishing domains can also get free valid certificates."
+  },
+  {
+    "id": "tls-and-pki-03",
+    "topic": "tls-and-pki",
+    "lesson": "certificates-and-pki",
+    "type": "single-choice",
+    "prompt": "Why does Corner Cafe send the Strict-Transport-Security (HSTS) header on HTTPS responses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To compress HTML responses faster"
+      },
+      {
+        "id": "b",
+        "text": "To disable cookies in the browser"
+      },
+      {
+        "id": "c",
+        "text": "To tell browsers to connect only over HTTPS for the domain, preventing plaintext downgrade attacks"
+      },
+      {
+        "id": "d",
+        "text": "To replace X.509 certificates"
+      }
+    ],
+    "answer": "c",
+    "explanation": "HSTS prevents SSL-stripping downgrade attacks on subsequent visits by forcing HTTPS-only connections."
+  },
+  {
+    "id": "tls-and-pki-04",
+    "topic": "tls-and-pki",
+    "lesson": "certificates-and-pki",
+    "type": "single-choice",
+    "prompt": "Why should public websites avoid self-signed certificates?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Self-signed certificates cannot use TLS 1.3"
+      },
+      {
+        "id": "b",
+        "text": "Self-signed certificates expire every 24 hours"
+      },
+      {
+        "id": "c",
+        "text": "Self-signed certificates only work on port 80"
+      },
+      {
+        "id": "d",
+        "text": "Browsers cannot verify them against a trusted CA and show warnings that train users to click past real attacks"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Public sites should use a trusted CA such as Let's Encrypt with automated ACME renewals."
+  },
+  {
+    "id": "tls-and-pki-05",
+    "topic": "tls-and-pki",
+    "lesson": "certificates-and-pki",
+    "type": "multiple-choice",
+    "prompt": "What does a browser verify before trusting a server's X.509 certificate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The signature chain links back to a trusted Root CA"
+      },
+      {
+        "id": "b",
+        "text": "The domain matches the certificate's Subject Alternative Name (SAN)"
+      },
+      {
+        "id": "c",
+        "text": "The current date is within the certificate's validity window"
+      },
+      {
+        "id": "d",
+        "text": "The website has zero SQL injection bugs"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Browsers verify the CA signature chain, SAN hostname match, validity dates, and revocation status."
+  },
+  {
+    "id": "tls-and-pki-06",
+    "topic": "tls-and-pki",
+    "lesson": "certificates-and-pki",
+    "type": "fill-blank",
+    "prompt": "A trusted organization that verifies domain ownership and digitally signs X.509 certificates is called a Certificate ____.",
+    "answer": [
+      "Authority"
+    ],
+    "explanation": "Certificate Authorities (CAs) anchor the public-key trust chain."
+  },
+  {
+    "id": "tls-and-pki-07",
+    "topic": "tls-and-pki",
+    "lesson": "tls-and-https",
+    "type": "match-pair",
+    "prompt": "Match each TLS or PKI concept with its role.",
+    "pairs": [
+      {
+        "left": "TLS 1.3",
+        "right": "1-RTT handshake with mandatory AEAD and forward secrecy"
+      },
+      {
+        "left": "X.509 certificate",
+        "right": "Signed document binding a domain name to a public key"
+      },
+      {
+        "left": "ACME (Let's Encrypt)",
+        "right": "Automates free certificate issuance and renewal"
+      },
+      {
+        "left": "HSTS",
+        "right": "Instructs browsers to refuse plaintext HTTP for a domain"
+      }
+    ],
+    "explanation": "Together, TLS 1.3, X.509 certificates, ACME automation, and HSTS secure web traffic in transit."
+  },
+  {
+    "id": "tls-and-pki-08",
+    "topic": "tls-and-pki",
+    "lesson": "tls-and-https",
+    "type": "ordering",
+    "prompt": "Order the key steps of a TLS 1.3 handshake.",
+    "items": [
+      {
+        "id": "verify",
+        "text": "Browser verifies the server certificate chain and hostname"
+      },
+      {
+        "id": "chello",
+        "text": "Browser sends ClientHello with supported AEAD ciphers and ephemeral key share"
+      },
+      {
+        "id": "http",
+        "text": "Both sides derive shared AEAD keys and exchange encrypted HTTP"
+      },
+      {
+        "id": "shello",
+        "text": "Server replies with ServerHello, key share, certificate, and signature"
+      }
+    ],
+    "answer": [
+      "chello",
+      "shello",
+      "verify",
+      "http"
+    ],
+    "explanation": "TLS 1.3 completes key exchange and server authentication in one round trip before encrypted HTTP flows."
+  },
+  {
+    "id": "sessions-and-tokens-01",
+    "topic": "sessions-and-tokens",
+    "lesson": "sessions-and-cookies",
+    "type": "single-choice",
+    "prompt": "What does setting the HttpOnly flag on a session cookie protect against?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JavaScript reading the cookie via document.cookie if an XSS flaw occurs"
+      },
+      {
+        "id": "b",
+        "text": "The server reading the cookie in Python"
+      },
+      {
+        "id": "c",
+        "text": "The browser sending the cookie over HTTPS"
+      },
+      {
+        "id": "d",
+        "text": "The user logging out manually"
+      }
+    ],
+    "answer": "a",
+    "explanation": "HttpOnly hides the cookie from client-side JavaScript, reducing session theft from XSS."
+  },
+  {
+    "id": "sessions-and-tokens-02",
+    "topic": "sessions-and-tokens",
+    "lesson": "jwt-security",
+    "type": "single-choice",
+    "prompt": "Why should you never store passwords or secret customer data inside a standard signed JWT payload?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JWTs are limited to 10 characters"
+      },
+      {
+        "id": "b",
+        "text": "A signed JWT payload is only Base64URL-encoded and can be decoded by anyone without a key"
+      },
+      {
+        "id": "c",
+        "text": "JWTs are deleted whenever the browser refreshes"
+      },
+      {
+        "id": "d",
+        "text": "Browsers refuse to send JWTs over HTTPS"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A JWS signature prevents tampering, not reading—anyone holding the token can decode its payload."
+  },
+  {
+    "id": "sessions-and-tokens-03",
+    "topic": "sessions-and-tokens",
+    "lesson": "oauth-and-oidc",
+    "type": "single-choice",
+    "prompt": "How does OpenID Connect (OIDC) differ from plain OAuth 2.0?",
+    "options": [
+      {
+        "id": "a",
+        "text": "OIDC replaces TLS on port 443"
+      },
+      {
+        "id": "b",
+        "text": "OAuth 2.0 requires hardware keys while OIDC uses SMS"
+      },
+      {
+        "id": "c",
+        "text": "OAuth 2.0 delegates scoped API access, while OIDC adds user authentication via a signed JWT ID token"
+      },
+      {
+        "id": "d",
+        "text": "OIDC is an older protocol replaced by OAuth 2.0"
+      }
+    ],
+    "answer": "c",
+    "explanation": "OAuth 2.0 handles delegated authorization; OIDC layers authentication on top with an ID token."
+  },
+  {
+    "id": "sessions-and-tokens-04",
+    "topic": "sessions-and-tokens",
+    "lesson": "sessions-and-cookies",
+    "type": "single-choice",
+    "prompt": "How do you prevent session fixation when a user logs in?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a short 4-digit session ID"
+      },
+      {
+        "id": "b",
+        "text": "Store the session ID in a URL query string"
+      },
+      {
+        "id": "c",
+        "text": "Keep the pre-login session ID forever so caches stay warm"
+      },
+      {
+        "id": "d",
+        "text": "Issue a brand-new random session ID on authentication and invalidate the old one"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Rotating the session ID upon login ensures an attacker's pre-planted session ID never becomes authenticated."
+  },
+  {
+    "id": "sessions-and-tokens-05",
+    "topic": "sessions-and-tokens",
+    "lesson": "oauth-and-oidc",
+    "type": "multiple-choice",
+    "prompt": "Which practices are codified in the OAuth 2.1 Internet-Draft? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Require PKCE for all Authorization Code flows"
+      },
+      {
+        "id": "b",
+        "text": "Enforce exact-match redirect URIs without wildcards"
+      },
+      {
+        "id": "c",
+        "text": "Drop the deprecated Implicit and Password (ROPC) grants"
+      },
+      {
+        "id": "d",
+        "text": "Send access tokens inside URL query parameters"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "OAuth 2.1 draft mandates PKCE, exact redirect URIs, and removes Implicit and ROPC grants."
+  },
+  {
+    "id": "sessions-and-tokens-06",
+    "topic": "sessions-and-tokens",
+    "lesson": "sessions-and-cookies",
+    "type": "fill-blank",
+    "prompt": "Using the ____- cookie name prefix forces the browser to accept the cookie only with Secure, Path=/, and no Domain attribute.",
+    "answer": [
+      "__Host",
+      "__Host-"
+    ],
+    "explanation": "The __Host- prefix prevents subdomain cookie tossing and insecure HTTP downgrades."
+  },
+  {
+    "id": "sessions-and-tokens-07",
+    "topic": "sessions-and-tokens",
+    "lesson": "jwt-security",
+    "type": "match-pair",
+    "prompt": "Match each session or token concept with its best practice.",
+    "pairs": [
+      {
+        "left": "Server-side logout",
+        "right": "Delete the session record on the server, not only the browser cookie"
+      },
+      {
+        "left": "JWT algorithm header",
+        "right": "Pin allowed algorithms on the server; never accept alg none"
+      },
+      {
+        "left": "JWT expiration (exp)",
+        "right": "Keep stateless access tokens short-lived (5 to 15 minutes)"
+      },
+      {
+        "left": "OAuth state parameter",
+        "right": "Verify on callback to prevent login CSRF"
+      }
+    ],
+    "explanation": "Each check closes a classic authentication or session-management vulnerability."
+  },
+  {
+    "id": "sessions-and-tokens-08",
+    "topic": "sessions-and-tokens",
+    "lesson": "oauth-and-oidc",
+    "type": "ordering",
+    "prompt": "Order the Authorization Code + PKCE flow for signing into Corner Cafe.",
+    "items": [
+      {
+        "id": "exchange",
+        "text": "Corner Cafe exchanges code + code_verifier on the back channel for tokens"
+      },
+      {
+        "id": "redir",
+        "text": "Corner Cafe redirects the browser to the IdP with code_challenge and state"
+      },
+      {
+        "id": "code",
+        "text": "IdP redirects back with a short-lived authorization code and state"
+      },
+      {
+        "id": "consent",
+        "text": "User logs in at the IdP and approves requested scopes"
+      }
+    ],
+    "answer": [
+      "redir",
+      "consent",
+      "code",
+      "exchange"
+    ],
+    "explanation": "PKCE binds the initial challenge to the back-channel code_verifier exchange."
+  },
+  {
+    "id": "network-defense-01",
+    "topic": "network-defense",
+    "lesson": "firewalls-and-segmentation",
+    "type": "single-choice",
+    "prompt": "Why should Corner Cafe put guest Wi-Fi on a separate VLAN from the POS terminal and back-office server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Segmentation isolates untrusted guest devices so an attacker on shop Wi-Fi cannot reach payment or internal systems"
+      },
+      {
+        "id": "b",
+        "text": "VLANs automatically encrypt HTTP traffic on port 80"
+      },
+      {
+        "id": "c",
+        "text": "Guest Wi-Fi cannot use DNS without sharing the POS subnet"
+      },
+      {
+        "id": "d",
+        "text": "Segmentation eliminates the need for strong passwords"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Network segmentation builds bulkheads that contain compromise and protect sensitive payment systems."
+  },
+  {
+    "id": "network-defense-02",
+    "topic": "network-defense",
+    "lesson": "ids-ips-waf-vpn",
+    "type": "single-choice",
+    "prompt": "What is the key operational difference between an IDS and an IPS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An IDS encrypts traffic while an IPS decrypts it"
+      },
+      {
+        "id": "b",
+        "text": "An IDS passively detects and alerts, while an IPS sits inline and can actively block traffic"
+      },
+      {
+        "id": "c",
+        "text": "An IDS only inspects HTTP while an IPS only inspects DNS"
+      },
+      {
+        "id": "d",
+        "text": "There is no difference—both block traffic inline"
+      }
+    ],
+    "answer": "b",
+    "explanation": "IDS monitors a copy of traffic and alerts without risking outages; IPS sits inline and can drop malicious packets."
+  },
+  {
+    "id": "network-defense-03",
+    "topic": "network-defense",
+    "lesson": "ids-ips-waf-vpn",
+    "type": "single-choice",
+    "prompt": "Why is a Web Application Firewall (WAF) considered defense in depth rather than a replacement for fixing code bugs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "WAFs cannot run over HTTPS"
+      },
+      {
+        "id": "b",
+        "text": "WAFs only work on SQLite databases"
+      },
+      {
+        "id": "c",
+        "text": "Attackers can bypass WAF signatures with encoding tricks and logic flaws, so underlying bugs must still be fixed"
+      },
+      {
+        "id": "d",
+        "text": "WAFs block all legitimate users by default"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A WAF filters noisy probes and provides temporary virtual patches, but secure code fixes the root cause."
+  },
+  {
+    "id": "network-defense-04",
+    "topic": "network-defense",
+    "lesson": "firewalls-and-segmentation",
+    "type": "single-choice",
+    "prompt": "When configuring ufw on a remote Linux server, what must you allow BEFORE running ufw enable with default deny incoming?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PostgreSQL port 5432 to 0.0.0.0/0"
+      },
+      {
+        "id": "b",
+        "text": "All UDP ports"
+      },
+      {
+        "id": "c",
+        "text": "Plain Telnet port 23"
+      },
+      {
+        "id": "d",
+        "text": "Your own admin SSH access (ideally restricted to your VPN or static admin IP)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Enabling default-deny inbound before allowing SSH locks you out of the remote server."
+  },
+  {
+    "id": "network-defense-05",
+    "topic": "network-defense",
+    "lesson": "firewalls-and-segmentation",
+    "type": "multiple-choice",
+    "prompt": "Which rules belong in a sound firewall and segmentation design for Corner Cafe? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Default-deny inbound policy on hosts"
+      },
+      {
+        "id": "b",
+        "text": "Keep database ports in a private subnet reachable only by the app server"
+      },
+      {
+        "id": "c",
+        "text": "Restrict SSH port 22 to a trusted admin VPN IP"
+      },
+      {
+        "id": "d",
+        "text": "Allow guest Wi-Fi devices to route directly to the POS subnet"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Default-deny inbound, private DB subnets, and restricted SSH minimize exposure; guest Wi-Fi must stay isolated."
+  },
+  {
+    "id": "network-defense-06",
+    "topic": "network-defense",
+    "lesson": "firewalls-and-segmentation",
+    "type": "fill-blank",
+    "prompt": "A ____ firewall tracks active connections so return packets for approved outbound requests are allowed while unsolicited inbound traffic is dropped.",
+    "answer": [
+      "stateful"
+    ],
+    "explanation": "Stateful firewalls maintain a connection table rather than judging every packet in isolation."
+  },
+  {
+    "id": "network-defense-07",
+    "topic": "network-defense",
+    "lesson": "ids-ips-waf-vpn",
+    "type": "match-pair",
+    "prompt": "Match each network control with its primary function.",
+    "pairs": [
+      {
+        "left": "Stateful firewall",
+        "right": "Filters connections by IP, port, and connection state"
+      },
+      {
+        "left": "IDS",
+        "right": "Monitors traffic passively and alerts on suspicious activity"
+      },
+      {
+        "left": "WAF",
+        "right": "Inspects Layer 7 HTTP requests to block web attack probes and bots"
+      },
+      {
+        "left": "VPN (WireGuard/IPsec)",
+        "right": "Builds an encrypted tunnel for remote administrative access"
+      }
+    ],
+    "explanation": "Each network layer control plays a distinct role in defense in depth."
+  },
+  {
+    "id": "network-defense-08",
+    "topic": "network-defense",
+    "lesson": "ids-ips-waf-vpn",
+    "type": "ordering",
+    "prompt": "Order the safe rollout of new detection/blocking rules on an intrusion prevention system.",
+    "items": [
+      {
+        "id": "block",
+        "text": "Switch proven, low-noise rules to inline IPS blocking mode"
+      },
+      {
+        "id": "detect",
+        "text": "Deploy new rules in passive IDS detect-only mode first"
+      },
+      {
+        "id": "tune",
+        "text": "Review alerts and tune out false positives affecting real orders"
+      }
+    ],
+    "answer": [
+      "detect",
+      "tune",
+      "block"
+    ],
+    "explanation": "Running in detect-only mode and tuning false positives prevents accidental outages when enabling inline blocking."
+  },
+  {
+    "id": "endpoint-hardening-01",
+    "topic": "endpoint-hardening",
+    "lesson": "os-hardening-basics",
+    "type": "single-choice",
+    "prompt": "Why should Corner Cafe's ordering web app run as a dedicated non-root user instead of root?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Least privilege limits the blast radius if an attacker exploits a flaw in the app"
+      },
+      {
+        "id": "b",
+        "text": "Linux forbids root from opening network sockets"
+      },
+      {
+        "id": "c",
+        "text": "Non-root users automatically get free TLS certificates"
+      },
+      {
+        "id": "d",
+        "text": "Python scripts cannot run as root"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Running as a dedicated non-root user prevents an application bug from immediately granting total host control."
+  },
+  {
+    "id": "endpoint-hardening-02",
+    "topic": "endpoint-hardening",
+    "lesson": "disk-encryption-and-edr",
+    "type": "single-choice",
+    "prompt": "What threat does full-disk encryption (BitLocker, FileVault, LUKS) primarily protect against?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malware running while the laptop is unlocked"
+      },
+      {
+        "id": "b",
+        "text": "Physical theft of a powered-off laptop or removed storage drive"
+      },
+      {
+        "id": "c",
+        "text": "SQL injection on a web server"
+      },
+      {
+        "id": "d",
+        "text": "Phishing emails sent to staff"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Once unlocked and booted, the OS decrypts files for running programs; FDE protects powered-off physical media."
+  },
+  {
+    "id": "endpoint-hardening-03",
+    "topic": "endpoint-hardening",
+    "lesson": "os-hardening-basics",
+    "type": "single-choice",
+    "prompt": "Which SSH configuration setting disables password brute-forcing on a Linux server?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PermitRootLogin yes"
+      },
+      {
+        "id": "b",
+        "text": "Port 80"
+      },
+      {
+        "id": "c",
+        "text": "PasswordAuthentication no (paired with PubkeyAuthentication yes)"
+      },
+      {
+        "id": "d",
+        "text": "AllowUsers everyone"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Disabling password authentication and requiring SSH keys eliminates password brute-force attacks."
+  },
+  {
+    "id": "endpoint-hardening-04",
+    "topic": "endpoint-hardening",
+    "lesson": "disk-encryption-and-edr",
+    "type": "single-choice",
+    "prompt": "Why is application allow-listing especially effective on Corner Cafe's counter POS tablet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces the need for OS patches"
+      },
+      {
+        "id": "b",
+        "text": "It encrypts Wi-Fi traffic automatically"
+      },
+      {
+        "id": "c",
+        "text": "It lets staff install any app they want"
+      },
+      {
+        "id": "d",
+        "text": "The POS tablet has a fixed single purpose, so allowing only approved signed apps blocks unauthorized binaries cleanly"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Allow-listing shines on single-purpose endpoints where the list of legitimate software rarely changes."
+  },
+  {
+    "id": "endpoint-hardening-05",
+    "topic": "endpoint-hardening",
+    "lesson": "os-hardening-basics",
+    "type": "multiple-choice",
+    "prompt": "Which steps belong in a Linux server hardening baseline? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apply timely security patches and follow CIS Benchmarks"
+      },
+      {
+        "id": "b",
+        "text": "Disable direct root SSH login and password authentication"
+      },
+      {
+        "id": "c",
+        "text": "Audit listening sockets with ss -tulnp to close unnecessary ports"
+      },
+      {
+        "id": "d",
+        "text": "Bind PostgreSQL to 0.0.0.0 so any internet host can connect"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Patching, hardened SSH, and minimal listening ports reduce host attack surface; databases should never bind publicly."
+  },
+  {
+    "id": "endpoint-hardening-06",
+    "topic": "endpoint-hardening",
+    "lesson": "disk-encryption-and-edr",
+    "type": "fill-blank",
+    "prompt": "Endpoint security tooling that continuously monitors live process behavior and can remotely isolate a compromised host is called ____.",
+    "answer": [
+      "EDR",
+      "Endpoint Detection and Response"
+    ],
+    "explanation": "EDR goes beyond static antivirus signatures to catch behavioral threats and speed containment."
+  },
+  {
+    "id": "endpoint-hardening-07",
+    "topic": "endpoint-hardening",
+    "lesson": "disk-encryption-and-edr",
+    "type": "match-pair",
+    "prompt": "Match each OS or endpoint control with what it defends.",
+    "pairs": [
+      {
+        "left": "CIS Benchmarks",
+        "right": "Vetted configuration hardening checklists for operating systems"
+      },
+      {
+        "left": "BitLocker / FileVault / LUKS",
+        "right": "Full-disk encryption protecting lost or stolen powered-off drives"
+      },
+      {
+        "left": "EDR",
+        "right": "Monitors live process trees and isolates compromised endpoints"
+      },
+      {
+        "left": "Host firewall",
+        "right": "Blocks unwanted inbound ports even on untrusted travel Wi-Fi"
+      }
+    ],
+    "explanation": "Combining configuration hardening, disk encryption, host firewalls, and EDR protects endpoints across scenarios."
+  },
+  {
+    "id": "endpoint-hardening-08",
+    "topic": "endpoint-hardening",
+    "lesson": "os-hardening-basics",
+    "type": "ordering",
+    "prompt": "Order the safe steps to switch a remote Linux server to key-only SSH.",
+    "items": [
+      {
+        "id": "test",
+        "text": "Verify key-based SSH login works in a second terminal before closing the first"
+      },
+      {
+        "id": "keys",
+        "text": "Install your public SSH key for the named admin user"
+      },
+      {
+        "id": "reload",
+        "text": "Validate config with sshd -t and reload the ssh service"
+      },
+      {
+        "id": "edit",
+        "text": "Set PermitRootLogin no and PasswordAuthentication no in sshd_config.d"
+      }
+    ],
+    "answer": [
+      "keys",
+      "edit",
+      "reload",
+      "test"
+    ],
+    "explanation": "Always install keys first, validate syntax, reload, and verify login in a new terminal before disconnecting."
+  },
+  {
+    "id": "logging-and-detection-01",
+    "topic": "logging-and-detection",
+    "lesson": "security-logging",
+    "type": "single-choice",
+    "prompt": "Which item must NEVER be written into Corner Cafe's security logs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plaintext passwords, session cookies, JWTs, or credit card numbers"
+      },
+      {
+        "id": "b",
+        "text": "UTC ISO-8601 timestamps"
+      },
+      {
+        "id": "c",
+        "text": "The event name such as auth.login.failed"
+      },
+      {
+        "id": "d",
+        "text": "The source IP address of a failed login"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Logging secrets or payment card data turns your log archive into a credential leak."
+  },
+  {
+    "id": "logging-and-detection-02",
+    "topic": "logging-and-detection",
+    "lesson": "security-logging",
+    "type": "single-choice",
+    "prompt": "Why should security logs be forwarded in real time to a centralized, append-only store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Local disks cannot store JSON files"
+      },
+      {
+        "id": "b",
+        "text": "An attacker who compromises the web server can otherwise wipe local /var/log files to erase their tracks"
+      },
+      {
+        "id": "c",
+        "text": "Centralized logs automatically patch CVEs"
+      },
+      {
+        "id": "d",
+        "text": "UTC timestamps only work in cloud databases"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Off-host, write-only log shipping preserves evidence even if the originating server is compromised."
+  },
+  {
+    "id": "logging-and-detection-03",
+    "topic": "logging-and-detection",
+    "lesson": "siem-and-detection",
+    "type": "single-choice",
+    "prompt": "What causes alert fatigue in a security team?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Synchronizing server clocks with NTP"
+      },
+      {
+        "id": "b",
+        "text": "Using structured JSON instead of plain text"
+      },
+      {
+        "id": "c",
+        "text": "Firing too many noisy false-positive alerts until responders ignore real incidents"
+      },
+      {
+        "id": "d",
+        "text": "Mapping detection rules to MITRE ATT&CK"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Un-tuned noisy rules bury real attacks in false positives and burn out responders."
+  },
+  {
+    "id": "logging-and-detection-04",
+    "topic": "logging-and-detection",
+    "lesson": "siem-and-detection",
+    "type": "single-choice",
+    "prompt": "A real attack occurs, but no alert fires. What is this outcome called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "True positive"
+      },
+      {
+        "id": "b",
+        "text": "False positive"
+      },
+      {
+        "id": "c",
+        "text": "True negative"
+      },
+      {
+        "id": "d",
+        "text": "False negative"
+      }
+    ],
+    "answer": "d",
+    "explanation": "A false negative is a missed real attack—the most dangerous detection failure."
+  },
+  {
+    "id": "logging-and-detection-05",
+    "topic": "logging-and-detection",
+    "lesson": "project-cafe-web-hardening",
+    "type": "multiple-choice",
+    "prompt": "Which controls were verified together in the Track 2 hardened Corner Cafe web stack? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parameterized sqlite3 queries stopping SQL injection"
+      },
+      {
+        "id": "b",
+        "text": "HTML output encoding paired with a strict CSP without unsafe-inline"
+      },
+      {
+        "id": "c",
+        "text": "Hardened __Host- session cookies and Strict-Transport-Security"
+      },
+      {
+        "id": "d",
+        "text": "Logging raw Authorization headers on every request"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "The Track 2 project combines parameterized SQL, output encoding + CSP, hardened cookies + HSTS, and scrubbed JSON logs."
+  },
+  {
+    "id": "logging-and-detection-06",
+    "topic": "logging-and-detection",
+    "lesson": "siem-and-detection",
+    "type": "fill-blank",
+    "prompt": "A central platform that ingests, normalizes, and correlates logs from many sources into security alerts is called a ____.",
+    "answer": [
+      "SIEM"
+    ],
+    "explanation": "SIEM stands for Security Information and Event Management."
+  },
+  {
+    "id": "logging-and-detection-07",
+    "topic": "logging-and-detection",
+    "lesson": "security-logging",
+    "type": "match-pair",
+    "prompt": "Match each logging practice with the problem it prevents.",
+    "pairs": [
+      {
+        "left": "Structured JSON logs",
+        "right": "Prevents newline log injection and makes fields searchable"
+      },
+      {
+        "left": "NTP clock sync in UTC",
+        "right": "Keeps incident timelines aligned across servers and time zones"
+      },
+      {
+        "left": "Central write-only log store",
+        "right": "Stops intruders from erasing local logs on a compromised host"
+      },
+      {
+        "left": "Correlation rules with thresholds",
+        "right": "Reduces false positives and alert fatigue"
+      }
+    ],
+    "explanation": "Good logging architecture makes detection reliable and forensic timelines trustworthy."
+  },
+  {
+    "id": "logging-and-detection-08",
+    "topic": "logging-and-detection",
+    "lesson": "siem-and-detection",
+    "type": "ordering",
+    "prompt": "Order how a SIEM turns raw logs into an actionable alert.",
+    "items": [
+      {
+        "id": "correlate",
+        "text": "Correlation rule spots 20 failed logins followed by 1 success from one IP"
+      },
+      {
+        "id": "ship",
+        "text": "Web API, SSH, and cloud services ship structured UTC logs in real time"
+      },
+      {
+        "id": "alert",
+        "text": "SIEM pages the responder with ATT&CK technique context and playbook steps"
+      },
+      {
+        "id": "norm",
+        "text": "SIEM normalizes fields like user and src_ip into a shared schema"
+      }
+    ],
+    "answer": [
+      "ship",
+      "norm",
+      "correlate",
+      "alert"
+    ],
+    "explanation": "Logs are shipped, normalized, correlated across events, and turned into high-signal alerts."
+  },
+  {
+    "id": "threat-modeling-01",
+    "topic": "threat-modeling",
+    "lesson": "threat-modeling-dfds",
+    "type": "single-choice",
+    "prompt": "Why is threat modeling most valuable during the architecture and design phase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Catching OWASP A06:2025 Insecure Design flaws on a whiteboard is far cheaper and faster than redesigning after launch"
+      },
+      {
+        "id": "b",
+        "text": "Threat modeling only works before any staff are hired"
+      },
+      {
+        "id": "c",
+        "text": "Data-flow diagrams automatically generate Python code"
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for logging and backups"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Fixing architectural flaws before writing code avoids costly rewrites and post-launch breaches."
+  },
+  {
+    "id": "threat-modeling-02",
+    "topic": "threat-modeling",
+    "lesson": "stride-and-attack-trees",
+    "type": "single-choice",
+    "prompt": "In STRIDE, which category is violated when a barista account calls an owner-only price-update endpoint?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repudiation"
+      },
+      {
+        "id": "b",
+        "text": "Elevation of Privilege"
+      },
+      {
+        "id": "c",
+        "text": "Denial of Service"
+      },
+      {
+        "id": "d",
+        "text": "Spoofing"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Elevation of Privilege occurs when a lower-privileged identity gains higher-privileged actions."
+  },
+  {
+    "id": "threat-modeling-03",
+    "topic": "threat-modeling",
+    "lesson": "stride-and-attack-trees",
+    "type": "single-choice",
+    "prompt": "In STRIDE, what does Repudiation mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flooding an API with traffic"
+      },
+      {
+        "id": "b",
+        "text": "Reading confidential customer emails"
+      },
+      {
+        "id": "c",
+        "text": "A user denying they performed an action because audit logs cannot prove it"
+      },
+      {
+        "id": "d",
+        "text": "Replacing a TLS certificate"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Repudiation is prevented by strong authentication combined with tamper-resistant audit logs."
+  },
+  {
+    "id": "threat-modeling-04",
+    "topic": "threat-modeling",
+    "lesson": "stride-and-attack-trees",
+    "type": "single-choice",
+    "prompt": "What does an attack tree show that a flat list of bugs does not?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exact CVE patch release dates"
+      },
+      {
+        "id": "b",
+        "text": "Every line of SQL in the codebase"
+      },
+      {
+        "id": "c",
+        "text": "The price of cyber insurance"
+      },
+      {
+        "id": "d",
+        "text": "The alternative (OR) and combined (AND) paths an attacker can take to reach a specific goal"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Attack trees visualize attacker paths toward a goal, highlighting the easiest doors to close first."
+  },
+  {
+    "id": "threat-modeling-05",
+    "topic": "threat-modeling",
+    "lesson": "threat-modeling-dfds",
+    "type": "multiple-choice",
+    "prompt": "Which are Adam Shostack's four questions of threat modeling? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "What are we working on?"
+      },
+      {
+        "id": "b",
+        "text": "What can go wrong?"
+      },
+      {
+        "id": "c",
+        "text": "What are we going to do about it?"
+      },
+      {
+        "id": "d",
+        "text": "Did we do a good enough job?"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "explanation": "All four questions form the practical threat-modeling loop."
+  },
+  {
+    "id": "threat-modeling-06",
+    "topic": "threat-modeling",
+    "lesson": "stride-and-attack-trees",
+    "type": "fill-blank",
+    "prompt": "In the STRIDE mnemonic, the I stands for ____ Disclosure.",
+    "answer": [
+      "Information"
+    ],
+    "explanation": "Information Disclosure corresponds to breaches of confidentiality."
+  },
+  {
+    "id": "threat-modeling-07",
+    "topic": "threat-modeling",
+    "lesson": "stride-and-attack-trees",
+    "type": "match-pair",
+    "prompt": "Match each STRIDE threat with the security property it violates.",
+    "pairs": [
+      {
+        "left": "Spoofing",
+        "right": "Authentication"
+      },
+      {
+        "left": "Tampering",
+        "right": "Integrity"
+      },
+      {
+        "left": "Information Disclosure",
+        "right": "Confidentiality"
+      },
+      {
+        "left": "Denial of Service",
+        "right": "Availability"
+      }
+    ],
+    "explanation": "STRIDE maps directly onto core security properties at every trust boundary."
+  },
+  {
+    "id": "threat-modeling-08",
+    "topic": "threat-modeling",
+    "lesson": "threat-modeling-dfds",
+    "type": "ordering",
+    "prompt": "Order the four questions of a practical threat-modeling session.",
+    "items": [
+      {
+        "id": "do",
+        "text": "What are we going to do about it?"
+      },
+      {
+        "id": "what",
+        "text": "What are we working on?"
+      },
+      {
+        "id": "check",
+        "text": "Did we do a good enough job?"
+      },
+      {
+        "id": "wrong",
+        "text": "What can go wrong?"
+      }
+    ],
+    "answer": [
+      "what",
+      "wrong",
+      "do",
+      "check"
+    ],
+    "explanation": "First map the system, then identify threats, then plan mitigations, then review effectiveness."
+  },
+  {
+    "id": "vulnerability-management-01",
+    "topic": "vulnerability-management",
+    "lesson": "asset-inventory-and-scanning",
+    "type": "single-choice",
+    "prompt": "Why is continuous asset inventory called step zero of vulnerability management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "You cannot scan or patch shadow servers and cloud assets you do not know exist"
+      },
+      {
+        "id": "b",
+        "text": "Asset inventory replaces vulnerability scanning"
+      },
+      {
+        "id": "c",
+        "text": "CVSS scores cannot be calculated without a spreadsheet"
+      },
+      {
+        "id": "d",
+        "text": "Scanners only work on Windows laptops"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Forgotten test servers and shadow cloud instances are prime targets for automated exploits."
+  },
+  {
+    "id": "vulnerability-management-02",
+    "topic": "vulnerability-management",
+    "lesson": "vulnerability-prioritization",
+    "type": "single-choice",
+    "prompt": "Finding A is CVSS 7.8, internet-facing, and in CISA KEV (EPSS 92%). Finding C is CVSS 9.8 on a private staging VM (not in KEV, EPSS 1.2%). Which should Corner Cafe Group patch first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finding C because 9.8 is always higher than 7.8"
+      },
+      {
+        "id": "b",
+        "text": "Finding A because it is internet-exposed and confirmed actively exploited in the wild"
+      },
+      {
+        "id": "c",
+        "text": "Neither—wait until the annual audit"
+      },
+      {
+        "id": "d",
+        "text": "Patch only whichever server has a shorter hostname"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Combining exposure, asset criticality, CISA KEV, and EPSS puts actively exploited public flaws first."
+  },
+  {
+    "id": "vulnerability-management-03",
+    "topic": "vulnerability-management",
+    "lesson": "asset-inventory-and-scanning",
+    "type": "single-choice",
+    "prompt": "Why do authenticated (credentialed) vulnerability scans produce fewer false positives than unauthenticated external scans?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They skip checking the operating system"
+      },
+      {
+        "id": "b",
+        "text": "They run only once per year"
+      },
+      {
+        "id": "c",
+        "text": "They inspect exact installed package versions from inside the host instead of guessing from network banners"
+      },
+      {
+        "id": "d",
+        "text": "They automatically install patches while scanning"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Banner-based external scans are easily fooled by backported Linux security patches; authenticated scans see exact package versions."
+  },
+  {
+    "id": "vulnerability-management-04",
+    "topic": "vulnerability-management",
+    "lesson": "vulnerability-prioritization",
+    "type": "single-choice",
+    "prompt": "What does EPSS (Exploit Prediction Scoring System) estimate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The dollar cost of a breach"
+      },
+      {
+        "id": "b",
+        "text": "The number of lines of code in a patch"
+      },
+      {
+        "id": "c",
+        "text": "The maximum possible CVSS score"
+      },
+      {
+        "id": "d",
+        "text": "The probability (0% to 100%) that a CVE will be exploited in the wild within the next 30 days"
+      }
+    ],
+    "answer": "d",
+    "explanation": "EPSS provides a data-driven probability of real-world exploitation over the next 30 days."
+  },
+  {
+    "id": "vulnerability-management-05",
+    "topic": "vulnerability-management",
+    "lesson": "vulnerability-prioritization",
+    "type": "multiple-choice",
+    "prompt": "Which factors should guide real-world vulnerability prioritization? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the CVE appears in CISA KEV"
+      },
+      {
+        "id": "b",
+        "text": "Whether the affected asset is internet-exposed and business-critical"
+      },
+      {
+        "id": "c",
+        "text": "EPSS exploitation probability alongside CVSS severity"
+      },
+      {
+        "id": "d",
+        "text": "Alphabetical order of the CVE identifier"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Risk-based triage combines active exploitation (KEV/EPSS), exposure, asset value, and CVSS severity."
+  },
+  {
+    "id": "vulnerability-management-06",
+    "topic": "vulnerability-management",
+    "lesson": "vulnerability-prioritization",
+    "type": "fill-blank",
+    "prompt": "CISA's public catalog of vulnerabilities with confirmed evidence of active exploitation in the wild is called CISA ____.",
+    "answer": [
+      "KEV",
+      "Known Exploited Vulnerabilities"
+    ],
+    "explanation": "CISA KEV flags flaws that defenders must prioritize urgently."
+  },
+  {
+    "id": "vulnerability-management-07",
+    "topic": "vulnerability-management",
+    "lesson": "vulnerability-prioritization",
+    "type": "match-pair",
+    "prompt": "Match each remediation choice with when it fits best.",
+    "pairs": [
+      {
+        "left": "Patch or upgrade",
+        "right": "Permanent fix whenever a vendor update is available"
+      },
+      {
+        "left": "Compensating control",
+        "right": "Temporary firewall block or virtual patch while awaiting a fix"
+      },
+      {
+        "left": "Documented risk acceptance",
+        "right": "Low-risk finding signed off by an owner with an expiry date"
+      },
+      {
+        "left": "Rescan verification",
+        "right": "Confirms the upgrade actually closed the vulnerability"
+      }
+    ],
+    "explanation": "Mature vulnerability management tracks remediation through verified closure."
+  },
+  {
+    "id": "vulnerability-management-08",
+    "topic": "vulnerability-management",
+    "lesson": "asset-inventory-and-scanning",
+    "type": "ordering",
+    "prompt": "Order the continuous vulnerability management lifecycle.",
+    "items": [
+      {
+        "id": "triage",
+        "text": "Prioritize findings using exposure, CISA KEV, EPSS, and CVSS"
+      },
+      {
+        "id": "inv",
+        "text": "Discover and inventory all assets with named owners"
+      },
+      {
+        "id": "verify",
+        "text": "Rescan to confirm remediation actually took effect"
+      },
+      {
+        "id": "scan",
+        "text": "Run authenticated, external, and CI dependency scans"
+      }
+    ],
+    "answer": [
+      "inv",
+      "scan",
+      "triage",
+      "verify"
+    ],
+    "explanation": "Inventory, scan, prioritize/fix, and verify closure in a continuous loop."
+  },
+  {
+    "id": "security-testing-01",
+    "topic": "security-testing",
+    "lesson": "authorized-security-testing",
+    "type": "single-choice",
+    "prompt": "What is the essential legal boundary separating an authorized penetration test from a computer crime?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explicit written authorization and signed Rules of Engagement defining scope"
+      },
+      {
+        "id": "b",
+        "text": "Using free open-source tools instead of commercial ones"
+      },
+      {
+        "id": "c",
+        "text": "Running scans only at night"
+      },
+      {
+        "id": "d",
+        "text": "Emailing the company after you finish testing"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Never scan or probe any system you do not own or hold written authorization to test."
+  },
+  {
+    "id": "security-testing-02",
+    "topic": "security-testing",
+    "lesson": "pentest-workflow-and-reporting",
+    "type": "single-choice",
+    "prompt": "What is the real deliverable of a professional penetration test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Downloading the entire customer database as proof"
+      },
+      {
+        "id": "b",
+        "text": "A clear, actionable remediation report with minimal reproduction steps and retest verification"
+      },
+      {
+        "id": "c",
+        "text": "Taking the production site offline during peak hours"
+      },
+      {
+        "id": "d",
+        "text": "A list of raw port numbers with no explanation"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The goal of authorized testing is helping engineers understand, fix, and verify root causes."
+  },
+  {
+    "id": "security-testing-03",
+    "topic": "security-testing",
+    "lesson": "authorized-security-testing",
+    "type": "single-choice",
+    "prompt": "Why do grey-box and white-box web pentests usually deliver more value per testing day than blind black-box tests?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Black-box tests are illegal"
+      },
+      {
+        "id": "b",
+        "text": "Grey-box tests skip written authorization"
+      },
+      {
+        "id": "c",
+        "text": "Giving testers user accounts or code lets them spend time finding deep authorization and logic flaws instead of guessing URLs"
+      },
+      {
+        "id": "d",
+        "text": "White-box tests never require retesting"
+      }
+    ],
+    "answer": "c",
+    "explanation": "In a fixed timebox, informed testing uncovers far more high-impact flaws like IDOR and broken workflows."
+  },
+  {
+    "id": "security-testing-04",
+    "topic": "security-testing",
+    "lesson": "authorized-security-testing",
+    "type": "single-choice",
+    "prompt": "How does a red team exercise differ from a standard web application penetration test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A red team never uses a scope document"
+      },
+      {
+        "id": "b",
+        "text": "A pentest is always automated with zero humans"
+      },
+      {
+        "id": "c",
+        "text": "A red team only checks SSL certificates"
+      },
+      {
+        "id": "d",
+        "text": "A red team runs a stealthy, goal-oriented simulation to test the defenders' detection and response capabilities"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Red teams test people, processes, and detection/response—best run after basic hygiene and monitoring exist."
+  },
+  {
+    "id": "security-testing-05",
+    "topic": "security-testing",
+    "lesson": "authorized-security-testing",
+    "type": "multiple-choice",
+    "prompt": "What must be specified in signed Rules of Engagement before testing begins? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exact in-scope domains, IP ranges, and out-of-scope exclusions"
+      },
+      {
+        "id": "b",
+        "text": "Authorized testing dates and allowed vs. forbidden techniques"
+      },
+      {
+        "id": "c",
+        "text": "Emergency stop-and-escalate contacts"
+      },
+      {
+        "id": "d",
+        "text": "Permission to test unrelated third-party SaaS providers without asking them"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Rules of Engagement define scope, exclusions, timing, methods, and emergency contacts—never unauthorized third parties."
+  },
+  {
+    "id": "security-testing-06",
+    "topic": "security-testing",
+    "lesson": "pentest-workflow-and-reporting",
+    "type": "fill-blank",
+    "prompt": "After engineers patch a finding from a penetration test, the tester performs a ____ to confirm the fix actually closed the flaw.",
+    "answer": [
+      "retest",
+      "retesting"
+    ],
+    "explanation": "Retesting prevents incomplete patches from leaving a reported bug open."
+  },
+  {
+    "id": "security-testing-07",
+    "topic": "security-testing",
+    "lesson": "pentest-workflow-and-reporting",
+    "type": "match-pair",
+    "prompt": "Match each common security testing tool with its authorized defensive use.",
+    "pairs": [
+      {
+        "left": "Nmap",
+        "right": "Audits open ports and exposed services on your own hosts"
+      },
+      {
+        "left": "Wireshark",
+        "right": "Inspects captured network packets in a lab or authorized network"
+      },
+      {
+        "left": "Burp Suite / OWASP ZAP",
+        "right": "Intercepts HTTP traffic to test headers, cookies, and auth in staging"
+      },
+      {
+        "left": "Vulnerability scanner",
+        "right": "Checks owned endpoints for known CVEs and misconfigurations"
+      }
+    ],
+    "explanation": "Every testing tool must be used strictly on systems you own or have written authorization to test."
+  },
+  {
+    "id": "security-testing-08",
+    "topic": "security-testing",
+    "lesson": "pentest-workflow-and-reporting",
+    "type": "ordering",
+    "prompt": "Order the phases of an authorized penetration test (NIST SP 800-115).",
+    "items": [
+      {
+        "id": "val",
+        "text": "Perform minimal controlled validation to prove real impact safely"
+      },
+      {
+        "id": "scope",
+        "text": "Finalize written authorization and Rules of Engagement"
+      },
+      {
+        "id": "rep",
+        "text": "Deliver actionable remediation report and retest fixes"
+      },
+      {
+        "id": "disc",
+        "text": "Discover endpoints, services, and analyze candidate flaws"
+      }
+    ],
+    "answer": [
+      "scope",
+      "disc",
+      "val",
+      "rep"
+    ],
+    "explanation": "Always start with written scope, then discover/analyze, validate safely, and report/retest."
+  },
+  {
+    "id": "incident-response-01",
+    "topic": "incident-response",
+    "lesson": "incident-response-lifecycle",
+    "type": "single-choice",
+    "prompt": "How did NIST SP 800-61 Rev. 3 (April 2025) modernize incident response guidance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It aligned incident response directly with the six functions of NIST CSF 2.0"
+      },
+      {
+        "id": "b",
+        "text": "It removed containment from incident response"
+      },
+      {
+        "id": "c",
+        "text": "It recommended paying ransomware demands immediately"
+      },
+      {
+        "id": "d",
+        "text": "It replaced all digital forensics with antivirus"
+      }
+    ],
+    "answer": "a",
+    "explanation": "NIST SP 800-61 Rev. 3 integrates incident response into NIST CSF 2.0's Govern, Identify, Protect, Detect, Respond, and Recover functions."
+  },
+  {
+    "id": "incident-response-02",
+    "topic": "incident-response",
+    "lesson": "digital-forensics",
+    "type": "single-choice",
+    "prompt": "According to the order of volatility (RFC 3227), which forensic evidence must be collected FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Offline backup tapes"
+      },
+      {
+        "id": "b",
+        "text": "RAM (memory) and active network connections / running processes"
+      },
+      {
+        "id": "c",
+        "text": "Archived centralized logs from last year"
+      },
+      {
+        "id": "d",
+        "text": "Printed paper invoices"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Volatile memory and live network state disappear instantly if power is lost or the host reboots."
+  },
+  {
+    "id": "incident-response-03",
+    "topic": "incident-response",
+    "lesson": "digital-forensics",
+    "type": "single-choice",
+    "prompt": "Why do forensic investigators compute a SHA-256 hash of acquired evidence immediately and maintain a chain of custody?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To compress the disk image into a smaller zip file"
+      },
+      {
+        "id": "b",
+        "text": "To decrypt ransomware files automatically"
+      },
+      {
+        "id": "c",
+        "text": "To prove mathematically that the evidence was not altered and document everyone who handled it"
+      },
+      {
+        "id": "d",
+        "text": "To speed up server reboots"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Cryptographic hashes and chain-of-custody logs preserve evidence integrity for technical and legal review."
+  },
+  {
+    "id": "incident-response-04",
+    "topic": "incident-response",
+    "lesson": "incident-response-lifecycle",
+    "type": "single-choice",
+    "prompt": "Why is changing a compromised user's password alone often NOT enough to contain an account takeover?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Passwords cannot be changed during an incident"
+      },
+      {
+        "id": "b",
+        "text": "Changing a password deletes all audit logs"
+      },
+      {
+        "id": "c",
+        "text": "MFA automatically turns off when a password changes"
+      },
+      {
+        "id": "d",
+        "text": "Existing session cookies, OAuth refresh tokens, or attacker-added persistence rules may remain active"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Containment and eradication must revoke active sessions/tokens and remove any persistence mechanisms."
+  },
+  {
+    "id": "incident-response-05",
+    "topic": "incident-response",
+    "lesson": "incident-response-lifecycle",
+    "type": "multiple-choice",
+    "prompt": "Which actions belong in a sound incident response practice? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Run periodic tabletop exercises to practice playbooks before a real crisis"
+      },
+      {
+        "id": "b",
+        "text": "Contain the threat and preserve volatile evidence before wiping a host"
+      },
+      {
+        "id": "c",
+        "text": "Hold a blameless post-incident review to fix systemic root causes"
+      },
+      {
+        "id": "d",
+        "text": "Immediately pull the power cord on every compromised server before capturing state"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Practiced playbooks, evidence preservation before wiping, and blameless reviews build real resilience."
+  },
+  {
+    "id": "incident-response-06",
+    "topic": "incident-response",
+    "lesson": "digital-forensics",
+    "type": "fill-blank",
+    "prompt": "A chronological audit log documenting who collected, held, and transferred forensic evidence is called a ____ of custody.",
+    "answer": [
+      "chain"
+    ],
+    "explanation": "Chain of custody establishes uninterrupted provenance for forensic evidence."
+  },
+  {
+    "id": "incident-response-07",
+    "topic": "incident-response",
+    "lesson": "incident-response-lifecycle",
+    "type": "match-pair",
+    "prompt": "Match each incident response stage with its main action.",
+    "pairs": [
+      {
+        "left": "Prepare",
+        "right": "Build playbooks, contact trees, logging, and tested backups before a crisis"
+      },
+      {
+        "left": "Contain",
+        "right": "Isolate the compromised account or host to stop further damage"
+      },
+      {
+        "left": "Eradicate",
+        "right": "Remove attacker persistence and patch the root-cause entry point"
+      },
+      {
+        "left": "Post-incident review",
+        "right": "Run a blameless review and turn lessons into engineering fixes"
+      }
+    ],
+    "explanation": "Each stage has a focused objective so responders act calmly under pressure."
+  },
+  {
+    "id": "incident-response-08",
+    "topic": "incident-response",
+    "lesson": "digital-forensics",
+    "type": "ordering",
+    "prompt": "Order these evidence sources from MOST volatile (collect first) to LEAST volatile (collect last).",
+    "items": [
+      {
+        "id": "disk",
+        "text": "Local SSD / cloud disk snapshot"
+      },
+      {
+        "id": "ram",
+        "text": "CPU cache and RAM (volatile memory)"
+      },
+      {
+        "id": "backup",
+        "text": "Centralized remote logs and offline backups"
+      },
+      {
+        "id": "net",
+        "text": "Active network connections and running process list"
+      }
+    ],
+    "answer": [
+      "ram",
+      "net",
+      "disk",
+      "backup"
+    ],
+    "explanation": "Collect RAM first, then live network/process state, then disk images, and finally remote/offline archives."
+  },
+  {
+    "id": "cloud-and-containers-01",
+    "topic": "cloud-and-containers",
+    "lesson": "cloud-security-basics",
+    "type": "single-choice",
+    "prompt": "Under the cloud Shared Responsibility Model, what is ALWAYS the customer's responsibility across IaaS, PaaS, and SaaS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer data, identity and access management (IAM), and configuration"
+      },
+      {
+        "id": "b",
+        "text": "Physical data-center guards and server hardware"
+      },
+      {
+        "id": "c",
+        "text": "Hypervisor internals"
+      },
+      {
+        "id": "d",
+        "text": "Nothing—the cloud provider secures everything"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Providers secure the cloud infrastructure itself; customers always secure their data, IAM, and configuration."
+  },
+  {
+    "id": "cloud-and-containers-02",
+    "topic": "cloud-and-containers",
+    "lesson": "container-security",
+    "type": "single-choice",
+    "prompt": "Why is a standard Linux container a weaker security boundary than a virtual machine for running untrusted hostile code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Containers cannot run Linux programs"
+      },
+      {
+        "id": "b",
+        "text": "Containers share the host OS kernel, so a kernel flaw can allow a container escape"
+      },
+      {
+        "id": "c",
+        "text": "Virtual machines cannot use firewalls"
+      },
+      {
+        "id": "d",
+        "text": "Containers always run with public IP addresses"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Namespaces and cgroups isolate processes on a shared kernel, whereas a VM runs its own isolated guest kernel."
+  },
+  {
+    "id": "cloud-and-containers-03",
+    "topic": "cloud-and-containers",
+    "lesson": "kubernetes-security",
+    "type": "single-choice",
+    "prompt": "Why should you never commit raw Kubernetes Secret YAML manifests to Git?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kubernetes rejects YAML files stored in Git"
+      },
+      {
+        "id": "b",
+        "text": "Secrets expire after 10 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Kubernetes Secret manifests are only Base64-encoded, not encrypted"
+      },
+      {
+        "id": "d",
+        "text": "Git cannot store Base64 strings"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Base64 is plain encoding with zero secrecy; manage secrets via external secret stores and enable etcd encryption at rest."
+  },
+  {
+    "id": "cloud-and-containers-04",
+    "topic": "cloud-and-containers",
+    "lesson": "cloud-security-basics",
+    "type": "single-choice",
+    "prompt": "A developer accidentally commits an AWS secret key to Git and removes the line in the next commit. What must Corner Cafe Group do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing—the latest commit no longer shows the key"
+      },
+      {
+        "id": "b",
+        "text": "Rename the repository to hide it"
+      },
+      {
+        "id": "c",
+        "text": "Base64-encode the key in a third commit"
+      },
+      {
+        "id": "d",
+        "text": "Immediately revoke and rotate the leaked key because it still exists in Git history"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Deleting a secret in a newer commit leaves it readable in Git history and caches—always revoke and rotate immediately."
+  },
+  {
+    "id": "cloud-and-containers-05",
+    "topic": "cloud-and-containers",
+    "lesson": "container-security",
+    "type": "multiple-choice",
+    "prompt": "Which practices harden a container image and runtime? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a minimal pinned base image and run as a non-root USER"
+      },
+      {
+        "id": "b",
+        "text": "Drop Linux capabilities (--cap-drop=ALL) and mount a read-only root filesystem"
+      },
+      {
+        "id": "c",
+        "text": "Inject secrets at runtime instead of baking them into image layers"
+      },
+      {
+        "id": "d",
+        "text": "Run containers with --privileged and mount /var/run/docker.sock"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Minimal non-root images, dropped capabilities, read-only rootfs, and runtime secrets harden containers; --privileged grants host root."
+  },
+  {
+    "id": "cloud-and-containers-06",
+    "topic": "cloud-and-containers",
+    "lesson": "container-security",
+    "type": "fill-blank",
+    "prompt": "Linux containers isolate processes with namespaces and cgroups but share the host's ____.",
+    "answer": [
+      "kernel"
+    ],
+    "explanation": "Sharing the host kernel is the fundamental architectural difference between containers and VMs."
+  },
+  {
+    "id": "cloud-and-containers-07",
+    "topic": "cloud-and-containers",
+    "lesson": "kubernetes-security",
+    "type": "match-pair",
+    "prompt": "Match each Kubernetes security control with what it enforces.",
+    "pairs": [
+      {
+        "left": "RBAC",
+        "right": "Least-privilege API permissions per ServiceAccount"
+      },
+      {
+        "left": "Pod Security Standards",
+        "right": "Blocks privileged and root containers at the namespace level"
+      },
+      {
+        "left": "NetworkPolicy",
+        "right": "Default-deny east-west pod networking with explicit allow rules"
+      },
+      {
+        "left": "External Secrets Store",
+        "right": "Syncs runtime secrets without committing Base64 YAML to Git"
+      }
+    ],
+    "explanation": "Together, these four controls lock down a production Kubernetes cluster."
+  },
+  {
+    "id": "cloud-and-containers-08",
+    "topic": "cloud-and-containers",
+    "lesson": "container-security",
+    "type": "ordering",
+    "prompt": "Order a sound container hardening workflow from build to deploy.",
+    "items": [
+      {
+        "id": "scan",
+        "text": "Scan the built image for known CVEs before pushing"
+      },
+      {
+        "id": "base",
+        "text": "Start from a minimal pinned base image with a non-root USER"
+      },
+      {
+        "id": "run",
+        "text": "Run with --read-only, --cap-drop=ALL, and runtime-injected secrets"
+      }
+    ],
+    "answer": [
+      "base",
+      "scan",
+      "run"
+    ],
+    "explanation": "Build minimal non-root images, scan them in CI, and run them with least privileges and runtime secrets."
+  },
+  {
+    "id": "devsecops-01",
+    "topic": "devsecops",
+    "lesson": "devsecops-and-ci-checks",
+    "type": "single-choice",
+    "prompt": "What does Software Composition Analysis (SCA) inspect in a CI/CD pipeline?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Third-party dependency lockfiles and container layers for known vulnerabilities"
+      },
+      {
+        "id": "b",
+        "text": "Live HTTP headers on a running staging server"
+      },
+      {
+        "id": "c",
+        "text": "Employee laptops for BitLocker status"
+      },
+      {
+        "id": "d",
+        "text": "Physical badge access logs"
+      }
+    ],
+    "answer": "a",
+    "explanation": "SCA focuses on open-source and third-party dependencies, complementing SAST (your own code) and DAST (running apps)."
+  },
+  {
+    "id": "devsecops-02",
+    "topic": "devsecops",
+    "lesson": "supply-chain-security",
+    "type": "single-choice",
+    "prompt": "How does an SBOM (Software Bill of Materials) help Corner Cafe Group when a major new library CVE is announced?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It automatically patches every server"
+      },
+      {
+        "id": "b",
+        "text": "It lets the team query every release's exact direct and transitive dependencies in seconds to see what is affected"
+      },
+      {
+        "id": "c",
+        "text": "It replaces the need for TLS certificates"
+      },
+      {
+        "id": "d",
+        "text": "It prevents phishing emails from reaching developers"
+      }
+    ],
+    "answer": "b",
+    "explanation": "An archived CycloneDX or SPDX SBOM gives instant visibility into which builds contain a vulnerable package."
+  },
+  {
+    "id": "devsecops-03",
+    "topic": "devsecops",
+    "lesson": "supply-chain-security",
+    "type": "single-choice",
+    "prompt": "Why should third-party GitHub Actions be pinned to full 40-character commit SHAs instead of mutable tags like @v2?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GitHub refuses to run actions with short tags"
+      },
+      {
+        "id": "b",
+        "text": "Commit SHAs run ten times faster"
+      },
+      {
+        "id": "c",
+        "text": "A mutable tag can be silently repointed to malicious code if the action's repository is compromised"
+      },
+      {
+        "id": "d",
+        "text": "Commit SHAs encrypt all workflow logs"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Pinning immutable commit SHAs prevents silent upstream tampering in CI/CD pipelines."
+  },
+  {
+    "id": "devsecops-04",
+    "topic": "devsecops",
+    "lesson": "devsecops-and-ci-checks",
+    "type": "single-choice",
+    "prompt": "Why is setting explicit minimal permissions (such as contents: read) in a GitHub Actions workflow important?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It disables secret scanning"
+      },
+      {
+        "id": "b",
+        "text": "It makes Python install packages without a lockfile"
+      },
+      {
+        "id": "c",
+        "text": "It allows any pull request to publish production releases"
+      },
+      {
+        "id": "d",
+        "text": "It enforces least privilege so a compromised CI step cannot push code or publish releases"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Scoping CI workflow tokens limits blast radius if a dependency or script in the build is compromised."
+  },
+  {
+    "id": "devsecops-05",
+    "topic": "devsecops",
+    "lesson": "supply-chain-security",
+    "type": "multiple-choice",
+    "prompt": "Which controls defend against OWASP A03:2025 Software Supply Chain Failures? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Commit lockfiles and install with frozen commands like npm ci"
+      },
+      {
+        "id": "b",
+        "text": "Pin third-party CI actions to immutable commit SHAs"
+      },
+      {
+        "id": "c",
+        "text": "Generate SBOMs and sign release artifacts on isolated CI runners (SLSA)"
+      },
+      {
+        "id": "d",
+        "text": "Use mutable @main branches for every third-party build script"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Pinned lockfiles, SHA-pinned CI actions, SBOMs, and signed isolated builds protect the software supply chain."
+  },
+  {
+    "id": "devsecops-06",
+    "topic": "devsecops",
+    "lesson": "devsecops-and-ci-checks",
+    "type": "fill-blank",
+    "prompt": "Integrating security checks early into design and pull requests—before production—is often called shifting ____.",
+    "answer": [
+      "left"
+    ],
+    "explanation": "Shifting left finds and fixes flaws when they are cheapest and safest to remediate."
+  },
+  {
+    "id": "devsecops-07",
+    "topic": "devsecops",
+    "lesson": "devsecops-and-ci-checks",
+    "type": "match-pair",
+    "prompt": "Match each automated DevSecOps check with what it inspects.",
+    "pairs": [
+      {
+        "left": "SAST",
+        "right": "Your own source code without executing it"
+      },
+      {
+        "left": "SCA",
+        "right": "Third-party dependency lockfiles for known CVEs"
+      },
+      {
+        "left": "IaC scanning",
+        "right": "Terraform, Dockerfiles, and Kubernetes manifests for misconfigs"
+      },
+      {
+        "left": "DAST",
+        "right": "A running staging application over HTTP"
+      }
+    ],
+    "explanation": "Layering all five checks (plus secret scanning) covers code, dependencies, configs, and runtime behavior."
+  },
+  {
+    "id": "devsecops-08",
+    "topic": "devsecops",
+    "lesson": "devsecops-and-ci-checks",
+    "type": "ordering",
+    "prompt": "Order when each security practice runs across a Secure SDLC.",
+    "items": [
+      {
+        "id": "ci",
+        "text": "PR triggers secret scanning, SCA, SAST, and IaC checks"
+      },
+      {
+        "id": "design",
+        "text": "Engineers run a lightweight DFD + STRIDE threat model"
+      },
+      {
+        "id": "deploy",
+        "text": "Signed artifact with SBOM deploys after DAST passes on staging"
+      }
+    ],
+    "answer": [
+      "design",
+      "ci",
+      "deploy"
+    ],
+    "explanation": "Threat model at design, run fast static/dependency checks on PRs, and verify runtime and signatures before deploy."
+  },
+  {
+    "id": "governance-risk-compliance-01",
+    "topic": "governance-risk-compliance",
+    "lesson": "governance-and-risk",
+    "type": "single-choice",
+    "prompt": "In the security document hierarchy, what is the difference between a Policy and a Procedure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Policy is a short high-level mandate stating what must be true; a Procedure gives step-by-step instructions to carry it out"
+      },
+      {
+        "id": "b",
+        "text": "A Policy is optional while a Procedure is optional too"
+      },
+      {
+        "id": "c",
+        "text": "A Policy lists exact CLI commands while a Procedure is a legal contract"
+      },
+      {
+        "id": "d",
+        "text": "They are identical terms"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Short, stable Policies set direction; Standards set measurable minimums; Procedures document operational steps."
+  },
+  {
+    "id": "governance-risk-compliance-02",
+    "topic": "governance-risk-compliance",
+    "lesson": "governance-and-risk",
+    "type": "single-choice",
+    "prompt": "Corner Cafe Group decides not to store customer birthdates or government IDs at all. Which risk treatment is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Risk transfer"
+      },
+      {
+        "id": "b",
+        "text": "Risk avoidance"
+      },
+      {
+        "id": "c",
+        "text": "Risk acceptance"
+      },
+      {
+        "id": "d",
+        "text": "Risk obfuscation"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Avoidance eliminates the risk completely by choosing not to perform the risky activity or collect the sensitive data."
+  },
+  {
+    "id": "governance-risk-compliance-03",
+    "topic": "governance-risk-compliance",
+    "lesson": "compliance-and-privacy",
+    "type": "single-choice",
+    "prompt": "Which mandatory industry standard applies to organizations storing, processing, or transmitting payment card data (fully enforced in v4.0.1 since March 2025)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HIPAA"
+      },
+      {
+        "id": "b",
+        "text": "MITRE ATT&CK"
+      },
+      {
+        "id": "c",
+        "text": "PCI DSS 4.0.1"
+      },
+      {
+        "id": "d",
+        "text": "RFC 8446"
+      }
+    ],
+    "answer": "c",
+    "explanation": "PCI DSS 4.0.1 governs payment card security; using a tokenized payment processor dramatically shrinks your compliance scope."
+  },
+  {
+    "id": "governance-risk-compliance-04",
+    "topic": "governance-risk-compliance",
+    "lesson": "compliance-and-privacy",
+    "type": "single-choice",
+    "prompt": "Why do security leaders say compliance is a floor, not a ceiling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compliance audits are illegal to repeat annually"
+      },
+      {
+        "id": "b",
+        "text": "Compliance frameworks forbid using MFA or encryption"
+      },
+      {
+        "id": "c",
+        "text": "Privacy laws do not require any security controls"
+      },
+      {
+        "id": "d",
+        "text": "Passing an audit proves you met baseline requirements on audit day, not that you are continuously safe against evolving threats"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Compliance sets a minimum bar; continuous risk reduction, patching, and monitoring create real security."
+  },
+  {
+    "id": "governance-risk-compliance-05",
+    "topic": "governance-risk-compliance",
+    "lesson": "compliance-and-privacy",
+    "type": "multiple-choice",
+    "prompt": "Which statements accurately compare privacy and security? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Security protects data from unauthorized access; privacy governs lawful collection, purpose, and user rights"
+      },
+      {
+        "id": "b",
+        "text": "An organization can keep data tightly encrypted yet still violate privacy by selling it without consent"
+      },
+      {
+        "id": "c",
+        "text": "Data minimization strengthens both privacy and security at the same time"
+      },
+      {
+        "id": "d",
+        "text": "Encrypting a database automatically makes you compliant with GDPR"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Privacy and security overlap closely but are distinct; encryption alone does not satisfy legal privacy duties."
+  },
+  {
+    "id": "governance-risk-compliance-06",
+    "topic": "governance-risk-compliance",
+    "lesson": "governance-and-risk",
+    "type": "fill-blank",
+    "prompt": "The four standard risk treatments are mitigate, transfer, avoid, and ____.",
+    "answer": [
+      "accept"
+    ],
+    "explanation": "Risk acceptance must be deliberate, owner-approved, and time-bound in a risk register."
+  },
+  {
+    "id": "governance-risk-compliance-07",
+    "topic": "governance-risk-compliance",
+    "lesson": "compliance-and-privacy",
+    "type": "match-pair",
+    "prompt": "Match each framework or regulation with its primary scope.",
+    "pairs": [
+      {
+        "left": "NIST CSF 2.0",
+        "right": "Voluntary six-function blueprint for a complete security program"
+      },
+      {
+        "left": "ISO/IEC 27001",
+        "right": "Certifiable international standard for an ISMS"
+      },
+      {
+        "left": "SOC 2",
+        "right": "Independent attestation report of Trust Services Criteria for business clients"
+      },
+      {
+        "left": "GDPR",
+        "right": "EU law governing personal data rights, consent, and breach notice"
+      }
+    ],
+    "explanation": "Knowing each framework's scope clarifies what is voluntary, contractual, or legally mandated."
+  },
+  {
+    "id": "governance-risk-compliance-08",
+    "topic": "governance-risk-compliance",
+    "lesson": "governance-and-risk",
+    "type": "ordering",
+    "prompt": "Order the four steps of the continuous risk management cycle.",
+    "items": [
+      {
+        "id": "treat",
+        "text": "Treat each risk deliberately (mitigate, transfer, avoid, or accept)"
+      },
+      {
+        "id": "id",
+        "text": "Identify valuable assets, threats, and weaknesses"
+      },
+      {
+        "id": "mon",
+        "text": "Monitor and review risks regularly as systems evolve"
+      },
+      {
+        "id": "assess",
+        "text": "Assess likelihood and impact"
+      }
+    ],
+    "answer": [
+      "id",
+      "assess",
+      "treat",
+      "mon"
+    ],
+    "explanation": "Risk management cycles continuously: Identify, Assess, Treat, and Monitor."
+  },
+  {
+    "id": "security-program-01",
+    "topic": "security-program",
+    "lesson": "security-program-design",
+    "type": "single-choice",
+    "prompt": "Which function was added in NIST CSF 2.0 to steer policy, risk strategy, and ownership across the other five functions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Govern"
+      },
+      {
+        "id": "b",
+        "text": "Encrypt"
+      },
+      {
+        "id": "c",
+        "text": "Quarantine"
+      },
+      {
+        "id": "d",
+        "text": "Penetrate"
+      }
+    ],
+    "answer": "a",
+    "explanation": "NIST CSF 2.0 added Govern alongside Identify, Protect, Detect, Respond, and Recover."
+  },
+  {
+    "id": "security-program-02",
+    "topic": "security-program",
+    "lesson": "security-program-design",
+    "type": "single-choice",
+    "prompt": "Which metric is a meaningful outcome KPI rather than a vanity metric?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Firewall blocked 4 million packets this month"
+      },
+      {
+        "id": "b",
+        "text": "Percentage of internet-facing CISA KEV vulnerabilities patched within 72 hours"
+      },
+      {
+        "id": "c",
+        "text": "Security policy PDF reached 100 pages"
+      },
+      {
+        "id": "d",
+        "text": "Number of unread SIEM rules enabled"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Patching SLA for exposed KEV flaws directly measures risk reduction, unlike raw packet or page counts."
+  },
+  {
+    "id": "security-program-03",
+    "topic": "security-program",
+    "lesson": "project-cafe-security-program",
+    "type": "single-choice",
+    "prompt": "In Corner Cafe Group's 90-day roadmap, which controls belong in Days 1–30 (Tier 1 fundamentals)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buying an AI threat-hunting suite before enabling MFA"
+      },
+      {
+        "id": "b",
+        "text": "Running a stealthy red-team exercise without any logs"
+      },
+      {
+        "id": "c",
+        "text": "Enforcing FIDO2 passkeys on admin accounts, blocking public storage buckets, verifying offline backups, and patching exposed KEV flaws"
+      },
+      {
+        "id": "d",
+        "text": "Rewriting the ordering API in a new programming language"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Tier 1 fundamentals close the highest-likelihood, highest-impact breach paths immediately."
+  },
+  {
+    "id": "security-program-04",
+    "topic": "security-program",
+    "lesson": "project-cafe-security-program",
+    "type": "single-choice",
+    "prompt": "How does Corner Cafe Group drastically reduce both breach impact and PCI DSS 4.0.1 audit scope for credit card payments?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Storing card numbers in a Base64-encoded JSON file"
+      },
+      {
+        "id": "b",
+        "text": "Allowing guest Wi-Fi devices to access the POS terminal"
+      },
+      {
+        "id": "c",
+        "text": "Printing card numbers in server logs for debugging"
+      },
+      {
+        "id": "d",
+        "text": "Delegating card processing to a tokenized PCI-compliant payment gateway so raw card numbers never touch Corner Cafe's database"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Risk transfer and avoidance via tokenized payment gateways keep raw card data out of your systems."
+  },
+  {
+    "id": "security-program-05",
+    "topic": "security-program",
+    "lesson": "security-program-design",
+    "type": "multiple-choice",
+    "prompt": "Which practices make a security program resilient over time? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Invest across all six NIST CSF 2.0 functions instead of only prevention"
+      },
+      {
+        "id": "b",
+        "text": "Prioritize Tier 1 fundamentals before exotic security tools"
+      },
+      {
+        "id": "c",
+        "text": "Track outcome KPIs like MFA coverage, KEV SLA, and backup restore drills"
+      },
+      {
+        "id": "d",
+        "text": "Treat the security program as finished once the first audit passes"
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explanation": "Resilient security programs span all six CSF 2.0 functions and operate as a continuous improvement loop."
+  },
+  {
+    "id": "security-program-06",
+    "topic": "security-program",
+    "lesson": "security-program-design",
+    "type": "fill-blank",
+    "prompt": "NIST CSF 2.0 organizes a security program into six functions: Govern, Identify, Protect, Detect, ____, and Recover.",
+    "answer": [
+      "Respond"
+    ],
+    "explanation": "Respond handles containment, eradication, and evidence preservation when Detect surfaces an incident."
+  },
+  {
+    "id": "security-program-07",
+    "topic": "security-program",
+    "lesson": "project-cafe-security-program",
+    "type": "match-pair",
+    "prompt": "Match each Corner Cafe Group control with its NIST CSF 2.0 function.",
+    "pairs": [
+      {
+        "left": "Quarterly risk register and written policies",
+        "right": "Govern"
+      },
+      {
+        "left": "Asset inventory and DFD/STRIDE threat models",
+        "right": "Identify"
+      },
+      {
+        "left": "FIDO2 passkeys, parameterized SQL, and private buckets",
+        "right": "Protect"
+      },
+      {
+        "left": "Tested 3-2-1 offline backups and blameless postmortems",
+        "right": "Recover"
+      }
+    ],
+    "explanation": "Every technical and organizational control in the course fits cleanly into NIST CSF 2.0."
+  },
+  {
+    "id": "security-program-08",
+    "topic": "security-program",
+    "lesson": "project-cafe-security-program",
+    "type": "ordering",
+    "prompt": "Order how layered controls protect Corner Cafe Group when a store manager falls for a phishing email.",
+    "items": [
+      {
+        "id": "det",
+        "text": "Detect: SIEM flags repeated failed login attempts from a new IP"
+      },
+      {
+        "id": "prot",
+        "text": "Protect: FIDO2 passkey refuses to sign for the lookalike phishing domain"
+      },
+      {
+        "id": "recov",
+        "text": "Recover: Blameless review tightens email filtering without shaming staff"
+      },
+      {
+        "id": "resp",
+        "text": "Respond: Playbook revokes active sessions and blocks the sender"
+      }
+    ],
+    "answer": [
+      "prot",
+      "det",
+      "resp",
+      "recov"
+    ],
+    "explanation": "Defense in depth ensures Protect, Detect, Respond, and Recover work together so one human slip is not fatal."
   }
 ]

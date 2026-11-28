@@ -3,7 +3,7 @@ slug: project-cafe-web-hardening
 title: "Project: the hardened Corner Café web stack"
 topic: logging-and-detection
 kind: build
-summary: "Apply Track 2 by fixing four real vulnerabilities in Corner Café's ordering web service: SQLi, XSS + CSP, hardened cookies + HSTS, and scrubbed JSON security logging."
+summary: "Apply Track 2 by fixing four real flaws in Corner Café's ordering service: SQLi, XSS + CSP, hardened cookies + HSTS, and scrubbed JSON security logs."
 goal: "Harden a web endpoint against SQL injection, XSS, insecure cookies/headers, and leaky logging, and verify every fix automatically."
 requires: [siem-and-detection]
 tags: [project, web-security, hardening, sql-injection, xss, logging]
@@ -69,16 +69,12 @@ def render_review(text: str) -> str:
     return f"<p>{html.escape(text, quote=True)}</p>"
 
 def security_headers(session_id: str) -> dict[str, str]:
+    csp = "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+    cookie = f"__Host-session={session_id}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=28800"
     return {
-        "Content-Security-Policy": (
-            "default-src 'self'; script-src 'self'; "
-            "object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
-        ),
+        "Content-Security-Policy": csp,
         "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
-        "Set-Cookie": (
-            f"__Host-session={session_id}; "
-            "HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=28800"
-        ),
+        "Set-Cookie": cookie,
     }
 ```
 

@@ -170,6 +170,16 @@
     "definedIn": "social-engineering"
   },
   {
+    "term": "trust boundary",
+    "definition": "A line where data crosses from an untrusted zone (like a browser) into a trusted zone (like your backend).",
+    "definedIn": "web-trust-boundaries"
+  },
+  {
+    "term": "CORS",
+    "definition": "Cross-Origin Resource Sharing: HTTP response headers letting a server opt specific cross-origin pages into reading responses.",
+    "definedIn": "same-origin-and-cors"
+  },
+  {
     "term": "SQL injection",
     "aliases": ["SQLi"],
     "definition": "An attack where untrusted input changes the structure of a database query instead of staying plain data.",
@@ -186,5 +196,123 @@
     "aliases": ["allowlist"],
     "definition": "A fixed list of known-safe values where anything not on the list is rejected or mapped to a safe default.",
     "definedIn": "sql-injection"
+  },
+  {
+    "term": "command injection",
+    "definition": "An attack where untrusted input injects shell metacharacters into an OS command string.",
+    "definedIn": "command-injection-and-validation"
+  },
+  {
+    "term": "cross-site scripting",
+    "aliases": ["XSS"],
+    "definition": "An injection flaw where untrusted input is rendered so the browser executes it as JavaScript in your origin.",
+    "definedIn": "cross-site-scripting"
+  },
+  {
+    "term": "Content Security Policy",
+    "aliases": ["CSP"],
+    "definition": "An HTTP response header telling the browser which script, style, and resource sources are permitted to load and run.",
+    "definedIn": "cross-site-scripting"
+  },
+  {
+    "term": "CSRF",
+    "definition": "Cross-Site Request Forgery: tricking an authenticated user's browser into sending an unintended state-changing request.",
+    "definedIn": "csrf-defense"
+  },
+  {
+    "term": "SSRF",
+    "definition": "Server-Side Request Forgery: tricking a server into making network requests to internal or unintended destinations.",
+    "definedIn": "ssrf-and-fail-safe-errors"
+  },
+  {
+    "term": "TLS",
+    "definition": "Transport Layer Security: the cryptographic protocol that protects network connections with encryption, integrity, and server authentication.",
+    "definedIn": "tls-and-https"
+  },
+  {
+    "term": "Certificate Authority",
+    "definition": "A trusted organization that verifies domain ownership and digitally signs X.509 certificates.",
+    "definedIn": "certificates-and-pki"
+  },
+  {
+    "term": "HSTS",
+    "definition": "HTTP Strict Transport Security: an HTTPS response header instructing browsers to connect only over HTTPS for a domain.",
+    "definedIn": "certificates-and-pki"
+  },
+  {
+    "term": "JWT",
+    "definition": "JSON Web Token: a compact Base64URL-encoded token carrying cryptographically signed claims (readable without a key).",
+    "definedIn": "jwt-security"
+  },
+  {
+    "term": "OAuth 2.0",
+    "definition": "An authorization framework letting users grant an app scoped API access via tokens without sharing their password.",
+    "definedIn": "oauth-and-oidc"
+  },
+  {
+    "term": "OpenID Connect",
+    "aliases": ["OIDC"],
+    "definition": "An identity layer built on OAuth 2.0 that issues a signed JWT ID token proving user authentication.",
+    "definedIn": "oauth-and-oidc"
+  },
+  {
+    "term": "network segmentation",
+    "definition": "Dividing a network into isolated zones with firewall rules controlling what traffic may cross between them.",
+    "definedIn": "firewalls-and-segmentation"
+  },
+  {
+    "term": "WAF",
+    "definition": "Web Application Firewall: an inline Layer 7 HTTP filter that blocks common web attack probes and bots.",
+    "definedIn": "ids-ips-waf-vpn"
+  },
+  {
+    "term": "EDR",
+    "definition": "Endpoint Detection and Response: host monitoring that tracks live process and network behavior and can isolate compromised devices.",
+    "definedIn": "disk-encryption-and-edr"
+  },
+  {
+    "term": "SIEM",
+    "definition": "Security Information and Event Management: a central platform that ingests, normalizes, and correlates logs into alerts.",
+    "definedIn": "siem-and-detection"
+  },
+  {
+    "term": "threat modeling",
+    "definition": "Analyzing a system's design upfront to identify what can go wrong, prioritize risks, and design mitigations before coding.",
+    "definedIn": "threat-modeling-dfds"
+  },
+  {
+    "term": "STRIDE",
+    "definition": "A six-category threat-modeling mnemonic: Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege.",
+    "definedIn": "stride-and-attack-trees"
+  },
+  {
+    "term": "CISA KEV",
+    "definition": "CISA's Known Exploited Vulnerabilities catalog listing CVEs with confirmed active exploitation in the wild.",
+    "definedIn": "vulnerability-prioritization"
+  },
+  {
+    "term": "EPSS",
+    "definition": "Exploit Prediction Scoring System: a 0% to 100% estimate of how likely a CVE is to be exploited within 30 days.",
+    "definedIn": "vulnerability-prioritization"
+  },
+  {
+    "term": "Rules of Engagement",
+    "definition": "A signed legal document defining scope, timing, allowed techniques, and emergency contacts for an authorized security test.",
+    "definedIn": "authorized-security-testing"
+  },
+  {
+    "term": "chain of custody",
+    "definition": "A chronological audit trail recording everyone who collected, held, or transferred forensic evidence to prove integrity.",
+    "definedIn": "digital-forensics"
+  },
+  {
+    "term": "DevSecOps",
+    "definition": "Integrating automated security checks and shared ownership across design, coding, CI/CD, and operations.",
+    "definedIn": "devsecops-and-ci-checks"
+  },
+  {
+    "term": "SBOM",
+    "definition": "Software Bill of Materials: a machine-readable inventory (CycloneDX/SPDX) of every direct and transitive library in a build.",
+    "definedIn": "supply-chain-security"
   }
 ]

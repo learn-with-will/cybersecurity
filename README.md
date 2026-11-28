@@ -1,88 +1,39 @@
-# Cybersecurity Learning Portal
+# Cybersecurity Learn
 
-A **frontend-only** Cybersecurity course: read Markdown lessons, take quizzes, and track
-your progress — all in the browser. No sign-up, no backend.
+The content of the Cybersecurity course at <https://learn-with-will.github.io/cybersecurity/>: **54 guided lessons** across **3 tracks and 24 chapters** (updated for **OWASP Top 10:2025**, **NIST CSF 2.0**, **NIST SP 800-63-4**, **NIST SP 800-61 Rev. 3**, **CVSS v4.0**, and **PCI DSS 4.0.1**), plus a balanced bank of **192 quiz questions** and a plain-English glossary.
 
-## What this is
+This repository holds **content only**. The site itself (lesson reader, guided roadmap, quizzes, progress tracking, and optional sign-in) is the shared [course shell](https://github.com/learn-with-will/course-shell).
 
-The portal shell is built with React 19, Vite, TypeScript, React Router, Tailwind CSS v4,
-`marked`, and PrismJS. It renders a **24-lesson curriculum** that takes you from "what is
-cybersecurity?" through the foundations — the CIA triad, the threat landscape, core principles,
-networking, cryptography, authentication, and access control — into hands-on defense (web
-application security and the OWASP Top 10, injection, XSS/CSRF, TLS and PKI, sessions and tokens,
-network defense, endpoint hardening, and detection) and on to production security (threat modeling,
-vulnerability management, penetration testing, incident response, cloud and container security,
-DevSecOps, and governance/risk/compliance), ending in a capstone that designs a defense-in-depth
-security program. Every lesson is written in plain, welcoming English, keeps a defensive framing,
-and is verified against primary sources (see **Sources** below).
-
-Progress, bookmarks, and quiz scores live in `localStorage` under `cybersecurity-learning-*` keys,
-so nothing leaves your machine.
-
-## Run it locally
-
-```bash
-npm install
-npm run dev      # start the dev server
-npm run build    # type-check + production build into dist/
-npm run preview  # serve the production build
+```text
+course.json              name, tracks, lesson kinds, brand colours, home page copy, code languages
+content/topics.json      the 24 chapters in roadmap order across 3 tracks
+content/lessons/*.md     one guided lesson per file (concept, task, build, troubleshoot)
+content/glossary.json    plain-English definitions for security terms
+content/legacy.json      redirects from the original 24 React-era lesson URLs
+quiz/questions.json      the 192-question bank (8 per chapter, all 5 question types)
+prompts/                 guided authoring contract, sources, and high-risk facts checklist
+revamp/                  diagnosis, outline, and revamp plan
 ```
 
-## How the content works
+## Tracks
 
-The app is **data-driven** — adding a lesson needs no code changes:
+1. **Foundations** (Chapters 1–8, 18 lessons) — CIA triad, risk vocabulary, threat landscape, security design principles, zero trust, TCP/IP & DNS, cryptography, authentication & password storage, access control & IDOR, malware & social engineering, and the *Corner Café security baseline* project.
+2. **Hands-on defense** (Chapters 9–16, 19 lessons) — Web trust boundaries & OWASP Top 10:2025, CORS, SQL & command injection, XSS & CSP, CSRF, SSRF & fail-safe error handling, TLS 1.3 & PKI/HSTS, sessions, JWTs, OAuth 2.0/OIDC, firewalls & segmentation, IDS/IPS/WAF/VPN, OS hardening & disk encryption/EDR, structured security logging & SIEM, and the *hardened Corner Café web stack* project.
+3. **Production security & operations** (Chapters 17–24, 17 lessons) — Threat modeling (DFDs, STRIDE, attack trees), vulnerability management (CVSS 4.0, CISA KEV, EPSS), authorized penetration testing, incident response (NIST SP 800-61r3) & digital forensics, cloud, container & Kubernetes security, DevSecOps & software supply chain security, GRC & privacy, and the *Corner Café Group NIST CSF 2.0 security program* capstone.
 
-1. Write the lesson Markdown in `public/content/<level>/<slug>.md` with YAML front-matter
-   (including a `summary`).
-2. Add a quiz at `public/quizzes/lesson-NN.json`.
-3. Regenerate `public/content/course-manifest.json` from the front-matter (the manifest is
-   generated, so it can't drift).
+## Working on the course
 
-> **Code fences** must declare one of the highlighted languages: `bash` (the primary language —
-> recon, OpenSSL, hardening, tooling), `python` (scripting and crypto), `javascript` (web
-> security), `sql` (injection), `http` (requests/responses and security headers), `json`
-> (configs, JWTs, policy), or `text` (console output, ASCII diagrams, logs); see
-> `src/core/prism.ts`.
+Clone the shell next to this folder, then run its commands with this folder as the argument (Node 22.18+ required):
 
-## Curriculum
+```bash
+git clone https://github.com/learn-with-will/course-shell.git ../course-shell
+cd ../course-shell
+npm ci
+npm run dev -- ../cybersecurity                 # live preview at http://localhost:4200
+npm run validate -- ../cybersecurity --strict   # the release check run by CI
+npm run build -- ../cybersecurity               # production build
+```
 
-**Beginner — vocabulary & foundations:** what is cybersecurity? · the threat landscape · core
-security principles · networking fundamentals · cryptography essentials · authentication basics ·
-authorization & access control · malware & social engineering.
+## Deployment
 
-**Intermediate — hands-on defense:** web application security · injection attacks · XSS & CSRF ·
-TLS & PKI · session management & tokens · network defense · endpoint & OS hardening · logging &
-detection.
-
-**Advanced — production security & operations:** threat modeling · vulnerability management ·
-penetration testing · incident response & forensics · cloud & container security · DevSecOps ·
-governance, risk & compliance · capstone security program.
-
-## Accuracy: no hallucination
-
-Every definition, default, and claim is verified against primary sources. The per-lesson authoring
-contract lives in `prompts/cybersecurity-authoring-prompt.md`.
-
-**Sources:**
-
-- **OWASP** — <https://owasp.org/> (Top 10, Cheat Sheet Series, ASVS, WSTG) — application security.
-- **NIST** — the **Cybersecurity Framework 2.0** (<https://www.nist.gov/cyberframework>), **SP
-  800-63** Digital Identity, **SP 800-61** Incident Handling, and the FIPS crypto standards
-  (<https://csrc.nist.gov/>).
-- **MITRE** — **ATT&CK** (<https://attack.mitre.org/>), **CWE** (<https://cwe.mitre.org/>), and
-  **CVE** (<https://www.cve.org/>).
-- **IETF RFCs** — TLS 1.3 (RFC 8446), OAuth 2.0 (RFC 6749), JWT (RFC 7519), HTTP Semantics
-  (RFC 9110): <https://www.rfc-editor.org/>.
-- **CIS** — Controls and Benchmarks (<https://www.cisecurity.org/>) · **MDN Web Docs** web-security
-  reference (<https://developer.mozilla.org/en-US/docs/Web/Security>) · **PortSwigger Web Security
-  Academy** (<https://portswigger.net/web-security>).
-
-## Deploying
-
-Pushing to the deploy branch triggers `.github/workflows/deploy.yml`, which builds with
-`BASE_PATH=/<repo>/` and publishes `dist/` to GitHub Pages.
-
----
-
-React 19 · Vite · TypeScript · React Router · Tailwind CSS v4 · marked · PrismJS ·
-localStorage.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which calls the shell's reusable workflow: it validates the course in strict mode, builds it with the latest `course-shell`, and publishes it to GitHub Pages.

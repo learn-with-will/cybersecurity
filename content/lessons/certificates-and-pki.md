@@ -47,7 +47,7 @@ Your browser checks four things before accepting the certificate:
 
 Automation via **ACME** (used by Let's Encrypt) issues free, short-lived certificates and renews them automatically—eliminating manual expiry outages.
 
-## Try it: inspecting a certificate and enabling HSTS
+## Try it
 
 **Step 1. Inspect a TLS certificate chain on a host you own or are testing.** With `openssl` (standard on Linux/macOS and bundled with Git for Windows):
 

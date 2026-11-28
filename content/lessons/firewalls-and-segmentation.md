@@ -49,7 +49,7 @@ app -> db: Port 5432 only
 - **POS VLAN:** locked down to payment-processor endpoints only (also vital for PCI DSS 4.0.1 scoping, lesson 23.2).
 - **Public web tier (DMZ / public subnet) vs. private database subnet:** only port `443` (and port `80` redirect) faces the internet; the database lives in a private subnet reachable only from the app server.
 
-## Try it: default-deny host firewall with `ufw`
+## Try it
 
 On Corner Café's Linux web server, configure a strict default-deny inbound policy with `ufw` (Uncomplicated Firewall). Always allow your own admin SSH IP **before** enabling the firewall so you do not lock yourself out:
 

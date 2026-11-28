@@ -27,7 +27,7 @@ related: [siem-and-detection, project-cafe-web-hardening, incident-response-life
 | Role, permission, and price/config changes | Full raw request bodies containing sensitive personal data |
 | Account creation, lockouts, and password resets | Private encryption keys |
 
-## Try it: structured JSON audit logging
+## Try it
 
 Plain free-text logs (`"Failed login for user maya"`) are fragile to search and vulnerable to **log injection** (where a user submits a fake newline `\n` inside a username to forge a second log line). Structured **JSON** logs serialize newlines safely and let monitoring tools query fields instantly.
 

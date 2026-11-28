@@ -24,7 +24,7 @@ When Corner Café spins up a fresh Linux server to run its ordering API, the def
 3. **Minimal attack surface:** remove unused packages, disable unnecessary daemons, and verify which ports are actually listening (`ss -tulnp` on Linux).
 4. **Least-privilege accounts:** run Corner Café's ordering app as a dedicated non-root user (`cafe-app` with `/usr/sbin/nologin`), never as `root`, and grant admin tasks via audited `sudo` instead of direct root login.
 
-## Try it: hardening SSH and auditing listening services
+## Try it
 
 **Step 1. Lock down OpenSSH in a drop-in config file** (`/etc/ssh/sshd_config.d/99-hardening.conf`). Always test your SSH key login in a **second terminal** before closing your current session:
 

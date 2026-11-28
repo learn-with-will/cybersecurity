@@ -69,7 +69,7 @@ Watch out for **URL contexts** too: HTML-escaping alone does **not** stop `<a hr
 
 Modern frameworks (Angular, React, Jinja2 autoescape) encode HTML text by default—XSS usually enters when developers bypass those defaults (`innerHTML`, `dangerouslySetInnerHTML`, `bypassSecurityTrustHtml`, or `| safe`).
 
-## Try it: layering Content Security Policy (CSP)
+## Try it
 
 > **Key idea:** **CSP** is a browser response header that acts as a **safety net** if an XSS bug ever slips past encoding.
 

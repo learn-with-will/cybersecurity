@@ -3,7 +3,7 @@ slug: tls-and-https
 title: "TLS 1.3 and HTTPS"
 topic: tls-and-pki
 kind: concept
-summary: "Why SSL and older TLS versions are retired, how the TLS 1.3 handshake establishes forward-secret encrypted connections, and what HTTPS does and does not promise."
+summary: "Why SSL and older TLS are retired, how the TLS 1.3 handshake delivers forward-secret encryption, and what HTTPS does and does not promise."
 goal: "Explain how TLS 1.3 delivers confidentiality, integrity, server authentication, and forward secrecy, and state what HTTPS does not protect."
 requires: [dns-and-request-flow, signatures-and-aead]
 tags: [tls, https, cryptography, forward-secrecy]
