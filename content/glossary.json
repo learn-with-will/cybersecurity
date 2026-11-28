@@ -25,6 +25,151 @@
     "definedIn": "cia-triad"
   },
   {
+    "term": "vulnerability",
+    "definition": "A weakness in software, configuration, or a human process that can be abused.",
+    "definedIn": "risk-and-vulnerabilities"
+  },
+  {
+    "term": "exploit",
+    "definition": "A piece of code or technique that takes advantage of a vulnerability.",
+    "definedIn": "risk-and-vulnerabilities"
+  },
+  {
+    "term": "zero-day",
+    "definition": "A vulnerability that is unknown to the software maker or has no patch available yet.",
+    "definedIn": "risk-and-vulnerabilities"
+  },
+  {
+    "term": "threat actor",
+    "definition": "A person or group behind a deliberate attempt to harm or break into a system.",
+    "definedIn": "threat-actors-and-surfaces"
+  },
+  {
+    "term": "attack surface",
+    "definition": "The full set of exposed entry points into a system, including web pages, ports, accounts, and devices.",
+    "definedIn": "threat-actors-and-surfaces"
+  },
+  {
+    "term": "attack vector",
+    "definition": "The specific route or method an attacker uses to enter a system.",
+    "definedIn": "threat-actors-and-surfaces"
+  },
+  {
+    "term": "security incident",
+    "definition": "An event that actually or potentially breaks the confidentiality, integrity, or availability of a system or its data.",
+    "definedIn": "threat-actors-and-surfaces"
+  },
+  {
+    "term": "MITRE ATT&CK",
+    "definition": "A public knowledge base cataloging real-world attacker tactics (goals) and techniques (methods).",
+    "definedIn": "threat-frameworks"
+  },
+  {
+    "term": "CVE",
+    "definition": "Common Vulnerabilities and Exposures: a unique public ID for one specific vulnerability in a product.",
+    "definedIn": "threat-frameworks"
+  },
+  {
+    "term": "CWE",
+    "definition": "Common Weakness Enumeration: a catalog of recurring software and hardware weakness categories.",
+    "definedIn": "threat-frameworks"
+  },
+  {
+    "term": "CVSS",
+    "definition": "Common Vulnerability Scoring System: a 0.0 to 10.0 standard score estimating a vulnerability's technical severity.",
+    "definedIn": "threat-frameworks"
+  },
+  {
+    "term": "defense in depth",
+    "definition": "Placing multiple independent security controls in layers so no single failure causes a full breach.",
+    "definedIn": "defense-in-depth-and-least-privilege"
+  },
+  {
+    "term": "least privilege",
+    "definition": "Granting each user, account, or service only the minimum permissions required for its job.",
+    "definedIn": "defense-in-depth-and-least-privilege"
+  },
+  {
+    "term": "zero trust",
+    "definition": "A security architecture (NIST SP 800-207) where no user, device, or network location is trusted automatically.",
+    "definedIn": "zero-trust"
+  },
+  {
+    "term": "IP address",
+    "definition": "A logical address assigned to a device so routers can forward packets across networks.",
+    "definedIn": "tcp-ip-and-ports"
+  },
+  {
+    "term": "MAC address",
+    "definition": "A hardware address burned into a network interface, used for delivery on a single local link.",
+    "definedIn": "tcp-ip-and-ports"
+  },
+  {
+    "term": "DNS",
+    "definition": "Domain Name System: the lookup service that translates domain names into IP addresses.",
+    "definedIn": "dns-and-request-flow"
+  },
+  {
+    "term": "cryptographic hash",
+    "definition": "A one-way mathematical function that turns any input into a fixed-length fingerprint (digest).",
+    "definedIn": "encoding-encryption-hashing"
+  },
+  {
+    "term": "symmetric encryption",
+    "definition": "Encryption where sender and receiver share one identical secret key for both locking and unlocking data.",
+    "definedIn": "symmetric-and-asymmetric-crypto"
+  },
+  {
+    "term": "asymmetric encryption",
+    "definition": "Encryption using a linked public/private key pair: encrypt with the public key, decrypt with the private key.",
+    "definedIn": "symmetric-and-asymmetric-crypto"
+  },
+  {
+    "term": "HMAC",
+    "definition": "Hash-based Message Authentication Code: a keyed cryptographic tag proving message integrity and authenticity.",
+    "definedIn": "signatures-and-aead"
+  },
+  {
+    "term": "digital signature",
+    "definition": "A cryptographic proof created with a private key and verified with the public key to confirm sender and integrity.",
+    "definedIn": "signatures-and-aead"
+  },
+  {
+    "term": "AEAD",
+    "definition": "Authenticated Encryption with Associated Data (such as AES-GCM), providing confidentiality and integrity in one step.",
+    "definedIn": "signatures-and-aead"
+  },
+  {
+    "term": "multi-factor authentication",
+    "definition": "Requiring login proof from two or more distinct factor categories: knowledge, possession, or inherence.",
+    "definedIn": "authentication-factors"
+  },
+  {
+    "term": "salt",
+    "definition": "A unique, random value generated per password and stored alongside its hash to defeat precomputed lookup tables.",
+    "definedIn": "password-storage"
+  },
+  {
+    "term": "pepper",
+    "definition": "An optional secret value stored separately from the password database and mixed in before hashing.",
+    "definedIn": "password-storage"
+  },
+  {
+    "term": "IDOR",
+    "definition": "Insecure Direct Object Reference: an access-control bug where a user accesses another record by changing an ID.",
+    "definedIn": "broken-access-control"
+  },
+  {
+    "term": "malware",
+    "definition": "Malicious software designed to harm, spy on, lock, or take unauthorized control of a computer or network.",
+    "definedIn": "malware-types"
+  },
+  {
+    "term": "social engineering",
+    "definition": "Manipulating people into revealing secrets or taking unsafe actions by exploiting trust, urgency, or authority.",
+    "definedIn": "social-engineering"
+  },
+  {
     "term": "SQL injection",
     "aliases": ["SQLi"],
     "definition": "An attack where untrusted input changes the structure of a database query instead of staying plain data.",
