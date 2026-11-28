@@ -1,132 +1,114 @@
-# Cybersecurity — Authoring Contract
+# Cybersecurity — Guided Authoring Contract
 
-This is the contract every lesson and quiz in this course follows. It exists so the course stays
-**beginner-friendly, defensive in framing, and factually anchored to primary sources**. If a claim
-cannot be traced to a source below, qualify it or leave it out.
+This contract governs every lesson, glossary entry, and quiz question in the guided Cybersecurity
+course built on `learn-with-will/course-shell`. It keeps the course **beginner-friendly, strictly
+defensive, readable, and factually verified against 2025–2026 primary standards**.
 
 ---
 
-## Voice and audience
+## 1. Audience, Voice, and Running Example
 
-- **Audience:** a motivated newcomer with basic computer literacy and no security background.
-- **Tone:** plain, welcoming, second person ("you"). Short sentences. No hype, no fear-mongering.
-- **Define every term** the first time it appears, in **bold**, in one clause. Never assume jargon
-  ("payload", "vector", "hash", "nonce") is already known.
-- **Exactly one Real World Analogy per lesson**, in its own section — an everyday, non-technical
-  comparison (locks, mailrooms, ID checks, castles). Don't scatter extra analogies elsewhere.
-- **Minimal, runnable, illustrative code.** Prefer the shortest snippet that makes the point. Code is
-  for understanding, never a copy-paste attack tool.
-- **Build on previous lessons.** Reference earlier concepts by name; assume tiers are read in order.
+- **Target learner:** a motivated newcomer with basic computer literacy and no security background.
+- **Voice:** plain, welcoming, second person ("you"), teacher-like rather than reference-manual style.
+- **Running example:** **Corner Café** (Tracks 1–2) scaling to **Corner Café Group** (Track 3),
+  using RFC 2606 / RFC 5737 reserved examples (`cornercafe.example`, `api.cornercafe.example`,
+  `192.0.2.x`, `198.51.100.x`).
+- **Track 1 readability:** average sentence ≤ 18 words, zero sentences > 30 words, zero forward
+  references to terms defined in later lessons (checked by `course-shell/scripts/writing-notes.mjs`).
+- **Define every term on first use** in a plain-English callout (`> **Term:** ...`) and add it to
+  `content/glossary.json` with its `definedIn` slug.
 
-## Ethics and safety framing (non-negotiable)
+## 2. Ethics and Defensive Framing (Non-Negotiable)
 
-This is a **defender's** course. Offensive techniques are taught only to the depth a defender needs
-to understand and stop them.
+This is a **defender's** course. Offensive ideas are taught only to the depth needed to prevent and
+detect them.
 
-- Frame everything as "how this attack works, so you can prevent/detect it."
-- **No operational, step-by-step instructions for attacking systems you don't own.** Show the
-  *shape* of an attack (e.g. an example injection string, a phishing email's tells) and then the
-  defense — never a working exploit chain against a real target.
-- Every mention of a hands-on tool (Nmap, Wireshark, Burp, sqlmap, hashcat, Metasploit) carries the
-  standing rule: **only against systems you own or have written authorization to test.** Say so.
-- Penetration testing and red-team content emphasizes **scope, authorization, and law** first.
-- Do not include real credentials, real target hosts, real personal data, or live malware.
+- Frame attacks as "how this flaw works, how to prevent it, and how to spot it."
+- **No working exploit chains against real systems**, no live malware, no real credentials, hosts,
+  or personal data.
+- Every mention of a hands-on security tool (Nmap, Wireshark, Burp Suite, etc.) explicitly states:
+  **only on systems you own or have written authorization to test.**
+- Penetration testing emphasizes **written authorization, scope, and law** first.
 
-## Sources (cite these; invent nothing)
+## 3. Guided Lesson Format (`course-shell`)
 
-Cite the primary/official source for every non-obvious claim. Prefer standards bodies and official
-docs over blogs.
+- **File path:** `content/lessons/<slug>.md` (flat directory, kebab-case filename matching `slug`).
+- **Front-matter:** `slug`, `title` (noun phrase, ≤ 60 chars, no raw backticks, never starts with
+  `"Pitfall"`), `topic`, `kind` (`concept` | `task` | `build` | `troubleshoot`), `summary` (≤ 160
+  chars, ends with punctuation), `goal` (≤ 160 chars, starts with capital, ends with period), `tags`
+  (1–6), optional `requires` (0–4 earlier slugs), `aliases`, `related` (0–4).
+- **Length:** aim for **900–1,400 words** (~6–10 min; up to ~1,800 words for `build` projects).
+  Code blocks ≤ 25 lines each.
+- **Sections by kind:**
+  - `concept`: `## Why you need it` → noun `##` sections → `## Common mistakes` (1–5 bullets) → `## Recap` (3–6 bullets) → closing bridge.
+  - `task`: `## Why you need it` → noun `##` sections → `## Try it` → `## Common mistakes` (1–5) → `## Recap` (3–6) → closing bridge.
+  - `build`: `## What you'll build` → `## Steps` (≥ 2 steps) → `## Check your work` → `## Solution` → `## Recap`.
+  - `troubleshoot`: `## What you see` → `## Why it happens` → `## How to fix it` → `## Recap`.
+- **Visual elements:**
+  - `> **Key idea:** ... **bold phrase** ...` at the top of major sections.
+  - `> **You might think:** ...` / `> **Actually:** ...` for common security myths.
+  - File-tabbed code blocks using a leading file comment (`# app/db.py`, `// server/app.js`,
+    `# nginx/site.conf`) — never put `//` comments inside JSON fences.
+  - Stepped `@steps` `sequence` / `flow` diagrams and `tree` diagrams where genuinely illuminating.
+- **Allowed code fences:** `bash`, `python`, `javascript`, `sql`, `http`, `json`, `yaml`, `docker`,
+  `text`, plus diagram kinds `sequence`, `flow`, `tree`.
 
-- **OWASP** — Top 10 (2021 edition), Cheat Sheet Series, Application Security Verification Standard
-  (ASVS), Web Security Testing Guide (WSTG): <https://owasp.org/>
-- **NIST** — Cybersecurity Framework (CSF) 2.0 <https://www.nist.gov/cyberframework>; SP 800-63
-  Digital Identity Guidelines; SP 800-61 Computer Security Incident Handling; SP 800-53 controls;
-  SP 800-207 Zero Trust Architecture; FIPS 197 (AES), FIPS 180-4 / 202 (SHA-2 / SHA-3):
-  <https://csrc.nist.gov/>
-- **MITRE** — ATT&CK <https://attack.mitre.org/>; CWE <https://cwe.mitre.org/>; CVE
-  <https://www.cve.org/>. **FIRST** — CVSS <https://www.first.org/cvss/>.
-- **IETF RFCs** — TLS 1.3 (RFC 8446), OAuth 2.0 (RFC 6749) / 2.1 draft, OpenID Connect, JWT
-  (RFC 7519), HTTP Semantics (RFC 9110), HSTS (RFC 6797), Internet Security Glossary (RFC 4949):
-  <https://www.rfc-editor.org/>
-- **CIS** — Critical Security Controls and Benchmarks: <https://www.cisecurity.org/>
-- **MDN Web Docs** — web security (same-origin policy, CORS, CSP, cookies):
-  <https://developer.mozilla.org/en-US/docs/Web/Security>
-- **PortSwigger Web Security Academy** — <https://portswigger.net/web-security> (web-attack labs).
-- **CISA** — advisories and guidance: <https://www.cisa.gov/>
-- **Ross Anderson, *Security Engineering* (3rd ed.)** — freely online:
-  <https://www.cl.cam.ac.uk/~rja14/book.html>
+## 4. Primary Sources (2025–2026 Baseline)
 
-When a fact is version- or date-sensitive (framework editions, "recommended" algorithms, cipher
-support), write **"as of writing"** and cite the source. Never invent CVE numbers, CVSS scores,
-version numbers, benchmarks, or "fastest/most secure" superlatives.
+Cite primary standards; invent nothing:
 
-## High-risk facts checklist (things this topic is easy to get wrong)
+- **OWASP:** Top 10:2025, Cheat Sheet Series, ASVS, WSTG (`https://owasp.org/`)
+- **NIST:** CSF 2.0 (`https://www.nist.gov/cyberframework`), SP 800-63-4 (July 2025), SP 800-61
+  Rev. 3 (April 2025), SP 800-207 (Zero Trust), SP 800-190 (Containers), FIPS 197 / 180-4 / 202
+  (`https://csrc.nist.gov/`)
+- **MITRE / FIRST / CISA:** ATT&CK (`https://attack.mitre.org/`), CWE (`https://cwe.mitre.org/`),
+  CVE (`https://www.cve.org/`), CVSS v4.0 (`https://www.first.org/cvss/`), CISA KEV
+  (`https://www.cisa.gov/known-exploited-vulnerabilities-catalog`)
+- **IETF RFCs:** TLS 1.3 (RFC 8446), TLS 1.0/1.1 deprecation (RFC 8996), HTTP Semantics (RFC 9110),
+  HSTS (RFC 6797), OAuth 2.0 (RFC 6749), PKCE (RFC 7636), OAuth 2.1 draft (`draft-ietf-oauth-v2-1`),
+  JWT (RFC 7519) (`https://www.rfc-editor.org/`)
+- **Other primary references:** PCI DSS 4.0.1 (`https://www.pcisecuritystandards.org/`), CIS
+  Controls & Benchmarks (`https://www.cisecurity.org/`), MDN Web Security
+  (`https://developer.mozilla.org/en-US/docs/Web/Security`), PortSwigger Web Security Academy
+  (`https://portswigger.net/web-security`), Ross Anderson *Security Engineering* (3rd ed.).
 
-Verify each of these against a source before writing it. These are the recurring traps:
+## 5. High-Risk Facts Checklist
 
-1. **Encoding ≠ encryption ≠ hashing.** Encoding (Base64, URL) is reversible and provides **no**
-   confidentiality. Encryption is reversible **with a key**. Hashing is **one-way**. Never call
-   Base64 "encryption."
-2. **Hashing vs. password hashing.** SHA-256 is fine for integrity but **wrong for passwords**. Use a
-   slow, salted KDF: **Argon2, scrypt, bcrypt, or PBKDF2** (OWASP Password Storage Cheat Sheet).
-   **MD5 and SHA-1 are broken for collision resistance** — never use them for signatures/integrity.
-3. **Salt vs. pepper.** A **salt** is unique, per-password, stored alongside the hash (defeats
-   rainbow tables). A **pepper** is a secret added to all, stored separately. Salting is mandatory;
-   peppering is optional.
-4. **Symmetric vs. asymmetric.** Symmetric = one shared key (AES). Asymmetric = a key **pair**;
-   encrypt with the **public** key, decrypt with the **private** key; **sign** with the private key,
-   **verify** with the public key. Get the direction right.
-5. **SSL is dead; say TLS.** SSL 2.0/3.0 are deprecated/insecure. Current is **TLS 1.2 and 1.3**
-   (TLS 1.0/1.1 deprecated, RFC 8996). A "TLS certificate" (colloquially "SSL certificate") proves
-   **server identity** and enables encryption; it does not by itself authenticate the client.
-6. **What HTTPS does and doesn't do.** It gives confidentiality, integrity, and **server**
-   authentication in transit. It does **not** make a site "safe," vet its content, or protect data
-   at rest.
-7. **CIA triad** = **Confidentiality, Integrity, Availability.** Don't confuse with the agency; don't
-   drop Availability.
-8. **AuthN vs. AuthZ.** **Authentication** = who you are. **Authorization** = what you may do. Broken
-   access control (authorization) is OWASP Top 10 A01:2021.
-9. **Vulnerability / threat / risk / exploit** are distinct. Vulnerability = weakness; threat =
-   potential cause of harm; risk = likelihood × impact; exploit = code/technique that uses a
-   vulnerability. **Zero-day** = a vulnerability with no patch available yet, not "a virus."
-10. **CVE vs. CVSS vs. CWE.** CVE = an **identifier** for one specific vulnerability. CVSS = a
-    **severity score** (0–10). CWE = a **category** of weakness type. Different things.
-11. **Encryption is not integrity.** Confidentiality (encryption) and integrity/authenticity (MAC,
-    signatures, AEAD) are separate goals; use **authenticated encryption (AEAD, e.g. AES-GCM)** to
-    get both, and don't roll your own crypto.
-12. **Least privilege / defense in depth / zero trust** are principles, not products. Zero trust =
-    "never trust, always verify" (NIST SP 800-207), not "a firewall."
-13. **IDS vs. IPS; firewall types.** IDS detects and alerts; IPS can block inline. A stateful
-    firewall tracks connections; a WAF filters HTTP. Don't blur them.
-14. **MFA factor strength.** SMS OTP is better than nothing but phishable/SIM-swappable; **TOTP**
-    apps are stronger; **FIDO2/WebAuthn** hardware is phishing-resistant (NIST SP 800-63B).
-15. **Input validation ≠ output encoding.** Injection defenses are context-specific:
-    **parameterized queries** for SQL, **output encoding/escaping** for XSS, allow-lists for
-    commands. Validation alone does not stop XSS.
+1. **Encoding ≠ encryption ≠ hashing.** Base64/URL encoding gives zero confidentiality. Encryption is
+   reversible with a key. Hashing is one-way.
+2. **Password hashing.** Never store plaintext or raw SHA-256 hashes of passwords. Use a salted,
+   slow, memory-hard KDF: **Argon2id** (preferred), **scrypt**, **bcrypt**, or **PBKDF2** (OWASP
+   Password Storage Cheat Sheet). MD5 and SHA-1 are broken for collision resistance.
+3. **Salt vs. pepper.** A **salt** is random, unique per password, and stored alongside the hash. A
+   **pepper** is a secret stored separately. Salting is mandatory; peppering is optional.
+4. **Asymmetric key direction.** Encrypt with the **public** key, decrypt with the **private** key.
+   Sign with the **private** key, verify with the **public** key.
+5. **Encryption ≠ integrity.** Use **authenticated encryption (AEAD)** such as AES-GCM or
+   ChaCha20-Poly1305 to get both confidentiality and integrity. Never roll your own crypto.
+6. **SSL is dead; say TLS.** SSL 2.0/3.0 and TLS 1.0/1.1 are deprecated/insecure (RFC 8996). Use
+   **TLS 1.2 or 1.3**. HTTPS protects transit and proves server identity; it does not prove a site is
+   trustworthy or protect data at rest.
+7. **OWASP Top 10:2025 categories.** A01 Broken Access Control (includes SSRF), A02 Security
+   Misconfiguration, A03 Software Supply Chain Failures, A04 Cryptographic Failures, A05 Injection,
+   A06 Insecure Design, A07 Authentication Failures, A08 Software or Data Integrity Failures,
+   A09 Security Logging and Alerting Failures, A10 Mishandling of Exceptional Conditions.
+8. **NIST SP 800-63-4 (July 2025).** Long passphrases beat arbitrary complexity rules; no periodic
+   forced rotation without compromise evidence; check passwords against breached lists; prefer
+   phishing-resistant FIDO2/WebAuthn passkeys over TOTP over SMS OTP.
+9. **NIST SP 800-61 Rev. 3 (April 2025).** Aligns incident response to NIST CSF 2.0's six functions
+   (Govern, Identify, Protect, Detect, Respond, Recover) while retaining practical response stages.
+10. **OAuth 2.1 is an Internet-Draft** (`draft-ietf-oauth-v2-1`), not yet a finalized RFC. Cite it
+    as a draft consolidating OAuth 2.0 best practices (PKCE required, no Implicit/ROPC grants).
+11. **Distinct terms.** AuthN ≠ AuthZ; vulnerability ≠ threat ≠ exploit ≠ risk; zero-day = unpatched
+    vulnerability (not "a virus"); CVE ≠ CWE ≠ CVSS; CVSS base score = severity (not full risk);
+    IDS ≠ IPS ≠ WAF; input validation ≠ output encoding; containers share the host kernel.
 
-## Lesson rules
+## 6. Quiz Rules (`quiz/questions.json`)
 
-- **Filename:** `public/content/<level>/<slug>.md`. **Front-matter (YAML):** `id` (`lesson-NN`),
-  `slug`, `title` (quoted), `level`, `order` (1–24), `duration` (minutes), `tags` (**exactly 5**),
-  `summary` (**one sentence**, quoted).
-- **H1 sections, in this exact order:** `Learning Objectives` · `Why It Matters` ·
-  `Concept Explanation` (with `###` subsections) · `Key Terminology` · `Options and Trade-offs`
-  (a Markdown table) · `Worked Example` · `Real World Analogy` · `Examples` (`## Example 1` basic,
-  `## Example 2` real-world, `## Example 3` pitfall) · `Common Mistakes` · `Best Practices` ·
-  `Summary` · `Flash Cards` (**6** `Q:` / `A:` pairs) · `Exercises` (`### Easy` / `### Medium` /
-  `### Challenging`) · `Further Reading` (links to the sources above).
-- **Code fences:** only `bash`, `python`, `javascript`, `sql`, `http`, `json`, or `text`. Nothing
-  else. Use `text` for console output, ASCII diagrams, and log lines.
-- Keep every claim checkable. When you name a default or a "recommended" choice, cite the source in
-  Further Reading and hedge with "as of writing."
-
-## Quiz rules
-
-- **File:** `public/quizzes/lesson-NN.json`. `id` = `quiz-lesson-NN`, `lessonId` = `lesson-NN`,
-  `passingScore` = 60.
-- **5–6 questions**, collectively covering **all five types**: `single-choice`, `multiple-choice`,
-  `fill-blank`, `ordering`, `match-pair`.
-- Every question has an `explanation`. **Every answer must be traceable to the lesson body** — do not
-  test anything the lesson didn't teach.
-- Keep option ids short (`a`,`b`,`c`,`d`); `fill-blank` answers list every accepted spelling
-  (compared case-insensitively after trim).
+- **≥ 8 questions per chapter** (target 8–10), covering all 5 types (`single-choice`,
+  `multiple-choice`, `fill-blank`, `ordering`, `match-pair`).
+- Every `lesson` field references a current lesson slug (never an alias) belonging to that `topic`.
+- **Plain text only** in `prompt`, `options`, `items`, `pairs`, and `explanation` (no raw Markdown
+  backticks).
+- **Balanced answer positions:** distribute `single-choice` answers evenly across `a`, `b`, `c`, `d`
+  (~25% each) and vary `multiple-choice` answer positions.

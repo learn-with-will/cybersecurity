@@ -1,15 +1,146 @@
 [
   {
+    "id": "lesson-01",
+    "slug": "what-is-cybersecurity",
+    "title": "What Is Cybersecurity?",
+    "lessons": ["cia-triad", "risk-and-vulnerabilities"]
+  },
+  {
+    "id": "lesson-02",
+    "slug": "the-threat-landscape",
+    "title": "The Threat Landscape",
+    "lessons": ["threat-actors-and-surfaces", "threat-frameworks"]
+  },
+  {
+    "id": "lesson-03",
+    "slug": "core-security-principles",
+    "title": "Core Security Principles",
+    "lessons": ["defense-in-depth-and-least-privilege", "zero-trust"]
+  },
+  {
+    "id": "lesson-04",
+    "slug": "networking-fundamentals",
+    "title": "Networking Fundamentals for Security",
+    "lessons": ["tcp-ip-and-ports", "dns-and-request-flow"]
+  },
+  {
+    "id": "lesson-05",
+    "slug": "cryptography-essentials",
+    "title": "Cryptography Essentials",
+    "lessons": ["encoding-encryption-hashing", "symmetric-and-asymmetric-crypto", "signatures-and-aead"]
+  },
+  {
+    "id": "lesson-06",
+    "slug": "authentication-basics",
+    "title": "Authentication Basics",
+    "lessons": ["authentication-factors", "password-storage"]
+  },
+  {
+    "id": "lesson-07",
+    "slug": "authorization-and-access-control",
+    "title": "Authorization and Access Control",
+    "lessons": ["access-control-models", "broken-access-control"]
+  },
+  {
+    "id": "lesson-08",
+    "slug": "malware-and-social-engineering",
+    "title": "Malware and Social Engineering",
+    "lessons": ["malware-types", "social-engineering", "project-cafe-baseline"]
+  },
+  {
+    "id": "lesson-09",
+    "slug": "web-application-security",
+    "title": "Web Application Security",
+    "lessons": ["web-trust-boundaries", "same-origin-and-cors"]
+  },
+  {
+    "id": "lesson-10",
+    "slug": "injection-attacks",
+    "title": "Injection Attacks and Input Validation",
+    "lessons": ["sql-injection", "command-injection-and-validation"]
+  },
+  {
+    "id": "lesson-11",
+    "slug": "xss-and-csrf",
+    "title": "Cross-Site Scripting and CSRF",
+    "lessons": ["cross-site-scripting", "csrf-defense", "ssrf-and-fail-safe-errors"]
+  },
+  {
+    "id": "lesson-12",
+    "slug": "tls-and-pki",
+    "title": "TLS and Public Key Infrastructure",
+    "lessons": ["tls-and-https", "certificates-and-pki"]
+  },
+  {
+    "id": "lesson-13",
+    "slug": "session-management-and-tokens",
+    "title": "Session Management and Tokens",
+    "lessons": ["sessions-and-cookies", "jwt-security", "oauth-and-oidc"]
+  },
+  {
+    "id": "lesson-14",
+    "slug": "network-defense",
+    "title": "Network Defense",
+    "lessons": ["firewalls-and-segmentation", "ids-ips-waf-vpn"]
+  },
+  {
+    "id": "lesson-15",
+    "slug": "endpoint-and-os-hardening",
+    "title": "Endpoint and OS Hardening",
+    "lessons": ["os-hardening-basics", "disk-encryption-and-edr"]
+  },
+  {
+    "id": "lesson-16",
+    "slug": "logging-and-detection",
+    "title": "Logging, Monitoring, and Detection",
+    "lessons": ["security-logging", "siem-and-detection", "project-cafe-web-hardening"]
+  },
+  {
+    "id": "lesson-17",
+    "slug": "threat-modeling",
+    "title": "Threat Modeling",
+    "lessons": ["threat-modeling-dfds", "stride-and-attack-trees"]
+  },
+  {
+    "id": "lesson-18",
+    "slug": "vulnerability-management",
+    "title": "Vulnerability Management",
+    "lessons": ["asset-inventory-and-scanning", "vulnerability-prioritization"]
+  },
+  {
+    "id": "lesson-19",
+    "slug": "penetration-testing",
+    "title": "Penetration Testing and Ethical Hacking",
+    "lessons": ["authorized-security-testing", "pentest-workflow-and-reporting"]
+  },
+  {
+    "id": "lesson-20",
+    "slug": "incident-response-and-forensics",
+    "title": "Incident Response and Forensics",
+    "lessons": ["incident-response-lifecycle", "digital-forensics"]
+  },
+  {
+    "id": "lesson-21",
+    "slug": "cloud-and-container-security",
+    "title": "Cloud and Container Security",
+    "lessons": ["cloud-security-basics", "container-security", "kubernetes-security"]
+  },
+  {
+    "id": "lesson-22",
+    "slug": "devsecops-and-secure-sdlc",
+    "title": "DevSecOps and the Secure SDLC",
+    "lessons": ["devsecops-and-ci-checks", "supply-chain-security"]
+  },
+  {
     "id": "lesson-23",
     "slug": "governance-risk-and-compliance",
     "title": "Governance, Risk, and Compliance",
-    "lessons": [
-      "governance-basics",
-      "risk-management-cycle",
-      "risk-treatment-options",
-      "frameworks-and-regulations",
-      "privacy-vs-security",
-      "compliance-is-a-floor"
-    ]
+    "lessons": ["governance-and-risk", "compliance-and-privacy"]
+  },
+  {
+    "id": "lesson-24",
+    "slug": "capstone-security-program",
+    "title": "Capstone: Building a Security Program",
+    "lessons": ["security-program-design", "project-cafe-security-program"]
   }
 ]

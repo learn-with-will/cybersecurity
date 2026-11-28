@@ -1,92 +1,272 @@
 [
   {
-    "id": "foundations",
-    "title": "Foundations",
-    "blurb": "The core concepts of cybersecurity: CIA triad, threat models, and risk management.",
-    "order": 1
+    "id": "fundamentals",
+    "title": "Cybersecurity fundamentals",
+    "blurb": "What cybersecurity protects, the CIA triad, and the language of assets, threats, vulnerabilities, and risk.",
+    "order": 1,
+    "track": "foundations",
+    "lessons": [
+      "cia-triad",
+      "risk-and-vulnerabilities"
+    ]
   },
   {
-    "id": "principles",
-    "title": "Design Principles",
-    "blurb": "Timeless security design principles like defense-in-depth and least privilege.",
-    "order": 2
+    "id": "threat-landscape",
+    "title": "The threat landscape",
+    "blurb": "Who attacks systems, how attack surfaces expose weaknesses, and how defenders track threats with ATT&CK and CVE.",
+    "order": 2,
+    "track": "foundations",
+    "lessons": [
+      "threat-actors-and-surfaces",
+      "threat-frameworks"
+    ]
   },
   {
-    "id": "networking",
-    "title": "Networking",
-    "blurb": "Understanding how networks work and the security implications.",
-    "order": 3
+    "id": "security-principles",
+    "title": "Security design principles",
+    "blurb": "Timeless principles—defense in depth, least privilege, fail-safe defaults, and zero trust architecture.",
+    "order": 3,
+    "track": "foundations",
+    "lessons": [
+      "defense-in-depth-and-least-privilege",
+      "zero-trust"
+    ]
+  },
+  {
+    "id": "networking-for-security",
+    "title": "Networking for security",
+    "blurb": "TCP/IP layers, addresses, ports, DNS, and what happens to a web request as it crosses the wire.",
+    "order": 4,
+    "track": "foundations",
+    "lessons": [
+      "tcp-ip-and-ports",
+      "dns-and-request-flow"
+    ]
   },
   {
     "id": "cryptography",
     "title": "Cryptography",
-    "blurb": "Encoding, encryption, and hashing: keeping data confidential and untampered.",
-    "order": 4
+    "blurb": "Encoding, encryption, hashing, symmetric and asymmetric keys, digital signatures, and authenticated encryption.",
+    "order": 5,
+    "track": "foundations",
+    "lessons": [
+      "encoding-encryption-hashing",
+      "symmetric-and-asymmetric-crypto",
+      "signatures-and-aead"
+    ]
   },
   {
     "id": "authentication",
     "title": "Authentication",
-    "blurb": "Proving identity with passwords, MFA, and modern identity protocols.",
-    "order": 5
+    "blurb": "Proving identity with passphrases, MFA, phishing-resistant passkeys, and salted password hashing.",
+    "order": 6,
+    "track": "foundations",
+    "lessons": [
+      "authentication-factors",
+      "password-storage"
+    ]
   },
   {
     "id": "authorization",
-    "title": "Authorization",
-    "blurb": "Managing access and permissions securely.",
-    "order": 6
+    "title": "Authorization and access control",
+    "blurb": "Deciding what each identity may do with RBAC, ABAC, file permissions, and server-side ownership checks.",
+    "order": 7,
+    "track": "foundations",
+    "lessons": [
+      "access-control-models",
+      "broken-access-control"
+    ]
+  },
+  {
+    "id": "malware-and-social-engineering",
+    "title": "Malware and social engineering",
+    "blurb": "Malicious software, phishing and human manipulation, and a Track 1 security baseline for Corner Café.",
+    "order": 8,
+    "track": "foundations",
+    "lessons": [
+      "malware-types",
+      "social-engineering",
+      "project-cafe-baseline"
+    ]
   },
   {
     "id": "web-security",
-    "title": "Web Security",
-    "blurb": "Securing web applications and sessions.",
-    "order": 7
+    "title": "Web application security",
+    "blurb": "HTTP trust boundaries, the OWASP Top 10:2025, the browser's Same-Origin Policy, and CORS.",
+    "order": 9,
+    "track": "hands-on-defense",
+    "lessons": [
+      "web-trust-boundaries",
+      "same-origin-and-cors"
+    ]
   },
   {
-    "id": "network-security",
-    "title": "Network Security",
-    "blurb": "Protecting network infrastructure.",
-    "order": 8
+    "id": "injection",
+    "title": "Injection and input handling",
+    "blurb": "Keeping data and code separate to stop SQL injection and OS command injection, plus allow-list validation.",
+    "order": 10,
+    "track": "hands-on-defense",
+    "lessons": [
+      "sql-injection",
+      "command-injection-and-validation"
+    ]
   },
   {
-    "id": "endpoint-security",
-    "title": "Endpoint Security",
-    "blurb": "Hardening individual machines and endpoints.",
-    "order": 9
+    "id": "browser-and-ssrf-attacks",
+    "title": "Browser and server-side web attacks",
+    "blurb": "Stopping XSS with output encoding and CSP, stopping CSRF, and defending against SSRF and fail-open errors.",
+    "order": 11,
+    "track": "hands-on-defense",
+    "lessons": [
+      "cross-site-scripting",
+      "csrf-defense",
+      "ssrf-and-fail-safe-errors"
+    ]
+  },
+  {
+    "id": "tls-and-pki",
+    "title": "TLS and public key infrastructure",
+    "blurb": "How TLS 1.3 protects traffic in transit, how X.509 certificates establish trust, and how HSTS prevents downgrade.",
+    "order": 12,
+    "track": "hands-on-defense",
+    "lessons": [
+      "tls-and-https",
+      "certificates-and-pki"
+    ]
+  },
+  {
+    "id": "sessions-and-tokens",
+    "title": "Sessions, tokens and federated identity",
+    "blurb": "Hardened session cookies, JWT verification trade-offs, and delegated access with OAuth 2.0 and OpenID Connect.",
+    "order": 13,
+    "track": "hands-on-defense",
+    "lessons": [
+      "sessions-and-cookies",
+      "jwt-security",
+      "oauth-and-oidc"
+    ]
+  },
+  {
+    "id": "network-defense",
+    "title": "Network defense",
+    "blurb": "Firewalls, network segmentation, IDS and IPS, web application firewalls, and VPNs.",
+    "order": 14,
+    "track": "hands-on-defense",
+    "lessons": [
+      "firewalls-and-segmentation",
+      "ids-ips-waf-vpn"
+    ]
+  },
+  {
+    "id": "endpoint-hardening",
+    "title": "Endpoint and OS hardening",
+    "blurb": "Patching, CIS Benchmarks, SSH and least-privilege host accounts, disk encryption, and endpoint detection.",
+    "order": 15,
+    "track": "hands-on-defense",
+    "lessons": [
+      "os-hardening-basics",
+      "disk-encryption-and-edr"
+    ]
   },
   {
     "id": "logging-and-detection",
-    "title": "Logging and Detection",
-    "blurb": "Observing and responding to security events.",
-    "order": 10
+    "title": "Logging, monitoring and detection",
+    "blurb": "Structured security logs, SIEM correlation, MITRE ATT&CK detections, and hardening the Corner Café web stack.",
+    "order": 16,
+    "track": "hands-on-defense",
+    "lessons": [
+      "security-logging",
+      "siem-and-detection",
+      "project-cafe-web-hardening"
+    ]
   },
   {
-    "id": "secure-design",
-    "title": "Secure Design",
-    "blurb": "Designing secure systems from the start.",
-    "order": 11
+    "id": "threat-modeling",
+    "title": "Threat modeling",
+    "blurb": "Finding design flaws before writing code using data-flow diagrams, trust boundaries, STRIDE, and attack trees.",
+    "order": 17,
+    "track": "production-security",
+    "lessons": [
+      "threat-modeling-dfds",
+      "stride-and-attack-trees"
+    ]
   },
   {
     "id": "vulnerability-management",
-    "title": "Vulnerability Management",
-    "blurb": "Managing vulnerabilities across the organization.",
-    "order": 12
+    "title": "Vulnerability management",
+    "blurb": "Asset inventory, vulnerability scanning, and risk-based prioritization with CVSS 4.0, CISA KEV, and EPSS.",
+    "order": 18,
+    "track": "production-security",
+    "lessons": [
+      "asset-inventory-and-scanning",
+      "vulnerability-prioritization"
+    ]
   },
   {
-    "id": "governance-risk-and-compliance",
-    "title": "Governance, Risk, and Compliance",
-    "blurb": "Managing security through policy, structured risk management, and compliance frameworks.",
-    "order": 13
+    "id": "security-testing",
+    "title": "Authorized security testing",
+    "blurb": "Legal authorization, rules of engagement, test types, penetration testing phases, and remediation reporting.",
+    "order": 19,
+    "track": "production-security",
+    "lessons": [
+      "authorized-security-testing",
+      "pentest-workflow-and-reporting"
+    ]
   },
   {
-    "id": "cloud-security",
-    "title": "Cloud Security",
-    "blurb": "The shared responsibility model and securing your cloud infrastructure.",
-    "order": 14
+    "id": "incident-response",
+    "title": "Incident response and forensics",
+    "blurb": "Handling breaches with NIST SP 800-61 Rev. 3, preserving volatile evidence, chain of custody, and blameless reviews.",
+    "order": 20,
+    "track": "production-security",
+    "lessons": [
+      "incident-response-lifecycle",
+      "digital-forensics"
+    ]
   },
   {
-    "id": "container-security",
-    "title": "Container Security",
-    "blurb": "Harden your containerized applications and Kubernetes clusters.",
-    "order": 15
+    "id": "cloud-and-containers",
+    "title": "Cloud and container security",
+    "blurb": "Shared responsibility, cloud misconfigurations, container isolation and hardening, and Kubernetes security basics.",
+    "order": 21,
+    "track": "production-security",
+    "lessons": [
+      "cloud-security-basics",
+      "container-security",
+      "kubernetes-security"
+    ]
+  },
+  {
+    "id": "devsecops",
+    "title": "DevSecOps and supply chain security",
+    "blurb": "Automated CI security checks (SAST, DAST, SCA, secrets, IaC) and defending the software supply chain.",
+    "order": 22,
+    "track": "production-security",
+    "lessons": [
+      "devsecops-and-ci-checks",
+      "supply-chain-security"
+    ]
+  },
+  {
+    "id": "governance-risk-compliance",
+    "title": "Governance, risk and compliance",
+    "blurb": "Policies, risk registers and treatments, compliance frameworks (NIST CSF 2.0, ISO 27001, PCI DSS 4.0.1), and privacy.",
+    "order": 23,
+    "track": "production-security",
+    "lessons": [
+      "governance-and-risk",
+      "compliance-and-privacy"
+    ]
+  },
+  {
+    "id": "security-program",
+    "title": "Security program capstone",
+    "blurb": "Assembling controls, priorities, and metrics into a complete NIST CSF 2.0 security program for Corner Café Group.",
+    "order": 24,
+    "track": "production-security",
+    "lessons": [
+      "security-program-design",
+      "project-cafe-security-program"
+    ]
   }
 ]

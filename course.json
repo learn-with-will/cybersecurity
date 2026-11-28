@@ -1,17 +1,77 @@
 {
+  "$schema": "https://raw.githubusercontent.com/learn-with-will/course-shell/main/course.schema.json",
   "id": "cybersecurity",
-  "name": "Cybersecurity",
+  "format": "guided",
+  "name": "Cybersecurity Learn",
   "subject": "Cybersecurity",
-  "description": "Learn to protect systems, networks, and data by understanding the security landscape, threat vectors, and defense strategies.",
+  "description": "Learn cybersecurity step by step: from the CIA triad, networking, and cryptography to web defense, TLS, threat modeling, incident response, cloud security, and NIST CSF 2.0.",
+  "tracks": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "blurb": "Security vocabulary, networking, cryptography, authentication, access control, and everyday attacks.",
+      "level": "beginner"
+    },
+    {
+      "id": "hands-on-defense",
+      "title": "Hands-on defense",
+      "blurb": "Defending web apps, TLS connections, sessions, networks, hosts, and security logs.",
+      "level": "intermediate"
+    },
+    {
+      "id": "production-security",
+      "title": "Production security & operations",
+      "blurb": "Threat modeling, vulnerability triage, incident response, cloud, DevSecOps, and governance.",
+      "level": "advanced"
+    }
+  ],
+  "kinds": [
+    {
+      "id": "concept",
+      "label": "Concept",
+      "hint": "What something is and why it exists",
+      "tone": "violet"
+    },
+    {
+      "id": "task",
+      "label": "How-to",
+      "hint": "Steps to get one job done",
+      "tone": "emerald"
+    },
+    {
+      "id": "build",
+      "label": "Project",
+      "hint": "Put a track together in a practical security build",
+      "tone": "orange"
+    },
+    {
+      "id": "troubleshoot",
+      "label": "Fix it",
+      "hint": "A symptom, its cause and the fix",
+      "tone": "blue"
+    }
+  ],
   "brand": {
     "color": "#0891b2"
   },
   "home": {
-    "headline": "Defend | the Digital | Frontier",
-    "search": ["security", "threats", "defense"],
-    "slug": "what-is-cybersecurity",
-    "code": "/* Example of securing a sensitive file */\nchmod 600 config.json\n# Only owner can read/write",
-    "quiz": "cyber-foundations-01"
+    "badge": "Rebuilt for 2025–2026 standards: OWASP Top 10:2025 & NIST CSF 2.0",
+    "searchExamples": ["sql injection", "tls", "zero trust"],
+    "featuredLesson": "sql-injection",
+    "featuredCode": {
+      "lang": "python",
+      "code": "# Safe: the query structure and user data stay separate\nrow = conn.execute(\n    \"SELECT id, name, price FROM drinks WHERE name = ?\",\n    (user_input,),\n).fetchone()"
+    },
+    "quizPreview": {
+      "topic": "Injection and input handling",
+      "prompt": "What is the primary defense against SQL injection?",
+      "options": [
+        "Blocking single quotes with a deny-list",
+        "Parameterized queries that bind user input as data",
+        "Base64-encoding the SQL string before sending it"
+      ],
+      "selected": 1
+    }
   },
-  "codeLanguages": ["bash", "sql", "yaml"]
+  "codeLanguages": ["bash", "python", "javascript", "sql", "http", "json", "yaml", "docker"]
 }
